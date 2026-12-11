@@ -1,0 +1,11 @@
+node_modules/
+build/
+.react-router/
+.env
+.env.local
+.env.*.local
+source/
+.DS_Store
+playwright-report/
+test-results/
+coverage/

@@ -1,0 +1,12 @@
+source/
+node_modules/
+build/
+.react-router/
+.git/
+docs/
+tests/
+.env*
+.DS_Store
+playwright-report/
+test-results/
+coverage/
