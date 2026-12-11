@@ -1,25 +1,33 @@
 @import "tailwindcss";
 
 :root {
-  --bg-canvas: #F3F5F2;
+  --bg-canvas: #F3F6FA;
   --bg-surface: #FFFFFF;
-  --bg-subtle: #EBF0EC;
-  --border-default: #C8D2CC;
-  --border-strong: #7A8A82;
-  --ink-primary: #1C2B26;
-  --ink-secondary: #4E5E57;
-  --brand-primary: #174C40;
-  --brand-hover: #113B31;
-  --brand-tint: #E4F0E9;
-  --flag-accent: #9A5B00;
-  --flag-tint: #FFF6E5;
-  --warn-accent: #B45309;
-  --warn-tint: #FEF3C7;
-  --danger-accent: #B42318;
-  --danger-tint: #FEE4E2;
-  --success-accent: #166534;
-  --success-tint: #DCFCE7;
-  --focus-ring: #0F766E;
+  --bg-subtle: #E6ECF5;
+  --border-default: #CFD9E6;
+  --border-strong: #5C6B82;
+  --ink-primary: #121A2B;
+  --ink-secondary: #42506B;
+  --brand-navy: #102854;
+  --brand-navy-hover: #0B1D3D;
+  --brand-navy-ink: #CBD9F0;
+  --brand-navy-rule: #244075;
+  --brand-navy-chip: #1B3A6E;
+  --brand-navy-chip-border: #5A7DB5;
+  --brand-primary: #183B7A;
+  --brand-hover: #102854;
+  --brand-tint: #E7EFFB;
+  --accent-coral: #F38B67;
+  --accent-terracotta: #B53B10;
+  --flag-accent: #A3360E;
+  --flag-tint: #FDF0E9;
+  --warn-accent: #A3360E;
+  --warn-tint: #FDF0E9;
+  --danger-accent: #A61B29;
+  --danger-tint: #FDEAEF;
+  --success-accent: #0F5E45;
+  --success-tint: #E4F5EE;
+  --focus-ring: #183B7A;
 }
 
 @layer base {
@@ -35,6 +43,37 @@
     outline: 2px solid var(--focus-ring);
     outline-offset: 2px;
   }
+
+  a[href],
+  button:not(:disabled),
+  select:not(:disabled),
+  summary,
+  label[for],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"] {
+    cursor: pointer;
+  }
+
+  :disabled {
+    cursor: not-allowed;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.font-editorial {
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 .tabular-nums {

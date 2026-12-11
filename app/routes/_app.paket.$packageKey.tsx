@@ -3,14 +3,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { Controller, useForm } from "react-hook-form";
 import { Link, useLoaderData, useNavigate } from "react-router";
 import { z } from "zod";
-import {
-  AlertCircle,
-  ArrowLeft,
-  ArrowRight,
-  CheckCircle2,
-  Clock,
-  Info,
-} from "lucide-react";
+import { AlertCircle, ArrowLeft } from "lucide-react";
 import type { Route } from "./+types/_app.paket.$packageKey";
 import { getDb } from "~/db";
 import { listPublishedPackagesForGuest } from "~/lib/guest.server";
@@ -184,197 +177,192 @@ export default function PackageInstructionsPage() {
     (selectedProfile?.sections ?? []).map((s) => [s.section, s.sectionMin])
   );
 
+  const compositionRows = [
+    ["TWK, Tes Wawasan Kebangsaan", pkg.sectionCounts.TWK],
+    ["TIU, Tes Intelegensi Umum", pkg.sectionCounts.TIU],
+    ["TKP, Tes Karakteristik Pribadi", pkg.sectionCounts.TKP],
+  ] as const;
+
   return (
     <div className="space-y-6">
       <div>
         <Link
           to="/paket"
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--ink-secondary)] transition hover:text-[var(--brand-primary)]"
+          className="inline-flex items-center gap-1.5 py-1 text-sm font-medium text-[var(--ink-secondary)] transition hover:text-[var(--brand-primary)]"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           <span>Kembali ke Daftar Paket</span>
         </Link>
       </div>
 
-      <header className="space-y-1.5">
-        <div className="flex flex-wrap items-center gap-2">
-          <h1 className="text-2xl font-semibold tracking-tight text-[var(--ink-primary)]">
-            {pkg.title}
-          </h1>
-          <span className="rounded-full bg-[var(--bg-subtle)] px-2.5 py-0.5 text-xs font-medium text-[var(--ink-secondary)]">
-            v{pkg.semver} · {pkg.regulationCode}
-          </span>
-        </div>
-        <p className="text-sm text-[var(--ink-secondary)]">
-          Petunjuk Pengerjaan & Pengaturan Jalur Ambang Batas SKD 2026
-        </p>
-      </header>
+      <div className="lg:grid lg:grid-cols-[1fr_360px] lg:items-start lg:gap-8">
+        <div className="space-y-7">
+          <header className="space-y-2">
+            <div
+              className="h-[3px] w-7 bg-[var(--accent-terracotta)]"
+              aria-hidden="true"
+            />
+            <h1 className="font-editorial text-3xl font-bold leading-tight text-[var(--brand-navy)]">
+              {pkg.title}
+            </h1>
+            <p className="text-xs tabular-nums text-[var(--ink-secondary)]">
+              v{pkg.semver} · {pkg.regulationCode}
+            </p>
+            <p className="max-w-2xl text-sm leading-relaxed text-[var(--ink-secondary)]">
+              {isGuest ? (
+                <>
+                  Pratinjau Mode Tamu berisi {pkg.totalItems} soal dari paket
+                  lengkap 110 soal. Kerjakan berurutan atau tandai soal yang
+                  ingin ditinjau lagi sebelum waktu habis.
+                </>
+              ) : (
+                <>
+                  Satu paket berisi {pkg.totalItems} soal sesuai KepmenPANRB
+                  Nomor 674 Tahun 2026. Kerjakan berurutan atau tandai soal yang
+                  ingin ditinjau lagi sebelum waktu habis.
+                </>
+              )}
+            </p>
+          </header>
 
-      <div className="grid gap-5 md:grid-cols-2">
-        <section className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5">
-          <h2 className="text-base font-semibold text-[var(--ink-primary)]">
-            Ringkasan Struktur Soal
-          </h2>
-          <dl className="mt-3 space-y-2 text-sm">
-            <div className="flex justify-between border-b border-[var(--border-default)]/60 pb-2">
-              <dt className="text-[var(--ink-secondary)]">TWK (Wawasan Kebangsaan)</dt>
-              <dd className="tabular-nums font-medium text-[var(--ink-primary)]">
-                {pkg.sectionCounts.TWK} soal (+5 / 0)
-              </dd>
-            </div>
-            <div className="flex justify-between border-b border-[var(--border-default)]/60 pb-2">
-              <dt className="text-[var(--ink-secondary)]">TIU (Intelegensi Umum)</dt>
-              <dd className="tabular-nums font-medium text-[var(--ink-primary)]">
-                {pkg.sectionCounts.TIU} soal (+5 / 0)
-              </dd>
-            </div>
-            <div className="flex justify-between border-b border-[var(--border-default)]/60 pb-2">
-              <dt className="text-[var(--ink-secondary)]">
-                TKP (Karakteristik Pribadi)
-              </dt>
-              <dd className="tabular-nums font-medium text-[var(--ink-primary)]">
-                {pkg.sectionCounts.TKP} soal (bobot 1–5, kosong 0)
-              </dd>
-            </div>
-            <div className="flex justify-between border-b border-[var(--border-default)]/60 pb-2">
-              <dt className="text-[var(--ink-secondary)]">Total Soal & Skor Maks</dt>
-              <dd className="tabular-nums font-semibold text-[var(--ink-primary)]">
-                {pkg.totalItems} soal · Maks {pkg.totalItems * 5}
-              </dd>
-            </div>
-            <div className="flex justify-between pt-1">
-              <dt className="text-[var(--ink-secondary)]">Durasi Dipilih</dt>
-              <dd className="inline-flex items-center gap-1.5 tabular-nums font-semibold text-[var(--brand-primary)]">
-                <Clock className="h-4 w-4" aria-hidden="true" />
-                <span>{durationMinutes} menit</span>
-              </dd>
-            </div>
-          </dl>
+          <table className="w-full border-collapse text-left text-sm">
+            <caption className="sr-only">
+              Komposisi soal dan skor maksimum paket
+            </caption>
+            <thead>
+              <tr className="bg-[var(--bg-subtle)] text-[var(--ink-secondary)]">
+                <th scope="col" className="px-3 py-2 font-normal">
+                  Bagian
+                </th>
+                <th scope="col" className="px-3 py-2 text-right font-normal">
+                  Jumlah soal
+                </th>
+                <th scope="col" className="px-3 py-2 text-right font-normal">
+                  Skor maksimum
+                </th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[var(--border-default)]/70">
+              {compositionRows.map(([label, count]) => (
+                <tr key={label}>
+                  <td className="px-3 py-3 text-[var(--ink-primary)]">{label}</td>
+                  <td className="px-3 py-3 text-right tabular-nums text-[var(--ink-primary)]">
+                    {count} soal
+                  </td>
+                  <td className="px-3 py-3 text-right tabular-nums text-[var(--ink-primary)]">
+                    {count * 5}
+                  </td>
+                </tr>
+              ))}
+              <tr className="border-t-2 border-[var(--brand-navy)] font-semibold text-[var(--brand-primary)]">
+                <td className="px-3 py-3">Total satu paket</td>
+                <td className="px-3 py-3 text-right tabular-nums">
+                  {pkg.totalItems} soal
+                </td>
+                <td className="px-3 py-3 text-right tabular-nums">
+                  {pkg.totalItems * 5}
+                </td>
+              </tr>
+            </tbody>
+          </table>
 
           {selectedProfile && (
-            <div className="mt-4 rounded-lg bg-[var(--bg-subtle)] p-3.5 text-xs text-[var(--ink-primary)]">
-              <p className="font-semibold">
-                Ambang Batas Latihan ({selectedProfile.label})
+            <div className="rounded-md border-l-[3px] border-l-[var(--accent-terracotta)] bg-[var(--bg-subtle)] p-4 text-sm">
+              <p className="font-semibold text-[var(--ink-primary)]">
+                Ambang batas latihan, jalur {selectedProfile.label}
               </p>
               {selectedProfile.evaluationMode === "dynamic_not_evaluable" ? (
-                <p className="mt-1 text-[var(--ink-secondary)]">
+                <p className="mt-1.5 leading-relaxed text-[var(--ink-secondary)]">
                   {selectedProfile.note ??
                     "Ambang batas jalur ini bersifat dinamis mengikuti nilai terendah pelamar dan ditampilkan secara informasional."}
                 </p>
               ) : (
-                <p className="mt-1 tabular-nums text-[var(--ink-secondary)]">
+                <p className="mt-1.5 leading-relaxed tabular-nums text-[var(--ink-secondary)]">
                   {sectionMinMap.get("TWK") !== null &&
                   sectionMinMap.get("TWK") !== undefined
-                    ? `TWK ≥ ${sectionMinMap.get("TWK")} · `
+                    ? `TWK minimal ${sectionMinMap.get("TWK")}, `
                     : ""}
                   {sectionMinMap.get("TIU") !== null &&
                   sectionMinMap.get("TIU") !== undefined
-                    ? `TIU ≥ ${sectionMinMap.get("TIU")}`
+                    ? `TIU minimal ${sectionMinMap.get("TIU")}, `
                     : ""}
                   {sectionMinMap.get("TKP") !== null &&
                   sectionMinMap.get("TKP") !== undefined
-                    ? ` · TKP ≥ ${sectionMinMap.get("TKP")}`
+                    ? `TKP minimal ${sectionMinMap.get("TKP")}. `
                     : ""}
                   {selectedProfile.totalMin !== null
-                    ? ` · Total Kumulatif ≥ ${selectedProfile.totalMin}`
-                    : ""}
+                    ? `Total kumulatif minimal ${selectedProfile.totalMin}.`
+                    : ""}{" "}
+                  Bagian yang belum mencapai ambang ditandai Belum memenuhi pada
+                  halaman hasil, bukan dianggap gugur.
                 </p>
               )}
-              <p className="mt-1 text-[var(--ink-secondary)]">
+              <p className="mt-1.5 text-xs text-[var(--ink-secondary)]">
                 Referensi: {selectedProfile.authorityCode}
               </p>
             </div>
           )}
-        </section>
 
-        <section className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5">
-          <h2 className="text-base font-semibold text-[var(--ink-primary)]">
-            Aturan Pengerjaan
-          </h2>
-          <ul className="mt-3 space-y-2.5 text-sm text-[var(--ink-secondary)]">
-            <li className="flex items-start gap-2">
-              <CheckCircle2
-                className="mt-0.5 h-4 w-4 shrink-0 text-[var(--brand-primary)]"
-                aria-hidden="true"
-              />
-              <span>
-                Waktu berjalan terus mengikuti server dan{" "}
+          <section aria-labelledby="petunjuk-heading">
+            <h2
+              id="petunjuk-heading"
+              className="font-editorial text-2xl font-bold text-[var(--brand-navy)]"
+            >
+              Petunjuk pengerjaan
+            </h2>
+            <ol className="mt-4 list-decimal space-y-2.5 pl-5 text-sm leading-relaxed text-[var(--ink-secondary)] marker:font-semibold marker:text-[var(--accent-terracotta)]">
+              <li>
+                Waktu berjalan otomatis sejak Anda menekan Mulai Tryout Sekarang
+                dan{" "}
                 <strong className="font-medium text-[var(--ink-primary)]">
                   tidak dapat dijeda
-                </strong>{" "}
-                setelah tryout dimulai.
-              </span>
-            </li>
-            <li className="flex items-start gap-2">
-              <CheckCircle2
-                className="mt-0.5 h-4 w-4 shrink-0 text-[var(--brand-primary)]"
-                aria-hidden="true"
-              />
-              <span>
-                Anda dapat berpindah bebas antar bagian (TWK, TIU, TKP) dan
-                menandai soal untuk ditinjau kembali.
-              </span>
-            </li>
-            <li className="flex items-start gap-2">
-              <CheckCircle2
-                className="mt-0.5 h-4 w-4 shrink-0 text-[var(--brand-primary)]"
-                aria-hidden="true"
-              />
-              <span>
-                Jawaban disimpan otomatis ke akun Anda. Jika koneksi terputus
-                atau berpindah perangkat, buka kembali sebelum batas waktu habis.
-              </span>
-            </li>
-            <li className="flex items-start gap-2">
-              <CheckCircle2
-                className="mt-0.5 h-4 w-4 shrink-0 text-[var(--brand-primary)]"
-                aria-hidden="true"
-              />
-              <span>
+                </strong>
+                .
+              </li>
+              <li>
+                Tombol Tandai menandai soal untuk ditinjau lagi, jawabannya tetap
+                tersimpan.
+              </li>
+              <li>
+                Anda bebas berpindah bagian antara TWK, TIU, dan TKP selama waktu
+                tersisa.
+              </li>
+              <li>
+                Jawaban disimpan otomatis ke akun Anda. Jika koneksi terputus atau
+                berpindah perangkat, buka kembali sebelum batas waktu habis.
+              </li>
+              <li>
                 Saat waktu berakhir, sistem mengumpulkan jawaban terakhir yang
                 diterima server secara otomatis.
-              </span>
-            </li>
-            <li className="flex items-start gap-2">
-              <CheckCircle2
-                className="mt-0.5 h-4 w-4 shrink-0 text-[var(--brand-primary)]"
-                aria-hidden="true"
-              />
-              <span>
+              </li>
+              <li>
                 Skor, evaluasi ambang batas latihan, pembahasan lengkap, dan
                 ringkasan PDF tersedia setelah selesai.
-              </span>
-            </li>
-          </ul>
-        </section>
-      </div>
+              </li>
+            </ol>
+          </section>
+        </div>
 
-      {isActiveThisPackage && activeAttempt ? (
-        <div className="rounded-xl border border-[var(--brand-primary)]/30 bg-[var(--brand-tint)] p-5">
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <h2 className="text-base font-semibold text-[var(--brand-primary)]">
+        <aside className="mt-8 lg:sticky lg:top-20 lg:mt-0">
+          {isActiveThisPackage && activeAttempt ? (
+            <div className="rounded-md border border-[var(--flag-accent)]/30 border-l-[3px] border-l-[var(--accent-terracotta)] bg-[var(--flag-tint)] p-5">
+              <h2 className="text-base font-semibold text-[var(--flag-accent)]">
                 Tryout untuk paket ini sedang berlangsung
               </h2>
               <p className="mt-1 text-sm text-[var(--ink-primary)]">
                 Lanjutkan pengerjaan pada percobaan aktif Anda sebelum batas waktu
                 server berakhir.
               </p>
+              <Link
+                to={`/tryout/${activeAttempt.id}`}
+                className="mt-4 inline-flex min-h-[44px] w-full items-center justify-center rounded-md bg-[var(--brand-primary)] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
+              >
+                Lanjutkan Tryout
+              </Link>
             </div>
-            <Link
-              to={`/tryout/${activeAttempt.id}`}
-              className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
-            >
-              <span>Lanjutkan Tryout</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
-        </div>
-      ) : hasOtherActiveAttempt && activeAttempt ? (
-        <div className="rounded-xl border border-[var(--warn-accent)]/30 bg-[var(--warn-tint)] p-5">
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <h2 className="text-base font-semibold text-[var(--warn-accent)]">
+          ) : hasOtherActiveAttempt && activeAttempt ? (
+            <div className="rounded-md border border-[var(--flag-accent)]/30 border-l-[3px] border-l-[var(--accent-terracotta)] bg-[var(--flag-tint)] p-5">
+              <h2 className="text-base font-semibold text-[var(--flag-accent)]">
                 Anda masih memiliki tryout aktif lain
               </h2>
               <p className="mt-1 text-sm text-[var(--ink-primary)]">
@@ -384,152 +372,157 @@ export default function PackageInstructionsPage() {
                 </strong>{" "}
                 terlebih dahulu sebelum memulai paket baru.
               </p>
-            </div>
-            <Link
-              to={`/tryout/${activeAttempt.id}`}
-              className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
-            >
-              <span>Lanjutkan Tryout Aktif</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
-        </div>
-      ) : (
-        <form
-          onSubmit={(event) => {
-            event.preventDefault();
-            void handleSubmit(onSubmit)(event);
-          }}
-          noValidate
-          className="space-y-5 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 sm:p-6"
-        >
-          <h2 className="text-base font-semibold text-[var(--ink-primary)]">
-            Konfigurasi Sebelum Memulai
-          </h2>
-
-          <div className="grid gap-5 md:grid-cols-2">
-            <div>
-              <label
-                htmlFor="ruleProfileCode"
-                className="block text-sm font-medium text-[var(--ink-primary)]"
+              <Link
+                to={`/tryout/${activeAttempt.id}`}
+                className="mt-4 inline-flex min-h-[44px] w-full items-center justify-center rounded-md bg-[var(--brand-primary)] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
               >
-                Jalur Formasi (Ambang Batas 2026)
-              </label>
-              <Controller
-                name="ruleProfileCode"
-                control={control}
-                render={({ field }) => (
-                  <select
-                    id="ruleProfileCode"
-                    {...field}
-                    className="mt-1.5 block min-h-[44px] w-full rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-3 py-2 text-sm text-[var(--ink-primary)]"
-                  >
-                    {ruleProfiles.map((profile) => (
-                      <option key={profile.code} value={profile.code}>
-                        {profile.label}
-                      </option>
-                    ))}
-                  </select>
-                )}
-              />
-              {errors.ruleProfileCode && (
-                <p className="mt-1 text-xs text-[var(--danger-accent)]">
-                  {errors.ruleProfileCode.message}
-                </p>
-              )}
+                Lanjutkan Tryout Aktif
+              </Link>
             </div>
-
-            <div className="flex flex-col justify-center rounded-lg border border-[var(--border-default)] bg-[var(--bg-canvas)]/70 p-3.5">
-              <Controller
-                name="extendedTime"
-                control={control}
-                render={({ field }) => (
-                  <label className="flex cursor-pointer items-start gap-3">
-                    <input
-                      type="checkbox"
-                      checked={field.value}
-                      onChange={(e) => field.onChange(e.target.checked)}
-                      className="mt-0.5 h-4 w-4 rounded border-[var(--border-strong)] accent-[var(--brand-primary)]"
-                    />
-                    <span className="text-sm">
-                      <span className="font-medium text-[var(--ink-primary)]">
-                        Aktifkan durasi {isGuest ? "20" : "130"} menit (Akomodasi
-                        Disabilitas Netra)
-                      </span>
-                      <span className="mt-0.5 block text-xs text-[var(--ink-secondary)]">
-                        Sesuai PermenPANRB 18/2026 Pasal 17 & KepmenPANRB 674/2026,
-                        dapat dipilih secara independen dari jalur formasi.
-                      </span>
-                    </span>
-                  </label>
-                )}
-              />
-            </div>
-          </div>
-
-          <div
-            className={`rounded-lg border p-3.5 ${
-              errors.acknowledged
-                ? "border-[var(--danger-accent)] bg-[var(--danger-tint)]/40"
-                : "border-[var(--border-default)] bg-[var(--bg-subtle)]/50"
-            }`}
-          >
-            <Controller
-              name="acknowledged"
-              control={control}
-              render={({ field }) => (
-                <label className="flex cursor-pointer items-start gap-3">
-                  <input
-                    id="acknowledged"
-                    type="checkbox"
-                    checked={field.value}
-                    onChange={(e) => field.onChange(e.target.checked)}
-                    className="mt-0.5 h-4 w-4 rounded border-[var(--border-strong)] accent-[var(--brand-primary)]"
-                  />
-                  <span className="text-sm text-[var(--ink-primary)]">
-                    Saya memahami waktu tryout ({durationMinutes} menit) berjalan
-                    terus dan tidak dapat dijeda setelah dimulai.
-                  </span>
+          ) : (
+            <form
+              onSubmit={(event) => {
+                event.preventDefault();
+                void handleSubmit(onSubmit)(event);
+              }}
+              noValidate
+              className="space-y-5 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 sm:p-6"
+            >
+              <div>
+                <div
+                  className="h-[3px] w-7 bg-[var(--accent-terracotta)]"
+                  aria-hidden="true"
+                />
+                <label
+                  htmlFor="ruleProfileCode"
+                  className="font-editorial mt-4 block text-xl font-bold text-[var(--brand-navy)]"
+                >
+                  Jalur formasi 2026
                 </label>
-              )}
-            />
-            {errors.acknowledged && (
-              <p
-                role="alert"
-                className="mt-2 flex items-center gap-1.5 text-xs font-medium text-[var(--danger-accent)]"
+                <p className="mt-1 text-xs text-[var(--ink-secondary)]">
+                  Ambang batas mengikuti jalur yang Anda pilih.
+                </p>
+              </div>
+
+              <div>
+                <Controller
+                  name="ruleProfileCode"
+                  control={control}
+                  render={({ field }) => (
+                    <select
+                      id="ruleProfileCode"
+                      {...field}
+                      className="block min-h-[44px] w-full rounded-md border border-[var(--border-default)] bg-[var(--bg-surface)] px-3 py-2 text-sm text-[var(--ink-primary)]"
+                    >
+                      {ruleProfiles.map((profile) => (
+                        <option key={profile.code} value={profile.code}>
+                          {profile.label}
+                        </option>
+                      ))}
+                    </select>
+                  )}
+                />
+                {errors.ruleProfileCode && (
+                  <p className="mt-1 text-xs text-[var(--danger-accent)]">
+                    {errors.ruleProfileCode.message}
+                  </p>
+                )}
+              </div>
+
+              <div className="border-t border-[var(--border-default)] pt-4">
+                <p className="text-sm font-medium text-[var(--ink-primary)]">
+                  Durasi pengerjaan
+                </p>
+                <Controller
+                  name="extendedTime"
+                  control={control}
+                  render={({ field }) => (
+                    <label className="mt-2 flex items-start gap-3">
+                      <input
+                        type="checkbox"
+                        checked={field.value}
+                        onChange={(e) => field.onChange(e.target.checked)}
+                        className="mt-0.5 h-4 w-4 shrink-0 rounded border-[var(--border-strong)] accent-[var(--brand-primary)]"
+                      />
+                      <span className="text-sm">
+                        <span className="font-medium text-[var(--ink-primary)]">
+                          {isGuest ? "20" : "130"} menit, akomodasi disabilitas
+                          netra
+                        </span>
+                        <span className="mt-0.5 block text-xs leading-relaxed text-[var(--ink-secondary)]">
+                          Standar {isGuest ? "15" : "100"} menit untuk peserta
+                          tanpa akomodasi. Sesuai PermenPANRB 18/2026 Pasal 17
+                          & KepmenPANRB 674/2026.
+                        </span>
+                      </span>
+                    </label>
+                  )}
+                />
+              </div>
+
+              <div
+                className={`rounded-md border p-3.5 ${
+                  errors.acknowledged
+                    ? "border-[var(--danger-accent)] bg-[var(--danger-tint)]/40"
+                    : "border-[var(--border-default)] bg-[var(--bg-subtle)]/50"
+                }`}
               >
-                <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                <span>{errors.acknowledged.message}</span>
+                <Controller
+                  name="acknowledged"
+                  control={control}
+                  render={({ field }) => (
+                    <label className="flex items-start gap-3">
+                      <input
+                        id="acknowledged"
+                        type="checkbox"
+                        checked={field.value}
+                        onChange={(e) => field.onChange(e.target.checked)}
+                        className="mt-0.5 h-4 w-4 shrink-0 rounded border-[var(--border-strong)] accent-[var(--brand-primary)]"
+                      />
+                      <span className="text-sm leading-relaxed text-[var(--ink-primary)]">
+                        Saya memahami waktu tryout ({durationMinutes} menit)
+                        berjalan terus dan tidak dapat dijeda setelah dimulai.
+                      </span>
+                    </label>
+                  )}
+                />
+                {errors.acknowledged && (
+                  <p
+                    role="alert"
+                    className="mt-2 flex items-center gap-1.5 text-xs font-medium text-[var(--danger-accent)]"
+                  >
+                    <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <span>{errors.acknowledged.message}</span>
+                  </p>
+                )}
+              </div>
+
+              {submitError && (
+                <div
+                  role="alert"
+                  className="flex items-start gap-2 rounded-md border border-[var(--danger-accent)]/30 bg-[var(--danger-tint)] p-3.5 text-sm text-[var(--danger-accent)]"
+                >
+                  <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>{submitError}</span>
+                </div>
+              )}
+
+              <button
+                type="submit"
+                disabled={isStarting}
+                className="inline-flex min-h-[44px] w-full items-center justify-center rounded-md bg-[var(--brand-primary)] px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)] disabled:opacity-60"
+              >
+                {isStarting ? "Mempersiapkan Tryout…" : "Mulai Tryout Sekarang"}
+              </button>
+
+              <p className="text-xs leading-relaxed text-[var(--ink-secondary)]">
+                Batas waktu dihitung otomatis oleh server saat tombol diklik, dan
+                pengerjaan dikumpulkan otomatis saat waktu habis.
               </p>
-            )}
-          </div>
-
-          {submitError && (
-            <div
-              role="alert"
-              className="flex items-start gap-2 rounded-lg border border-[var(--danger-accent)]/30 bg-[var(--danger-tint)] p-3.5 text-sm text-[var(--danger-accent)]"
-            >
-              <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-              <span>{submitError}</span>
-            </div>
+            </form>
           )}
-
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <p className="inline-flex items-center gap-1.5 text-xs text-[var(--ink-secondary)]">
-              <Info className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span>Batas waktu dihitung otomatis oleh server saat tombol diklik.</span>
-            </p>
-            <button
-              type="submit"
-              disabled={isStarting}
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)] disabled:cursor-not-allowed disabled:opacity-60"
-            >
-              <span>{isStarting ? "Mempersiapkan Tryout…" : "Mulai Tryout Sekarang"}</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </button>
-          </div>
-        </form>
-      )}
+        </aside>
+      </div>
     </div>
   );
 }

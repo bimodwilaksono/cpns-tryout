@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, NavLink, Outlet, useNavigate } from "react-router";
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
-import { ChevronDown, Info, LogIn, LogOut, User } from "lucide-react";
+import { ChevronDown, Info, LogIn, LogOut } from "lucide-react";
 import type { Route } from "./+types/_app";
 import { authClient } from "~/lib/auth-client";
 import { requirePageViewer } from "~/lib/session.server";
@@ -50,24 +50,24 @@ export default function AppShellLayout({ loaderData }: Route.ComponentProps) {
 
   return (
     <div className="min-h-screen bg-[var(--bg-canvas)] text-[var(--ink-primary)]">
-      <header className="sticky top-0 z-30 border-b border-[var(--border-default)] bg-[var(--bg-surface)]">
-        <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-4 px-4 sm:px-6">
-          <div className="flex items-center gap-6">
+      <header className="sticky top-0 z-30 bg-[var(--brand-navy)] text-white">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-2 sm:h-14 sm:flex-nowrap sm:py-0 sm:px-6">
+          <div className="flex items-center gap-4 lg:gap-8">
             <Link
               to="/paket"
-              className="text-lg font-semibold tracking-tight text-[var(--brand-primary)]"
+              className="font-editorial text-lg font-bold text-white"
             >
               TryoutCPNS
             </Link>
 
-            <nav aria-label="Navigasi utama" className="flex items-center gap-1">
+            <nav aria-label="Navigasi utama" className="flex items-center gap-4">
               <NavLink
                 to="/paket"
                 className={({ isActive }) =>
-                  `rounded-md px-3 py-1.5 text-sm font-medium transition-colors ${
+                  `relative py-1 text-sm font-medium transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-[2.5px] after:bg-[var(--accent-coral)] ${
                     isActive
-                      ? "bg-[var(--brand-tint)] text-[var(--brand-primary)]"
-                      : "text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]"
+                      ? "text-white"
+                      : "text-[var(--brand-navy-ink)] hover:text-white after:content-none"
                   }`
                 }
               >
@@ -76,10 +76,10 @@ export default function AppShellLayout({ loaderData }: Route.ComponentProps) {
               <NavLink
                 to="/riwayat"
                 className={({ isActive }) =>
-                  `rounded-md px-3 py-1.5 text-sm font-medium transition-colors ${
+                  `relative py-1 text-sm font-medium transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-[2.5px] after:bg-[var(--accent-coral)] ${
                     isActive
-                      ? "bg-[var(--brand-tint)] text-[var(--brand-primary)]"
-                      : "text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]"
+                      ? "text-white"
+                      : "text-[var(--brand-navy-ink)] hover:text-white after:content-none"
                   }`
                 }
               >
@@ -90,12 +90,12 @@ export default function AppShellLayout({ loaderData }: Route.ComponentProps) {
 
           {isGuest ? (
             <div className="flex items-center gap-2">
-              <span className="hidden rounded-full bg-[var(--warn-tint)] px-2.5 py-1 text-xs font-medium text-[var(--warn-accent)] sm:inline-flex">
-                Mode Tamu
+              <span className="hidden rounded-[4px] border border-[var(--brand-navy-chip-border)] bg-[var(--brand-navy-chip)] px-2 py-1 text-xs font-medium text-white sm:inline-flex">
+                Tamu
               </span>
               <Link
                 to="/masuk"
-                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-[var(--brand-primary)] px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-[var(--brand-hover)]"
+                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-md bg-white px-3 py-1.5 text-xs font-semibold text-[var(--brand-navy)] transition hover:bg-[var(--brand-navy-ink)]"
               >
                 <LogIn className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Masuk</span>
@@ -104,7 +104,7 @@ export default function AppShellLayout({ loaderData }: Route.ComponentProps) {
                 type="button"
                 disabled={signingOut}
                 onClick={handleSignOut}
-                className="inline-flex min-h-[38px] items-center rounded-lg border border-[var(--border-default)] px-2.5 py-1.5 text-xs font-medium text-[var(--ink-secondary)] transition hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]"
+                className="inline-flex min-h-[38px] items-center rounded-md border border-[var(--brand-navy-chip-border)] px-2.5 py-1.5 text-xs font-medium text-[var(--brand-navy-ink)] transition hover:text-white disabled:opacity-60"
               >
                 Keluar Tamu
               </button>
@@ -115,15 +115,19 @@ export default function AppShellLayout({ loaderData }: Route.ComponentProps) {
                 <button
                   type="button"
                   aria-label="Menu akun"
-                  className="flex min-h-[38px] items-center gap-2 rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-3 py-1.5 text-sm font-medium text-[var(--ink-primary)] transition-colors hover:bg-[var(--bg-subtle)]"
+                  className="flex min-h-[38px] items-center gap-2 rounded-md border border-[var(--brand-navy-chip-border)] bg-[var(--brand-navy-chip)] px-2 py-1 text-sm font-medium text-white transition-colors hover:bg-[var(--brand-navy-hover)]"
                 >
-                  <User
-                    className="h-4 w-4 text-[var(--ink-secondary)]"
+                  <span
+                    className="flex h-6 w-6 shrink-0 items-center justify-center rounded-[4px] bg-[var(--brand-navy-ink)] text-xs font-bold text-[var(--brand-navy)]"
                     aria-hidden="true"
-                  />
-                  <span className="max-w-[140px] truncate">{user.name}</span>
+                  >
+                    {user.name.trim().charAt(0).toUpperCase()}
+                  </span>
+                  <span className="hidden max-w-[140px] truncate sm:block">
+                    {user.name}
+                  </span>
                   <ChevronDown
-                    className="h-4 w-4 text-[var(--ink-secondary)]"
+                    className="h-4 w-4 text-[var(--brand-navy-ink)]"
                     aria-hidden="true"
                   />
                 </button>
@@ -162,23 +166,23 @@ export default function AppShellLayout({ loaderData }: Route.ComponentProps) {
       </header>
 
       {isGuest && (
-        <div className="border-b border-[var(--warn-accent)]/25 bg-[var(--warn-tint)]/70">
-          <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-2 text-xs text-[var(--ink-primary)] sm:px-6">
-            <span className="inline-flex items-center gap-1.5">
+        <div className="border-b border-[var(--flag-accent)]/30 bg-[var(--flag-tint)]">
+          <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-2 text-xs sm:px-6">
+            <span className="inline-flex items-center gap-1.5 text-[var(--flag-accent)]">
               <Info
-                className="h-3.5 w-3.5 shrink-0 text-[var(--warn-accent)]"
+                className="h-3.5 w-3.5 shrink-0"
                 aria-hidden="true"
               />
               <span>
-                <strong>Mode Tamu (Pratinjau 15 Soal):</strong> progres dan riwayat
-                tidak disimpan. Masuk untuk paket penuh 110 soal & simpan riwayat.
+                Mode Tamu: pratinjau 15 soal. Progres dan riwayat tidak disimpan
+                setelah halaman ditutup.
               </span>
             </span>
             <Link
               to="/masuk"
-              className="font-semibold text-[var(--brand-primary)] underline-offset-2 hover:underline"
+              className="inline-flex min-h-[36px] items-center rounded-md bg-[var(--accent-terracotta)] px-3 py-1.5 font-semibold text-white transition hover:bg-[var(--flag-accent)]"
             >
-              Masuk Sekarang →
+              Masuk untuk 110 soal
             </Link>
           </div>
         </div>

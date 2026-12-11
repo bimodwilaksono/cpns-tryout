@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link, useLoaderData } from "react-router";
-import { ArrowRight, Clock, FileCheck2, PlayCircle, ShieldCheck } from "lucide-react";
 import type { Route } from "./+types/_app.paket._index";
 import { getDb } from "~/db";
 import { listPublishedPackagesForGuest } from "~/lib/guest.server";
@@ -86,17 +85,16 @@ export default function PackageListPage() {
       {activeAttempt && (
         <section
           aria-label="Tryout sedang berlangsung"
-          className="rounded-xl border border-[var(--warn-accent)]/30 bg-[var(--warn-tint)] p-4 sm:p-5"
+          className="rounded-md border border-[var(--flag-accent)]/30 border-l-[3px] border-l-[var(--accent-terracotta)] bg-[var(--flag-tint)] p-4 sm:p-5"
         >
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div className="space-y-1">
-              <div className="flex items-center gap-2 text-sm font-semibold text-[var(--warn-accent)]">
-                <PlayCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
-                <span>Tryout sedang berlangsung: {activeAttempt.packageTitle}</span>
-              </div>
+              <p className="text-sm font-semibold text-[var(--flag-accent)]">
+                Tryout Anda masih berjalan: {activeAttempt.packageTitle}
+              </p>
               <p className="text-sm text-[var(--ink-primary)]">
-                Jalur: <span className="font-medium">{activeAttempt.ruleProfileLabel}</span> · Sisa
-                waktu:{" "}
+                Jalur: <span className="font-medium">{activeAttempt.ruleProfileLabel}</span>{" "}
+                · Sisa waktu:{" "}
                 <span className="tabular-nums font-semibold">
                   {formatHms(remainingMs)}
                 </span>
@@ -105,17 +103,20 @@ export default function PackageListPage() {
             </div>
             <Link
               to={`/tryout/${activeAttempt.id}`}
-              className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
+              className="inline-flex min-h-[44px] shrink-0 items-center justify-center rounded-md bg-[var(--brand-primary)] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
             >
-              <span>Lanjutkan Tryout</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              Lanjutkan
             </Link>
           </div>
         </section>
       )}
 
-      <header className="space-y-1.5">
-        <h1 className="text-2xl font-semibold tracking-tight text-[var(--ink-primary)]">
+      <header className="space-y-2">
+        <div
+          className="h-[3px] w-7 bg-[var(--accent-terracotta)]"
+          aria-hidden="true"
+        />
+        <h1 className="font-editorial text-3xl font-bold text-[var(--brand-navy)]">
           Daftar Paket Tryout SKD
         </h1>
         <p className="max-w-2xl text-sm text-[var(--ink-secondary)]">
@@ -146,18 +147,24 @@ export default function PackageListPage() {
             return (
               <article
                 key={pkg.packageVersionId}
-                className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 shadow-xs transition hover:border-[var(--border-strong)] sm:p-6"
+                className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 sm:p-6"
               >
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
-                  <div className="space-y-3">
+                  <div className="min-w-0 space-y-2">
                     <div className="flex flex-wrap items-center gap-2">
-                      <h2 className="text-lg font-semibold text-[var(--ink-primary)]">
+                      <h2 className="font-editorial text-xl font-bold text-[var(--brand-navy)]">
                         {pkg.title}
                       </h2>
-                      <span className="inline-flex items-center rounded-full bg-[var(--brand-tint)] px-2.5 py-0.5 text-xs font-medium text-[var(--brand-primary)]">
-                        {isActiveThisPkg ? "Sedang Berjalan" : "Tersedia"}
-                      </span>
-                      <span className="inline-flex items-center rounded-full bg-[var(--bg-subtle)] px-2.5 py-0.5 text-xs font-medium text-[var(--ink-secondary)]">
+                      {isActiveThisPkg ? (
+                        <span className="rounded-[4px] border border-[var(--flag-accent)]/40 bg-[var(--flag-tint)] px-2 py-0.5 text-xs font-medium text-[var(--flag-accent)]">
+                          Sedang berjalan
+                        </span>
+                      ) : (
+                        <span className="rounded-[4px] bg-[var(--bg-subtle)] px-2 py-0.5 text-xs font-medium text-[var(--ink-secondary)]">
+                          Tersedia
+                        </span>
+                      )}
+                      <span className="text-xs tabular-nums text-[var(--ink-secondary)]">
                         v{pkg.semver} · {pkg.regulationCode}
                       </span>
                     </div>
@@ -165,78 +172,64 @@ export default function PackageListPage() {
                     <p className="max-w-2xl text-sm text-[var(--ink-secondary)]">
                       {pkg.description}
                     </p>
-
-                    <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-[var(--ink-primary)]">
-                      <span className="inline-flex items-center gap-1.5">
-                        <FileCheck2
-                          className="h-4 w-4 text-[var(--brand-primary)]"
-                          aria-hidden="true"
-                        />
-                        <span className="tabular-nums font-medium">
-                          {pkg.totalItems} soal
-                        </span>{" "}
-                        <span className="text-[var(--ink-secondary)]">
-                          (TWK {pkg.sectionCounts.TWK}, TIU {pkg.sectionCounts.TIU},
-                          TKP {pkg.sectionCounts.TKP})
-                        </span>
-                      </span>
-
-                      <span className="inline-flex items-center gap-1.5">
-                        <Clock
-                          className="h-4 w-4 text-[var(--brand-primary)]"
-                          aria-hidden="true"
-                        />
-                        <span>
-                          {isGuest
-                            ? "15 menit pratinjau (20 menit akomodasi netra)"
-                            : "100 menit standar (130 menit akomodasi netra)"}
-                        </span>
-                      </span>
-
-                      <span className="inline-flex items-center gap-1.5">
-                        <ShieldCheck
-                          className="h-4 w-4 text-[var(--brand-primary)]"
-                          aria-hidden="true"
-                        />
-                        <span>
-                          {isGuest
-                            ? "Pembahasan & PDF langsung (tanpa simpan riwayat)"
-                            : "Pembahasan lengkap & ringkasan PDF"}
-                        </span>
-                      </span>
-                    </div>
-
-                    {latest && (
-                      <p className="text-xs text-[var(--ink-secondary)]">
-                        Riwayat Anda: {pkgHistory.length} percobaan selesai · Terakhir:{" "}
-                        <span className="tabular-nums font-medium text-[var(--ink-primary)]">
-                          Skor {latest.totalScore ?? "—"}
-                        </span>{" "}
-                        ({latest.completedAt ? formatWibDate(latest.completedAt) : "—"})
-                      </p>
-                    )}
                   </div>
 
-                  <div className="flex shrink-0 flex-col gap-2 sm:items-end">
+                  <div className="flex shrink-0 sm:items-end">
                     {isActiveThisPkg && activeAttempt ? (
                       <Link
                         to={`/tryout/${activeAttempt.id}`}
-                        className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
+                        className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-[var(--brand-primary)] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
                       >
-                        <span>Lanjutkan Tryout</span>
-                        <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                        Lanjutkan
                       </Link>
                     ) : (
                       <Link
                         to={`/paket/${encodeURIComponent(pkg.packageKey)}`}
-                        className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
+                        className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-[var(--brand-primary)] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
                       >
-                        <span>Lihat Petunjuk</span>
-                        <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                        Lihat Petunjuk
                       </Link>
                     )}
                   </div>
                 </div>
+
+                <dl className="mt-4 border-t border-[var(--border-default)] text-sm">
+                  <div className="flex flex-wrap justify-between gap-x-6 gap-y-1 border-b border-[var(--border-default)]/70 py-2.5">
+                    <dt className="text-[var(--ink-secondary)]">Jumlah soal</dt>
+                    <dd className="tabular-nums font-medium text-[var(--ink-primary)]">
+                      {pkg.totalItems} soal (TWK {pkg.sectionCounts.TWK}, TIU{" "}
+                      {pkg.sectionCounts.TIU}, TKP {pkg.sectionCounts.TKP})
+                    </dd>
+                  </div>
+                  <div className="flex flex-wrap justify-between gap-x-6 gap-y-1 border-b border-[var(--border-default)]/70 py-2.5">
+                    <dt className="text-[var(--ink-secondary)]">Waktu pengerjaan</dt>
+                    <dd className="text-[var(--ink-primary)]">
+                      {isGuest
+                        ? "15 menit pratinjau (20 menit akomodasi netra)"
+                        : "100 menit standar (130 menit akomodasi netra)"}
+                    </dd>
+                  </div>
+                  <div className="flex flex-wrap justify-between gap-x-6 gap-y-1 border-b border-[var(--border-default)]/70 py-2.5">
+                    <dt className="text-[var(--ink-secondary)]">Setelah selesai</dt>
+                    <dd className="text-[var(--ink-primary)]">
+                      {isGuest
+                        ? "Pembahasan & PDF langsung (tanpa simpan riwayat)"
+                        : "Pembahasan lengkap & ringkasan PDF"}
+                    </dd>
+                  </div>
+                  {latest && (
+                    <div className="flex flex-wrap justify-between gap-x-6 gap-y-1 py-2.5">
+                      <dt className="text-[var(--ink-secondary)]">Riwayat Anda</dt>
+                      <dd className="tabular-nums text-[var(--ink-secondary)]">
+                        {pkgHistory.length} percobaan selesai · terakhir skor{" "}
+                        <span className="font-medium text-[var(--ink-primary)]">
+                          {latest.totalScore ?? "belum tercatat"}
+                        </span>{" "}
+                        ({latest.completedAt ? formatWibDate(latest.completedAt) : "waktu tidak tercatat"})
+                      </dd>
+                    </div>
+                  )}
+                </dl>
               </article>
             );
           })}

@@ -162,29 +162,71 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
   const isBusy = googlePending || guestPending || devPending;
 
   return (
-    <div className="flex min-h-screen flex-col bg-[var(--bg-canvas)] text-[var(--ink-primary)]">
-      <header className="border-b border-[var(--border-default)] bg-[var(--bg-surface)]">
-        <div className="mx-auto flex h-14 max-w-5xl items-center px-4 sm:px-6">
-          <span className="text-lg font-semibold tracking-tight text-[var(--brand-primary)]">
+    <div className="min-h-screen bg-[var(--bg-canvas)] text-[var(--ink-primary)] lg:grid lg:min-h-dvh lg:grid-cols-[minmax(0,560px)_1fr]">
+      <section
+        aria-label="Tentang TryoutCPNS"
+        className="bg-[var(--brand-navy)] px-6 py-10 text-white sm:px-10 lg:flex lg:flex-col lg:justify-center lg:px-14 lg:py-16"
+      >
+        <div className="mx-auto w-full max-w-xl lg:max-w-none">
+          <div className="h-[3px] w-7 bg-[var(--accent-coral)]" aria-hidden="true" />
+          <p className="font-editorial mt-5 text-3xl font-bold text-white">
             TryoutCPNS
-          </span>
-        </div>
-      </header>
+          </p>
+          <p className="mt-2 text-sm text-[var(--brand-navy-ink)]">
+            Latihan mandiri untuk seleksi kompetensi dasar CPNS 2026
+          </p>
+          <p className="font-editorial mt-8 text-4xl font-bold leading-tight text-white sm:text-[2.75rem]">
+            Kerjakan 110 soal seperti di ruang ujian yang sesungguhnya.
+          </p>
+          <p className="mt-5 text-sm leading-relaxed text-[var(--brand-navy-ink)]">
+            Setiap paket disusun mengikuti KepmenPANRB Nomor 674 Tahun 2026 dengan
+            kuota TWK 30 soal, TIU 35 soal, dan TKP 45 soal. Setelah selesai, skor
+            tiap bagian dibandingkan dengan ambang batas latihan jalur formasi
+            Anda.
+          </p>
 
-      <main className="flex flex-1 items-center justify-center px-4 py-10">
+          <dl className="mt-9 text-sm">
+            {[
+              ["Jumlah soal", "110 soal (TWK 30, TIU 35, TKP 45)"],
+              ["Waktu pengerjaan", "100 menit, 130 menit akomodasi netra"],
+              ["Skor maksimum", "550 dari TWK 150, TIU 175, TKP 225"],
+              ["Ambang batas latihan", "TWK 65, TIU 80, TKP 166"],
+              ["Mode Tamu", "15 soal pratinjau, riwayat tidak disimpan"],
+            ].map(([label, value]) => (
+              <div
+                key={label}
+                className="flex items-baseline justify-between gap-6 border-t border-[var(--brand-navy-rule)] py-3 last:border-b"
+              >
+                <dt className="shrink-0 text-[var(--brand-navy-ink)]">{label}</dt>
+                <dd className="text-right text-white">{value}</dd>
+              </div>
+            ))}
+          </dl>
+
+          <p className="mt-6 text-xs text-[var(--brand-navy-ink)]">
+            Latihan mandiri. Hasil di sini bukan dokumen resmi BKN.
+          </p>
+        </div>
+      </section>
+
+      <main className="flex items-center justify-center px-4 py-10 sm:px-8 lg:py-16">
         <section
           aria-labelledby="masuk-heading"
-          className="w-full max-w-md rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-6 shadow-sm sm:p-8"
+          className="w-full max-w-lg rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-6 sm:p-8"
         >
+          <div
+            className="h-[3px] w-7 bg-[var(--accent-terracotta)]"
+            aria-hidden="true"
+          />
           <h1
             id="masuk-heading"
-            className="text-xl font-semibold tracking-tight text-[var(--ink-primary)]"
+            className="font-editorial mt-5 text-2xl font-bold text-[var(--brand-navy)] sm:text-3xl"
           >
             Masuk ke TryoutCPNS
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
-            Simpan progres, lanjutkan di perangkat lain, dan tinjau pembahasan
-            kapan saja.
+            Simpan riwayat percobaan dan lanjutkan pengerjaan dari perangkat
+            lain.
           </p>
 
           {expired && (
@@ -234,7 +276,7 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
               type="button"
               onClick={handleGoogleSignIn}
               disabled={!isOnline || isBusy}
-              className="flex min-h-[44px] w-full items-center justify-center gap-2.5 rounded-lg bg-[var(--brand-primary)] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[var(--brand-hover)] disabled:cursor-not-allowed disabled:opacity-60"
+              className="flex min-h-[44px] w-full items-center justify-center gap-2.5 rounded-lg bg-[var(--brand-primary)] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[var(--brand-hover)] disabled:opacity-60"
             >
               {googlePending ? (
                 <>
@@ -258,11 +300,17 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
               )}
             </button>
 
+            <div className="flex items-center gap-3 pt-1" aria-hidden="true">
+              <span className="h-px flex-1 bg-[var(--border-default)]" />
+              <span className="text-xs text-[var(--ink-secondary)]">atau</span>
+              <span className="h-px flex-1 bg-[var(--border-default)]" />
+            </div>
+
             <button
               type="button"
               onClick={handleGuestEnter}
               disabled={!isOnline || isBusy}
-              className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 py-2.5 text-sm font-medium text-[var(--ink-primary)] transition-colors hover:border-[var(--brand-primary)] hover:bg-[var(--brand-tint)]/50 disabled:cursor-not-allowed disabled:opacity-60"
+              className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg border border-[var(--flag-accent)] bg-[var(--flag-tint)] px-4 py-2.5 text-sm font-semibold text-[var(--flag-accent)] transition-colors hover:bg-[var(--danger-tint)] disabled:opacity-60"
             >
               {guestPending ? (
                 <>
@@ -273,16 +321,21 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
                 <span>Coba sebagai Tamu (Pratinjau 15 Soal)</span>
               )}
             </button>
+          </div>
 
-            <p className="text-center text-xs text-[var(--ink-secondary)]">
-              Mode Tamu membatasi paket ke 15 soal pratinjau (4 TWK, 5 TIU, 6 TKP)
-              tanpa menyimpan progres maupun riwayat.
+          <div className="mt-6 space-y-3 border-t border-[var(--border-default)] pt-5 text-xs leading-relaxed text-[var(--ink-secondary)]">
+            <p>
+              Mode Tamu membuka 15 soal pratinjau (4 TWK, 5 TIU, 6 TKP). Progres
+              dan riwayat tidak disimpan setelah halaman ditutup.
+            </p>
+            <p className="border-t border-[var(--border-default)] pt-3">
+              Latihan mandiri. Hasil di sini bukan dokumen resmi BKN.
             </p>
           </div>
 
           {allowDevLogin && (
             <div className="mt-6 border-t border-[var(--border-default)] pt-6">
-              <p className="text-xs font-medium uppercase tracking-wide text-[var(--ink-secondary)]">
+              <p className="text-xs font-semibold text-[var(--ink-secondary)]">
                 Masuk Pengembang / Uji Otomatis
               </p>
 
