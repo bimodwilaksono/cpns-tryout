@@ -25,6 +25,11 @@ export default [
   ),
   route("api/results/:attemptId/pdf", "routes/api.results.$attemptId.pdf.ts"),
   route("api/assets/:assetId", "routes/api.assets.$assetId.ts"),
+  route("tryout/:attemptId", "routes/tryout.$attemptId.tsx"),
+  route(
+    "riwayat/:attemptId/pembahasan",
+    "routes/riwayat.$attemptId.pembahasan.tsx"
+  ),
   layout("routes/_app.tsx", [
     route("paket", "routes/_app.paket._index.tsx"),
     route("paket/:packageKey", "routes/_app.paket.$packageKey.tsx"),
