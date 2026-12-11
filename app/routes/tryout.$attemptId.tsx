@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { redirect, useNavigate } from "react-router";
-import { ChevronLeft, ChevronRight, Eraser, Flag } from "lucide-react";
+import { Eraser, Flag } from "lucide-react";
 import type { Route } from "./+types/tryout.$attemptId";
 import { getDb } from "~/db";
 import { requirePageUser } from "~/lib/session.server";
@@ -25,6 +25,7 @@ import { KeyboardShortcutsDialog } from "~/features/attempt/components/KeyboardS
 import type {
   AttemptCompletionInfo,
   AttemptView,
+  SaveStatus,
 } from "~/features/attempt/types";
 
 export async function loader({ request, params }: Route.LoaderArgs) {
@@ -65,6 +66,26 @@ function isTextEntry(target: EventTarget | null): boolean {
     return type !== "radio" && type !== "checkbox" && type !== "button";
   }
   return false;
+}
+
+function examStatusNote(saveStatus: SaveStatus, answered: boolean): string {
+  const base = answered ? "Dijawab" : "Belum dijawab";
+  switch (saveStatus) {
+    case "saved":
+      return `${base}, tersimpan otomatis`;
+    case "saving":
+      return "Menyimpan…";
+    case "offline_queued":
+      return `${base}, antre kirim`;
+    case "reconnecting":
+      return "Menyambungkan ulang…";
+    case "error":
+      return `${base}, gagal tersimpan`;
+    case "conflict":
+      return "Jawaban perlu dicek";
+    default:
+      return base;
+  }
 }
 
 export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) {
@@ -296,6 +317,9 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
   const actionBtn =
     "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 text-sm font-medium text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] disabled:cursor-not-allowed disabled:opacity-50";
 
+  const primaryBtn =
+    "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg bg-[var(--brand-primary)] px-4 text-sm font-semibold text-white hover:bg-[var(--brand-hover)] disabled:cursor-not-allowed disabled:opacity-50";
+
   const flagBtnClass = `inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg border px-4 text-sm font-medium disabled:cursor-not-allowed disabled:opacity-50 ${
     isFlagged
       ? "border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[var(--flag-accent)]"
@@ -314,6 +338,7 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
       <TimerAnnouncer remainingMs={ctrl.remainingMs} />
       <AttemptTopBar
         packageTitle={attempt.packageTitle}
+        mobileCounter={`${currentItem.section} ${currentIndex + 1}/${total}`}
         saveStatus={ctrl.saveStatus}
         lastSavedAtMs={state.lastSavedAtMs}
         pendingCount={ctrl.pendingCount}
@@ -321,6 +346,7 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
         tier={ctrl.urgencyTier}
         deadlineAt={attempt.deadlineAt}
         onOpenShortcuts={() => setShortcutsOpen(true)}
+        onOpenNavigator={() => setSheetOpen(true)}
       />
 
       <div className="mx-auto grid max-w-6xl gap-4 px-3 py-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-6">
@@ -346,7 +372,6 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
             {...navProps}
             open={sheetOpen}
             onOpenChange={setSheetOpen}
-            sectionChipLabel={`${currentItem.section} · ${currentIndex + 1}/${total}`}
           />
 
           <article className="space-y-6 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-4 sm:p-6">
@@ -355,6 +380,7 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
               number={currentIndex + 1}
               total={total}
               isFlagged={isFlagged}
+              statusNote={examStatusNote(ctrl.saveStatus, selectedKey !== null)}
               headingRef={headingRef}
             />
             <AnswerOptionList
@@ -365,14 +391,13 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
             />
           </article>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="hidden items-center gap-2 lg:flex">
             <button
               type="button"
               onClick={goPrev}
               disabled={currentIndex === 0}
-              className={`${actionBtn} hidden lg:inline-flex`}
+              className={actionBtn}
             >
-              <ChevronLeft className="h-4 w-4" aria-hidden="true" />
               Sebelumnya
             </button>
             <button
@@ -380,10 +405,10 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
               onClick={handleToggleFlag}
               disabled={locked}
               aria-pressed={isFlagged}
-              className={`${flagBtnClass} hidden lg:inline-flex`}
+              className={flagBtnClass}
             >
               <Flag className="h-4 w-4" aria-hidden="true" />
-              Tandai untuk ditinjau
+              {isFlagged ? "Ditandai" : "Tandai untuk ditinjau"}
             </button>
             <button
               type="button"
@@ -398,10 +423,9 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
               type="button"
               onClick={goNext}
               disabled={currentIndex >= total - 1}
-              className={`${actionBtn} ml-auto hidden lg:inline-flex`}
+              className={`${primaryBtn} ml-auto`}
             >
               Selanjutnya
-              <ChevronRight className="h-4 w-4" aria-hidden="true" />
             </button>
           </div>
         </main>
@@ -430,9 +454,8 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
           type="button"
           onClick={goPrev}
           disabled={currentIndex === 0}
-          className={`${actionBtn} flex-1`}
+          className={`${actionBtn} flex-1 px-2`}
         >
-          <ChevronLeft className="h-4 w-4" aria-hidden="true" />
           Prev
         </button>
         <button
@@ -440,7 +463,7 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
           onClick={handleToggleFlag}
           disabled={locked}
           aria-pressed={isFlagged}
-          className={`${flagBtnClass} flex-1`}
+          className={`${flagBtnClass} flex-1 px-2`}
         >
           <Flag className="h-4 w-4" aria-hidden="true" />
           Tandai
@@ -449,10 +472,9 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
           type="button"
           onClick={goNext}
           disabled={currentIndex >= total - 1}
-          className={`${actionBtn} flex-1`}
+          className={`${primaryBtn} flex-1 px-2`}
         >
           Next
-          <ChevronRight className="h-4 w-4" aria-hidden="true" />
         </button>
       </nav>
 

@@ -34,12 +34,15 @@ export function ImageLightbox({
     }
   };
 
+  const controlButton =
+    "inline-flex h-9 w-9 items-center justify-center rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] disabled:opacity-40 disabled:hover:bg-[var(--bg-surface)]";
+
   return (
     <figure
-      className={`rounded-lg border border-[var(--border-default)] bg-white p-3 ${className}`.trim()}
+      className={`rounded-xl border border-[var(--border-default)] bg-[var(--bg-subtle)] p-3 ${className}`.trim()}
     >
       <div className="flex flex-col items-center gap-2">
-        <div className="flex w-full justify-center overflow-x-auto bg-white">
+        <div className="flex w-full justify-center overflow-x-auto rounded-lg bg-[var(--bg-surface)] p-2">
           <img
             src={src}
             alt={altText}
@@ -63,7 +66,7 @@ export function ImageLightbox({
             <Dialog.Trigger asChild>
               <button
                 type="button"
-                className="inline-flex min-h-9 items-center gap-1.5 rounded-md border border-[var(--border-default)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-medium text-[var(--ink-primary)] transition-colors hover:border-[var(--border-strong)] hover:bg-[var(--bg-subtle)]"
+                className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--ink-primary)] transition-colors hover:bg-[var(--bg-subtle)]"
               >
                 <ZoomIn className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Perbesar gambar</span>
@@ -71,7 +74,7 @@ export function ImageLightbox({
             </Dialog.Trigger>
 
             <Dialog.Portal>
-              <Dialog.Overlay className="fixed inset-0 z-50 bg-black/60 backdrop-blur-[1px]" />
+              <Dialog.Overlay className="fixed inset-0 z-50 bg-black/60" />
               <Dialog.Content
                 className="fixed inset-4 z-50 m-auto flex max-h-[90vh] max-w-4xl flex-col rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] shadow-xl focus:outline-none"
                 aria-describedby={caption ? undefined : "lightbox-desc"}
@@ -92,7 +95,7 @@ export function ImageLightbox({
                       onClick={() => setZoomIndex((idx) => Math.max(0, idx - 1))}
                       disabled={zoomIndex === 0}
                       aria-label="Perkecil gambar"
-                      className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] disabled:opacity-40"
+                      className={controlButton}
                     >
                       <ZoomOut className="h-4 w-4" aria-hidden="true" />
                     </button>
@@ -106,7 +109,7 @@ export function ImageLightbox({
                       }
                       disabled={zoomIndex === ZOOM_STEPS.length - 1}
                       aria-label="Perbesar gambar"
-                      className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] disabled:opacity-40"
+                      className={controlButton}
                     >
                       <ZoomIn className="h-4 w-4" aria-hidden="true" />
                     </button>
@@ -115,7 +118,7 @@ export function ImageLightbox({
                       onClick={() => setZoomIndex(0)}
                       disabled={zoomIndex === 0}
                       aria-label="Reset pembesaran"
-                      className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] disabled:opacity-40"
+                      className={controlButton}
                     >
                       <RotateCcw className="h-4 w-4" aria-hidden="true" />
                     </button>
@@ -123,7 +126,7 @@ export function ImageLightbox({
                       <button
                         type="button"
                         aria-label="Tutup pratinjau gambar"
-                        className="ml-1 inline-flex h-9 w-9 items-center justify-center rounded-md border border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)]"
+                        className="ml-1 inline-flex h-9 w-9 items-center justify-center rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)]"
                       >
                         <X className="h-4 w-4" aria-hidden="true" />
                       </button>
@@ -131,8 +134,8 @@ export function ImageLightbox({
                   </div>
                 </div>
 
-                <div className="flex-1 overflow-auto bg-white p-4">
-                  <div className="flex min-h-full min-w-full items-center justify-center">
+                <div className="flex-1 overflow-auto bg-[var(--bg-subtle)] p-4">
+                  <div className="flex min-h-full min-w-full items-center justify-center rounded-lg bg-[var(--bg-surface)]">
                     <img
                       src={src}
                       alt={altText}

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import * as Tabs from "@radix-ui/react-tabs";
-import { LayoutGrid, X } from "lucide-react";
+import { X } from "lucide-react";
 import { SECTION_ORDER } from "../format";
 import type { NavigatorFilter, SectionCode } from "../types";
 
@@ -35,6 +35,19 @@ function tileStateLabel(t: NavigatorTile): string {
   return "belum dijawab";
 }
 
+function tileClasses(t: NavigatorTile, isCurrent: boolean): string {
+  if (isCurrent) {
+    return "border-2 border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-navy)] font-semibold";
+  }
+  if (t.answered) {
+    return "border-[var(--success-accent)] bg-[var(--success-tint)] text-[var(--ink-primary)]";
+  }
+  if (t.flagged) {
+    return "border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[var(--flag-accent)]";
+  }
+  return "border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]";
+}
+
 function NavigatorPanel({
   tiles,
   currentId,
@@ -50,9 +63,14 @@ function NavigatorPanel({
     if (current) setSection(current.section);
   }, [current?.section]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const answeredCount = tiles.filter((t) => t.answered).length;
-  const flaggedCount = tiles.filter((t) => t.flagged).length;
-  const unansweredCount = tiles.length - answeredCount;
+  const sectionTilesAll = SECTION_ORDER.map((code) => ({
+    code,
+    tiles: tiles.filter((t) => t.section === code),
+  }));
+  const activeTiles = tiles.filter((t) => t.section === section);
+  const answeredIn = activeTiles.filter((t) => t.answered).length;
+  const flaggedIn = activeTiles.filter((t) => t.flagged).length;
+  const unansweredIn = activeTiles.length - answeredIn;
 
   return (
     <div className="flex min-h-0 flex-col gap-3">
@@ -62,15 +80,21 @@ function NavigatorPanel({
       >
         <Tabs.List
           aria-label="Bagian soal"
-          className="grid grid-cols-3 gap-1 rounded-lg bg-[var(--bg-subtle)] p-1"
+          className="flex gap-5 border-b border-[var(--border-default)]"
         >
-          {SECTION_ORDER.map((code) => (
+          {sectionTilesAll.map(({ code, tiles: sectionAll }) => (
             <Tabs.Trigger
               key={code}
               value={code}
-              className="min-h-10 rounded-md text-sm font-semibold text-[var(--ink-secondary)] data-[state=active]:bg-white data-[state=active]:text-[var(--brand-primary)] data-[state=active]:shadow-sm"
+              className="-mb-px inline-flex items-baseline gap-1 border-b-2 border-transparent pb-2 text-sm font-semibold text-[var(--ink-secondary)] hover:text-[var(--ink-primary)] data-[state=active]:border-[var(--brand-primary)] data-[state=active]:text-[var(--brand-primary)]"
             >
               {code}
+              <span
+                aria-hidden="true"
+                className="text-xs font-normal text-[var(--ink-secondary)]"
+              >
+                {sectionAll.length}
+              </span>
             </Tabs.Trigger>
           ))}
         </Tabs.List>
@@ -86,10 +110,10 @@ function NavigatorPanel({
               type="button"
               aria-pressed={filter === f.value}
               onClick={() => setFilter(f.value)}
-              className={`min-h-9 rounded-full border px-3 text-xs font-medium ${
+              className={`min-h-9 rounded-md border px-3 text-xs font-medium ${
                 filter === f.value
-                  ? "border-[var(--brand-primary)] bg-[var(--brand-primary)] text-white"
-                  : "border-[var(--border-default)] bg-white text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)]"
+                  ? "border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-primary)]"
+                  : "border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:border-[var(--border-strong)]"
               }`}
             >
               {f.label}
@@ -127,19 +151,9 @@ function NavigatorPanel({
                           aria-current={isCurrent ? "step" : undefined}
                           aria-label={`Soal ${t.number}, ${tileStateLabel(t)}`}
                           data-nav-tile={t.questionId}
-                          className={`relative flex w-full items-center justify-center rounded-md border text-sm font-semibold tabular-nums ${
+                          className={`relative flex w-full items-center justify-center rounded-md text-sm tabular-nums ${
                             touch ? "h-11 min-w-11" : "h-10"
-                          } ${
-                            t.answered
-                              ? "border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-primary)]"
-                              : t.flagged
-                                ? "border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[var(--flag-accent)]"
-                                : "border-[var(--border-default)] bg-[var(--bg-subtle)] text-[var(--ink-primary)]"
-                          } ${
-                            isCurrent
-                              ? "ring-2 ring-[var(--brand-primary)] ring-offset-2"
-                              : ""
-                          }`}
+                          } ${tileClasses(t, isCurrent)}`}
                         >
                           <span aria-hidden="true">{t.number}</span>
                           {t.answered && (
@@ -169,22 +183,66 @@ function NavigatorPanel({
         })}
       </Tabs.Root>
 
+      <p className="text-xs text-[var(--ink-secondary)]">
+        Bagian {section}: {answeredIn} terjawab, {flaggedIn} ditandai,{" "}
+        {unansweredIn} belum dijawab.
+      </p>
+
       <ul
         aria-label="Keterangan"
-        className="space-y-1 text-xs text-[var(--ink-secondary)]"
+        className="grid grid-cols-2 gap-1 text-xs text-[var(--ink-secondary)]"
       >
-        <li>✓ Terjawab ({answeredCount})</li>
-        <li>⚑ Ditandai ({flaggedCount})</li>
-        <li>□ Belum dijawab ({unansweredCount})</li>
-        <li className="font-medium text-[var(--ink-primary)]">
-          Total: {answeredCount}/{tiles.length}
+        <li className="flex items-center gap-1.5">
+          <span
+            aria-hidden="true"
+            className="inline-flex h-3.5 w-3.5 items-center justify-center rounded-[3px] border border-[var(--success-accent)] bg-[var(--success-tint)] text-[8px] text-[var(--success-accent)]"
+          >
+            ✓
+          </span>
+          Sudah dijawab
+        </li>
+        <li className="flex items-center gap-1.5">
+          <span
+            aria-hidden="true"
+            className="inline-flex h-3.5 w-3.5 items-center justify-center rounded-[3px] border border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[8px] text-[var(--flag-accent)]"
+          >
+            ⚑
+          </span>
+          Ditandai
+        </li>
+        <li className="flex items-center gap-1.5">
+          <span
+            aria-hidden="true"
+            className="inline-flex h-3.5 w-3.5 rounded-[3px] border-2 border-[var(--brand-primary)] bg-[var(--brand-tint)]"
+          />
+          Sedang dibuka
+        </li>
+        <li className="flex items-center gap-1.5">
+          <span
+            aria-hidden="true"
+            className="inline-flex h-3.5 w-3.5 rounded-[3px] border border-[var(--border-default)] bg-[var(--bg-surface)]"
+          />
+          Belum dijawab
         </li>
       </ul>
+
+      <dl className="space-y-1 border-t border-[var(--border-default)] pt-2 text-xs text-[var(--ink-secondary)]">
+        {sectionTilesAll.map(({ code, tiles: sectionAll }) => (
+          <div key={code} className="flex items-center justify-between gap-2">
+            <dt className="tabular-nums">
+              {code} {sectionAll.length} soal
+            </dt>
+            <dd className="tabular-nums">
+              {sectionAll.filter((t) => t.answered).length} terjawab
+            </dd>
+          </div>
+        ))}
+      </dl>
 
       <button
         type="button"
         onClick={onFinish}
-        className="inline-flex min-h-11 items-center justify-center rounded-lg bg-[var(--brand-primary)] px-4 text-sm font-semibold text-white hover:bg-[var(--brand-hover)]"
+        className="inline-flex min-h-11 items-center justify-center rounded-lg bg-[var(--brand-navy)] px-4 text-sm font-semibold text-white hover:bg-[var(--brand-primary)]"
       >
         Selesaikan Tryout
       </button>
@@ -207,33 +265,17 @@ export function QuestionNavigator(props: QuestionNavigatorProps) {
   );
 }
 
-/** Mobile slide-up bottom sheet (75% height). */
+/** Mobile slide-up bottom sheet (75% height). Opened from the "Daftar" button in the top bar. */
 export function QuestionNavigatorSheet({
   open,
   onOpenChange,
-  sectionChipLabel,
   ...props
 }: QuestionNavigatorProps & {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  sectionChipLabel: string;
 }) {
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
-      <div className="flex items-center justify-between gap-2 lg:hidden">
-        <span className="rounded-full bg-[var(--brand-tint)] px-3 py-1 text-xs font-semibold text-[var(--brand-primary)]">
-          {sectionChipLabel}
-        </span>
-        <Dialog.Trigger asChild>
-          <button
-            type="button"
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-white px-3 text-sm font-medium text-[var(--ink-primary)]"
-          >
-            <LayoutGrid className="h-4 w-4" aria-hidden="true" />
-            Daftar ▾
-          </button>
-        </Dialog.Trigger>
-      </div>
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 z-40 bg-black/40" />
         <Dialog.Content className="fixed inset-x-0 bottom-0 z-50 flex h-[75vh] flex-col rounded-t-2xl border-t border-[var(--border-default)] bg-[var(--bg-surface)] p-4 shadow-xl focus:outline-none">
@@ -245,7 +287,7 @@ export function QuestionNavigatorSheet({
               <button
                 type="button"
                 aria-label="Tutup navigasi soal"
-                className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[var(--border-default)]"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[var(--border-strong)]"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>

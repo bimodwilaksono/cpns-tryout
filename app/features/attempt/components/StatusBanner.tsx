@@ -25,16 +25,16 @@ function Banner({
   children,
   role = "status",
 }: {
-  tone: "warn" | "danger" | "info";
+  tone: "flag" | "danger" | "info";
   children: React.ReactNode;
   role?: "status" | "alert";
 }) {
   const toneClass =
     tone === "danger"
       ? "border-[var(--danger-accent)] bg-[var(--danger-tint)] text-[var(--danger-accent)]"
-      : tone === "warn"
-        ? "border-[var(--warn-accent)] bg-[var(--warn-tint)] text-[var(--warn-accent)]"
-        : "border-[var(--border-strong)] bg-[var(--bg-subtle)] text-[var(--ink-primary)]";
+      : tone === "flag"
+        ? "border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[var(--flag-accent)]"
+        : "border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-navy)]";
   return (
     <div
       role={role}
@@ -72,7 +72,7 @@ function BlockingOverlay({
           onPointerDownOutside={(e) => e.preventDefault()}
           className="fixed left-1/2 top-1/2 z-[61] w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-6 shadow-xl focus:outline-none"
         >
-          <Dialog.Title className="text-lg font-semibold text-[var(--ink-primary)]">
+          <Dialog.Title className="font-editorial text-lg font-bold text-[var(--ink-primary)]">
             {title}
           </Dialog.Title>
           <Dialog.Description className="mt-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
@@ -112,7 +112,7 @@ export function StatusBanner(props: StatusBannerProps) {
 
   if (!isLeaderTab) {
     banners.push(
-      <Banner key="tab" tone="warn">
+      <Banner key="tab" tone="flag">
         <Copy className="h-4 w-4 shrink-0" aria-hidden="true" />
         <span className="min-w-0 flex-1">
           Tryout ini sedang terbuka di tab lain. Tab ini hanya bisa dibaca agar
@@ -127,7 +127,7 @@ export function StatusBanner(props: StatusBannerProps) {
 
   if (!isOnline) {
     banners.push(
-      <Banner key="offline" tone="warn">
+      <Banner key="offline" tone="flag">
         <CloudOff className="h-4 w-4 shrink-0" aria-hidden="true" />
         <span className="min-w-0 flex-1">
           Koneksi terputus. Jawaban disimpan sementara di perangkat ini
@@ -138,7 +138,7 @@ export function StatusBanner(props: StatusBannerProps) {
     );
   } else if (saveStatus === "reconnecting") {
     banners.push(
-      <Banner key="reconnecting" tone="warn">
+      <Banner key="reconnecting" tone="flag">
         <RefreshCw className="h-4 w-4 shrink-0" aria-hidden="true" />
         <span className="min-w-0 flex-1">
           Menyambungkan ulang dan mengirim {pendingCount} jawaban tertunda…
@@ -179,9 +179,9 @@ export function StatusBanner(props: StatusBannerProps) {
       {conflicts.length > 0 && (
         <section
           aria-label="Perbedaan jawaban perlu dipilih"
-          className="space-y-3 rounded-lg border border-[var(--warn-accent)] bg-[var(--warn-tint)] p-3 text-sm text-[var(--ink-primary)]"
+          className="space-y-3 rounded-lg border border-[var(--flag-accent)] bg-[var(--flag-tint)] p-3 text-sm text-[var(--ink-primary)]"
         >
-          <p className="font-semibold text-[var(--warn-accent)]">
+          <p className="font-semibold text-[var(--flag-accent)]">
             Jawaban berbeda antara perangkat ini dan server
           </p>
           {conflicts.map((item) => {
@@ -240,7 +240,7 @@ export function StatusBanner(props: StatusBannerProps) {
             Masuk kembali (tab baru)
           </a>
           <button type="button" onClick={onSessionResume} className={secondaryButton}>
-            Saya sudah masuk — lanjutkan
+            Saya sudah masuk, lanjutkan
           </button>
         </BlockingOverlay>
       )}
@@ -257,7 +257,7 @@ export function StatusBanner(props: StatusBannerProps) {
           </BlockingOverlay>
         ) : (
           <BlockingOverlay
-            title="Waktu Tryout Berakhir — Anda sedang offline"
+            title="Waktu Tryout Berakhir Saat Offline"
             description="Hanya jawaban yang sudah diterima server sebelum batas waktu yang dihitung. Jawaban yang belum terkirim tidak dijanjikan akan diterima. Sambungkan internet untuk melihat hasil."
           >
             <button type="button" onClick={onRefresh} className={primaryButton}>

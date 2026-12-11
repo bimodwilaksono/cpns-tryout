@@ -10,6 +10,8 @@ export interface QuestionStimulusProps {
   number: number;
   total: number;
   isFlagged: boolean;
+  /** Short save/answer status shown in the metadata row, e.g. "Belum dijawab, tersimpan otomatis". */
+  statusNote?: string;
   headingRef: RefObject<HTMLHeadingElement | null>;
 }
 
@@ -18,42 +20,44 @@ export function QuestionStimulus({
   number,
   total,
   isFlagged,
+  statusNote,
   headingRef,
 }: QuestionStimulusProps) {
   return (
-    <div className="space-y-4">
-      <div className="space-y-0.5">
-        <p className="text-sm font-semibold text-[var(--brand-primary)]">
-          {SECTION_LABELS[item.section]} ({item.section})
+    <div className="space-y-5">
+      <div className="space-y-1.5">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-[var(--border-default)] pb-2">
+          <h2
+            ref={headingRef}
+            tabIndex={-1}
+            className="text-sm font-semibold text-[var(--ink-primary)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
+          >
+            Soal {number}
+            <span
+              aria-hidden="true"
+              className="font-normal text-[var(--ink-secondary)]"
+            >
+              {" "}
+              dari {total}
+            </span>
+          </h2>
+          <p className="flex items-center gap-3 text-xs text-[var(--ink-secondary)]">
+            {isFlagged && (
+              <span className="inline-flex items-center gap-1 font-medium text-[var(--flag-accent)]">
+                <Flag className="h-3.5 w-3.5" aria-hidden="true" />
+                Ditandai
+              </span>
+            )}
+            {statusNote && <span>{statusNote}</span>}
+          </p>
+        </div>
+        <p className="text-sm text-[var(--ink-secondary)]">
+          {item.section} · {item.subtopicLabel ?? SECTION_LABELS[item.section]}
         </p>
-        <p className="text-xs text-[var(--ink-secondary)]">
-          Soal {number} dari {total}
-        </p>
-      </div>
-
-      <div className="flex flex-wrap items-center gap-2">
-        <h2
-          ref={headingRef}
-          tabIndex={-1}
-          className="text-lg font-semibold text-[var(--ink-primary)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
-        >
-          Soal {number}
-        </h2>
-        {item.subtopicLabel && (
-          <span className="rounded-full bg-[var(--bg-subtle)] px-2.5 py-0.5 text-xs font-medium text-[var(--ink-secondary)]">
-            {item.subtopicLabel}
-          </span>
-        )}
-        {isFlagged && (
-          <span className="inline-flex items-center gap-1 rounded-full border border-[var(--flag-accent)] bg-[var(--flag-tint)] px-2.5 py-0.5 text-xs font-medium text-[var(--flag-accent)]">
-            <Flag className="h-3 w-3" aria-hidden="true" />
-            Ditandai
-          </span>
-        )}
       </div>
 
       <div className="max-w-full overflow-x-auto">
-        <div className="min-w-0 text-base leading-relaxed text-[var(--ink-primary)]">
+        <div className="max-w-[68ch] text-base leading-relaxed text-[var(--ink-primary)]">
           <RichMathText text={item.stem} mathFormat={item.mathFormat} />
         </div>
       </div>

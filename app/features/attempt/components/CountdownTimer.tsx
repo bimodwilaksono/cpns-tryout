@@ -17,17 +17,12 @@ export interface CountdownTimerProps {
   className?: string;
 }
 
-const TIER_STYLES: Record<UrgencyTier, string> = {
-  normal:
-    "border-[var(--brand-primary)] bg-[var(--brand-primary)] text-white",
-  caution:
-    "border-[var(--warn-accent)] bg-[var(--warn-tint)] text-[var(--warn-accent)]",
-  urgent:
-    "border-[var(--danger-accent)] bg-[var(--danger-tint)] text-[var(--danger-accent)]",
-  final_minute:
-    "border-[var(--danger-accent)] bg-[var(--danger-accent)] text-white",
-  expired:
-    "border-[var(--border-strong)] bg-[var(--bg-subtle)] text-[var(--ink-primary)]",
+const TIER_TEXT: Record<UrgencyTier, string> = {
+  normal: "text-[var(--brand-navy)]",
+  caution: "text-[var(--flag-accent)]",
+  urgent: "text-[var(--danger-accent)]",
+  final_minute: "text-[var(--danger-accent)]",
+  expired: "text-[var(--ink-secondary)]",
 };
 
 export const TIER_LABELS: Record<UrgencyTier, string> = {
@@ -54,7 +49,7 @@ export function CountdownTimer({
   className = "",
 }: CountdownTimerProps) {
   const clock = formatClock(remainingMs);
-  const style = TIER_STYLES[tier];
+  const tone = TIER_TEXT[tier];
 
   if (layout === "compact") {
     return (
@@ -62,7 +57,7 @@ export function CountdownTimer({
         role="timer"
         aria-label={`Sisa waktu ${clock}. ${TIER_LABELS[tier]}`}
         data-tier={tier}
-        className={`inline-flex h-10 items-center gap-1.5 rounded-lg border px-2.5 text-base font-semibold tabular-nums ${style} ${className}`.trim()}
+        className={`inline-flex items-center gap-1.5 text-lg font-bold tabular-nums ${tone} ${className}`.trim()}
       >
         <TierIcon tier={tier} />
         <span aria-hidden="true">{clock}</span>
@@ -74,20 +69,21 @@ export function CountdownTimer({
     <section
       aria-label="Sisa waktu"
       data-tier={tier}
-      className={`rounded-xl border-2 p-4 ${style} ${className}`.trim()}
+      className={`rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 ${className}`.trim()}
     >
-      <div className="flex items-center gap-1.5 text-xs font-medium uppercase tracking-wide opacity-90">
-        <TierIcon tier={tier} />
-        <span>Sisa waktu</span>
-      </div>
+      <p className="text-sm text-[var(--ink-secondary)]">Sisa waktu</p>
       <div
         role="timer"
         aria-label={`Sisa waktu ${clock}`}
-        className="mt-1 text-3xl font-semibold tabular-nums"
+        className={`mt-1 font-editorial text-4xl font-bold tabular-nums ${tone}`}
       >
         <span aria-hidden="true">{clock}</span>
       </div>
-      <p className="mt-1 text-xs opacity-90">
+      <div
+        aria-hidden="true"
+        className="mt-2 h-[3px] w-7 bg-[var(--accent-terracotta)]"
+      />
+      <p className="mt-2 text-xs text-[var(--ink-secondary)]">
         {tier === "normal" ? (
           <>Batas: {formatWibTime(deadlineAt)}</>
         ) : (

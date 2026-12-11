@@ -42,83 +42,87 @@ export function ConfirmSubmitModal({
     <Dialog.Root open={open} onOpenChange={(o) => !submitting && onOpenChange(o)}>
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 z-50 bg-black/50" />
-        <Dialog.Content className="fixed left-1/2 top-1/2 z-50 max-h-[90vh] w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-6 shadow-xl focus:outline-none">
-          <Dialog.Title className="text-lg font-semibold text-[var(--ink-primary)]">
-            Selesaikan Tryout?
-          </Dialog.Title>
-          <Dialog.Description className="mt-1 text-sm text-[var(--ink-secondary)]">
-            Ringkasan sebelum dikumpulkan. Setelah dikumpulkan, jawaban tidak
-            dapat diubah.
-          </Dialog.Description>
+        <Dialog.Content className="fixed left-1/2 top-1/2 z-50 max-h-[90vh] w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] shadow-xl focus:outline-none">
+          <div className="border-b border-[var(--border-default)] px-6 pb-4 pt-5">
+            <Dialog.Title className="font-editorial text-lg font-bold text-[var(--ink-primary)]">
+              Selesaikan Tryout?
+            </Dialog.Title>
+            <Dialog.Description className="mt-1 text-sm text-[var(--ink-secondary)]">
+              Ringkasan sebelum dikumpulkan. Setelah dikumpulkan, jawaban tidak
+              dapat diubah.
+            </Dialog.Description>
+          </div>
 
-          <ul className="mt-4 space-y-2 text-sm text-[var(--ink-primary)]">
-            <li className="flex items-center justify-between gap-2">
-              <span>Terjawab</span>
-              <span className="font-semibold tabular-nums">
-                {answeredCount} / {totalCount}
-              </span>
-            </li>
-            <li className="flex items-center justify-between gap-2">
-              <span>
-                Belum dijawab:{" "}
+          <div className="px-6 py-4">
+            <ul className="divide-y divide-[var(--border-default)] text-sm text-[var(--ink-primary)]">
+              <li className="flex items-center justify-between gap-2 py-2.5">
+                <span>Terjawab</span>
                 <span className="font-semibold tabular-nums">
-                  {unansweredCount} soal
+                  {answeredCount} / {totalCount}
                 </span>
-              </span>
-              {unansweredCount > 0 && (
-                <button type="button" onClick={onJumpUnanswered} className={linkButton}>
-                  Lihat soal kosong
-                </button>
-              )}
-            </li>
-            <li className="flex items-center justify-between gap-2">
-              <span>
-                Ditandai:{" "}
+              </li>
+              <li className="flex items-center justify-between gap-2 py-2.5">
+                <span>
+                  Belum dijawab:{" "}
+                  <span className="font-semibold tabular-nums">
+                    {unansweredCount} soal
+                  </span>
+                </span>
+                {unansweredCount > 0 && (
+                  <button type="button" onClick={onJumpUnanswered} className={linkButton}>
+                    Lihat soal kosong
+                  </button>
+                )}
+              </li>
+              <li className="flex items-center justify-between gap-2 py-2.5">
+                <span>
+                  Ditandai:{" "}
+                  <span className="font-semibold tabular-nums">
+                    {flaggedCount} soal
+                  </span>
+                </span>
+                {flaggedCount > 0 && (
+                  <button type="button" onClick={onJumpFlagged} className={linkButton}>
+                    Lihat soal ditandai
+                  </button>
+                )}
+              </li>
+              <li className="flex items-center justify-between gap-2 py-2.5">
+                <span>Sisa waktu</span>
                 <span className="font-semibold tabular-nums">
-                  {flaggedCount} soal
+                  {formatClock(remainingMs)}
                 </span>
-              </span>
-              {flaggedCount > 0 && (
-                <button type="button" onClick={onJumpFlagged} className={linkButton}>
-                  Lihat soal ditandai
-                </button>
-              )}
-            </li>
-            <li className="flex items-center justify-between gap-2">
-              <span>Sisa waktu</span>
-              <span className="font-semibold tabular-nums">
-                {formatClock(remainingMs)}
-              </span>
-            </li>
-          </ul>
+              </li>
+            </ul>
 
-          {!isOnline ? (
-            <p
-              role="alert"
-              className="mt-4 flex gap-2 rounded-lg border border-[var(--warn-accent)] bg-[var(--warn-tint)] p-3 text-sm text-[var(--warn-accent)]"
-            >
-              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-              Anda sedang offline. Sambungkan internet untuk mengumpulkan hasil;
-              jawaban Anda tetap tersimpan di perangkat ini.
-            </p>
-          ) : pendingCount > 0 ? (
-            <p className="mt-4 flex gap-2 rounded-lg border border-[var(--warn-accent)] bg-[var(--warn-tint)] p-3 text-sm text-[var(--warn-accent)]">
-              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-              {pendingCount} jawaban belum tersinkron. Kami akan menyinkronkannya
-              lebih dulu sebelum mengumpulkan.
-            </p>
-          ) : null}
+            {!isOnline ? (
+              <p
+                role="alert"
+                className="mt-4 flex gap-2 rounded-lg border border-[var(--flag-accent)] bg-[var(--flag-tint)] p-3 text-sm text-[var(--flag-accent)]"
+              >
+                <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+                Anda sedang offline. Sambungkan internet untuk mengumpulkan hasil;
+                jawaban Anda tetap tersimpan di perangkat ini.
+              </p>
+            ) : pendingCount > 0 ? (
+              <p className="mt-4 flex gap-2 rounded-lg border border-[var(--flag-accent)] bg-[var(--flag-tint)] p-3 text-sm text-[var(--flag-accent)]">
+                <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+                {pendingCount} jawaban belum tersinkron. Kami akan menyinkronkannya
+                lebih dulu sebelum mengumpulkan.
+              </p>
+            ) : null}
 
-          {errorMessage && (
-            <p
-              role="alert"
-              className="mt-4 rounded-lg border border-[var(--danger-accent)] bg-[var(--danger-tint)] p-3 text-sm text-[var(--danger-accent)]"
-            >
-              {errorMessage}
-            </p>
-          )}
+            {errorMessage && (
+              <p
+                role="alert"
+                className="mt-4 rounded-lg border border-[var(--danger-accent)] bg-[var(--danger-tint)] p-3 text-sm text-[var(--danger-accent)]"
+              >
+                {errorMessage}
+              </p>
+            )}
+          </div>
 
-          <div className="mt-6 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+          <div className="flex flex-col-reverse gap-2 border-t border-[var(--border-default)] px-6 py-4 sm:flex-row sm:justify-end">
             <Dialog.Close asChild>
               <button
                 type="button"

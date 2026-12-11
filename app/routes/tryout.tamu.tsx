@@ -4,15 +4,11 @@ import {
   AlertCircle,
   ArrowLeft,
   BookOpen,
-  CheckCircle2,
-  ChevronLeft,
-  ChevronRight,
   Download,
   Eraser,
   Flag,
   HelpCircle,
   Info,
-  LayoutGrid,
   LogIn,
   RotateCcw,
 } from "lucide-react";
@@ -76,6 +72,11 @@ function isTextEntry(target: EventTarget | null): boolean {
   }
   return false;
 }
+
+const guestActionBtn =
+  "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 text-sm font-medium text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] disabled:cursor-not-allowed disabled:opacity-50";
+const guestPrimaryBtn =
+  "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg bg-[var(--brand-primary)] px-4 text-sm font-semibold text-white hover:bg-[var(--brand-hover)] disabled:cursor-not-allowed disabled:opacity-50";
 
 export default function GuestTryoutPage() {
   const [session, setSession] = useState<StoredGuestSession | null>(null);
@@ -415,10 +416,10 @@ export default function GuestTryoutPage() {
     return (
       <main className="mx-auto flex min-h-screen max-w-lg flex-col items-center justify-center p-6 text-center">
         <div className="w-full rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-6 shadow-xs sm:p-8">
-          <div className="mx-auto inline-flex rounded-full bg-[var(--warn-tint)] px-3 py-1 text-xs font-medium text-[var(--warn-accent)]">
+          <span className="inline-flex rounded-md bg-[var(--flag-tint)] px-3 py-1 text-xs font-medium text-[var(--flag-accent)]">
             Sesi Tamu Tidak Tersimpan
-          </div>
-          <h1 className="mt-3 text-xl font-semibold text-[var(--ink-primary)]">
+          </span>
+          <h1 className="mt-3 font-editorial text-xl font-bold text-[var(--ink-primary)]">
             Pratinjau Mode Tamu telah berakhir
           </h1>
           <p className="mt-2 text-sm text-[var(--ink-secondary)]">
@@ -429,14 +430,14 @@ export default function GuestTryoutPage() {
           <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:justify-center">
             <Link
               to="/paket"
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[var(--brand-hover)]"
+              className={guestPrimaryBtn}
             >
               <RotateCcw className="h-4 w-4" aria-hidden="true" />
               <span>Mulai Pratinjau Lagi</span>
             </Link>
             <Link
               to="/masuk"
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[var(--border-default)] px-5 py-2.5 text-sm font-medium text-[var(--ink-primary)] hover:border-[var(--brand-primary)]"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-5 text-sm font-medium text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)]"
             >
               <LogIn className="h-4 w-4" aria-hidden="true" />
               <span>Masuk dengan Google</span>
@@ -456,18 +457,15 @@ export default function GuestTryoutPage() {
           <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-3 px-4 sm:px-6">
             <Link
               to="/paket"
-              className="text-lg font-semibold tracking-tight text-[var(--brand-primary)]"
+              className="font-editorial text-lg font-bold text-[var(--brand-navy)]"
             >
               TryoutCPNS
             </Link>
             <div className="flex items-center gap-2">
-              <span className="rounded-full bg-[var(--warn-tint)] px-2.5 py-1 text-xs font-medium text-[var(--warn-accent)]">
+              <span className="rounded-md bg-[var(--flag-tint)] px-2.5 py-1 text-xs font-medium text-[var(--flag-accent)]">
                 Mode Tamu · Tidak Tersimpan
               </span>
-              <Link
-                to="/masuk"
-                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-[var(--brand-primary)] px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-[var(--brand-hover)]"
-              >
+              <Link to="/masuk" className={guestPrimaryBtn}>
                 <LogIn className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Masuk</span>
               </Link>
@@ -475,32 +473,29 @@ export default function GuestTryoutPage() {
           </div>
         </header>
 
-        <main className="mx-auto max-w-5xl space-y-6 px-4 py-6 sm:px-6 sm:py-8">
-          <section className="rounded-xl border border-[var(--warn-accent)]/30 bg-[var(--warn-tint)]/70 p-4 text-sm text-[var(--ink-primary)]">
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-              <p className="flex items-start gap-2">
-                <Info
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[var(--warn-accent)]"
-                  aria-hidden="true"
-                />
-                <span>
-                  <strong>Hasil Pratinjau Mode Tamu tidak disimpan ke Riwayat</strong>{" "}
-                  dan akan hilang saat tab ini ditutup. Masuk dengan Google untuk
-                  paket penuh 110 soal & riwayat lintas perangkat.
-                </span>
-              </p>
-              <Link
-                to="/masuk"
-                className="inline-flex min-h-[40px] shrink-0 items-center justify-center rounded-lg bg-[var(--brand-primary)] px-4 py-2 text-xs font-semibold text-white hover:bg-[var(--brand-hover)]"
-              >
-                Masuk untuk Paket Penuh 110 Soal
-              </Link>
-            </div>
-          </section>
+        <div className="border-b border-[var(--flag-accent)]/30 bg-[var(--flag-tint)]">
+          <div className="mx-auto flex max-w-5xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+            <p className="flex items-start gap-2 text-sm text-[var(--flag-accent)]">
+              <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+              <span>
+                Mode Tamu · Progres tidak disimpan. Hasil pratinjau ini hilang
+                saat tab ditutup. Masuk untuk paket penuh 110 soal dan riwayat
+                lintas perangkat.
+              </span>
+            </p>
+            <Link
+              to="/masuk"
+              className="inline-flex min-h-10 shrink-0 items-center justify-center rounded-lg bg-[var(--accent-terracotta)] px-4 text-sm font-semibold text-white hover:opacity-90"
+            >
+              Masuk untuk 110 soal
+            </Link>
+          </div>
+        </div>
 
+        <main className="mx-auto max-w-5xl space-y-6 px-4 py-6 sm:px-6 sm:py-8">
           <header className="space-y-1">
-            <h1 className="text-2xl font-semibold tracking-tight">
-              Hasil Pratinjau — {summary.packageTitle}
+            <h1 className="font-editorial text-2xl font-bold tracking-tight">
+              Hasil Pratinjau · {summary.packageTitle}
             </h1>
             <p className="text-xs text-[var(--ink-secondary)]">
               Aturan referensi: {summary.regulationCode} · Penyelesaian:{" "}
@@ -525,7 +520,7 @@ export default function GuestTryoutPage() {
                   <span className="text-xs text-[var(--ink-secondary)]">
                     Skor Pratinjau Total
                   </span>
-                  <p className="tabular-nums text-3xl font-bold">
+                  <p className="tabular-nums text-3xl font-bold text-[var(--brand-navy)]">
                     {summary.totalScore}{" "}
                     <span className="text-base font-normal text-[var(--ink-secondary)]">
                       / {summary.maxTotalScore}
@@ -538,7 +533,7 @@ export default function GuestTryoutPage() {
                 <button
                   type="button"
                   onClick={() => setViewMode("review")}
-                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[var(--brand-hover)]"
+                  className={guestPrimaryBtn}
                 >
                   <BookOpen className="h-4 w-4" aria-hidden="true" />
                   <span>Lihat Pembahasan ({graded.review.items.length} Soal)</span>
@@ -547,7 +542,7 @@ export default function GuestTryoutPage() {
                   type="button"
                   onClick={handleDownloadPdf}
                   disabled={pdfDownloading}
-                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-5 py-2.5 text-sm font-semibold text-[var(--ink-primary)] hover:border-[var(--brand-primary)] disabled:opacity-60"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-5 text-sm font-semibold text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] disabled:opacity-60"
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />
                   <span>
@@ -597,7 +592,7 @@ export default function GuestTryoutPage() {
                   </div>
                   <p className="mt-3 tabular-nums text-xs text-[var(--ink-secondary)]">
                     {sec.section === "TKP"
-                      ? `Terjawab: ${sec.answeredCount} · Kosong: ${sec.blankCount} (bobot 1–5)`
+                      ? `Terjawab: ${sec.answeredCount} · Kosong: ${sec.blankCount} (bobot 1 sampai 5)`
                       : `Benar: ${sec.correctCount ?? 0} · Salah: ${sec.wrongCount ?? 0} · Kosong: ${sec.blankCount}`}
                   </p>
                 </article>
@@ -619,7 +614,7 @@ export default function GuestTryoutPage() {
             <button
               type="button"
               onClick={() => setViewMode("results")}
-              className="inline-flex min-h-[40px] items-center gap-1.5 text-sm font-medium text-[var(--ink-primary)] hover:text-[var(--brand-primary)]"
+              className="inline-flex min-h-10 items-center gap-1.5 text-sm font-medium text-[var(--ink-primary)] hover:text-[var(--brand-primary)]"
             >
               <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               <span>Kembali ke Hasil</span>
@@ -629,14 +624,14 @@ export default function GuestTryoutPage() {
                 type="button"
                 onClick={handleDownloadPdf}
                 disabled={pdfDownloading}
-                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-[var(--border-default)] px-3 py-1.5 text-xs font-medium text-[var(--ink-primary)] hover:border-[var(--brand-primary)]"
+                className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-[var(--border-strong)] px-3 text-xs font-medium text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] disabled:opacity-60"
               >
                 <Download className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Unduh PDF</span>
               </button>
               <Link
                 to="/masuk"
-                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-[var(--brand-primary)] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[var(--brand-hover)]"
+                className="inline-flex min-h-10 items-center gap-1.5 rounded-lg bg-[var(--brand-primary)] px-3 text-xs font-semibold text-white hover:bg-[var(--brand-hover)]"
               >
                 <span>Masuk</span>
               </Link>
@@ -646,19 +641,24 @@ export default function GuestTryoutPage() {
 
         <main className="mx-auto max-w-5xl space-y-5 px-4 py-6 sm:px-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <h1 className="text-xl font-semibold">
+            <h1 className="font-editorial text-xl font-bold">
               Pembahasan Pratinjau Mode Tamu ({graded.review.items.length} Soal)
             </h1>
-            <div className="flex flex-wrap gap-1.5">
+            <div
+              role="group"
+              aria-label="Filter bagian pratinjau"
+              className="flex gap-4 border-b border-[var(--border-default)]"
+            >
               {(["ALL", "TWK", "TIU", "TKP"] as const).map((sec) => (
                 <button
                   key={sec}
                   type="button"
+                  aria-pressed={reviewSection === sec}
                   onClick={() => setReviewSection(sec)}
-                  className={`min-h-[36px] rounded-full px-3 text-xs font-medium ${
+                  className={`-mb-px border-b-2 pb-2 text-sm font-semibold ${
                     reviewSection === sec
-                      ? "bg-[var(--brand-primary)] text-white"
-                      : "border border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-primary)]"
+                      ? "border-[var(--brand-primary)] text-[var(--brand-primary)]"
+                      : "border-transparent text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
                   }`}
                 >
                   {sec === "ALL" ? "Semua Bagian" : sec}
@@ -671,8 +671,8 @@ export default function GuestTryoutPage() {
             {(
               [
                 ["all", "Semua"],
-                ["needs_review", "Salah / Belum Maksimal"],
-                ["correct", "Benar / Maks"],
+                ["needs_review", "Perlu ditinjau"],
+                ["correct", "Skor maksimal"],
                 ["blank", "Kosong"],
                 ["flagged", "Ditandai"],
               ] as const
@@ -680,11 +680,12 @@ export default function GuestTryoutPage() {
               <button
                 key={val}
                 type="button"
+                aria-pressed={reviewStatus === val}
                 onClick={() => setReviewStatus(val)}
-                className={`min-h-[34px] rounded-full px-3 text-xs font-medium ${
+                className={`min-h-9 rounded-md px-3 text-xs font-medium ${
                   reviewStatus === val
-                    ? "bg-[var(--brand-tint)] text-[var(--brand-primary)] ring-1 ring-[var(--brand-primary)]"
-                    : "border border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]"
+                    ? "border border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-primary)]"
+                    : "border border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)]"
                 }`}
               >
                 {label}
@@ -699,21 +700,16 @@ export default function GuestTryoutPage() {
           ) : (
             <div className="grid gap-5 lg:grid-cols-[1fr_280px]">
               <article className="space-y-5 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 sm:p-6">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <h2 className="text-lg font-semibold">
-                      Soal {activeReview.position} · {activeReview.section}
-                    </h2>
-                    <span className="rounded-full bg-[var(--bg-subtle)] px-2.5 py-0.5 text-xs text-[var(--ink-secondary)]">
-                      {activeReview.subtopicLabel}
-                    </span>
-                  </div>
-                  <span className="tabular-nums rounded-full bg-[var(--brand-tint)] px-3 py-1 text-xs font-semibold text-[var(--brand-primary)]">
-                    Skor: +{activeReview.awardedPoints} / +{activeReview.maxPoints}
-                  </span>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[var(--border-default)] pb-2">
+                  <h2 className="text-sm font-semibold">
+                    Soal {activeReview.position}
+                  </h2>
+                  <p className="text-xs text-[var(--ink-secondary)]">
+                    {activeReview.section} · {activeReview.subtopicLabel}
+                  </p>
                 </div>
 
-                <div className="max-w-[70ch] text-base leading-relaxed">
+                <div className="max-w-[68ch] text-base leading-relaxed">
                   <RichMathText
                     text={activeReview.stem}
                     mathFormat={activeReview.mathFormat}
@@ -740,81 +736,110 @@ export default function GuestTryoutPage() {
                     </div>
                   )}
 
-                <div className="space-y-2">
+                <ul
+                  aria-label={`Pilihan jawaban soal ${activeReview.position}`}
+                  className="space-y-2.5"
+                >
                   {activeReview.options.map((opt) => {
                     const isSelected = activeReview.selectedOptionKey === opt.key;
                     const isBest = opt.key === activeReview.bestOptionKey;
                     const isTkp = activeReview.section === "TKP";
 
-                    let boxClass =
+                    let rowClass =
                       "border-[var(--border-default)] bg-[var(--bg-surface)]";
+                    let scoreClass = "text-[var(--ink-secondary)]";
                     if (isBest) {
-                      boxClass =
-                        "border-[var(--success-accent)] bg-[var(--success-tint)]/60";
-                    } else if (isSelected && !isTkp) {
-                      boxClass =
-                        "border-[var(--danger-accent)] bg-[var(--danger-tint)]/60";
+                      rowClass =
+                        "border-[var(--success-accent)] bg-[var(--success-tint)]";
+                      scoreClass = "text-[var(--success-accent)]";
                     } else if (isSelected && isTkp) {
-                      boxClass =
-                        "border-[var(--brand-primary)] bg-[var(--brand-tint)]/60";
+                      rowClass =
+                        "border-[var(--brand-primary)] bg-[var(--brand-tint)]";
+                      scoreClass = "text-[var(--brand-primary)]";
+                    } else if (isSelected) {
+                      rowClass =
+                        "border-[var(--danger-accent)] bg-[var(--danger-tint)]";
+                      scoreClass = "text-[var(--danger-accent)]";
                     }
 
                     return (
-                      <div
+                      <li
                         key={opt.key}
-                        className={`rounded-lg border-2 px-3.5 py-3 text-sm ${boxClass}`}
+                        className={`flex flex-wrap items-start justify-between gap-3 rounded-lg border-2 px-3.5 py-3 text-sm ${rowClass}`}
                       >
-                        <div className="flex flex-wrap items-start justify-between gap-2">
-                          <div className="flex items-start gap-2.5">
-                            <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[var(--bg-subtle)] text-xs font-semibold">
-                              {opt.key}
+                        <div className="flex min-w-0 flex-1 items-start gap-2.5">
+                          <span
+                            aria-hidden="true"
+                            className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md border text-xs font-semibold ${
+                              isSelected && (isTkp || isBest)
+                                ? "border-[var(--brand-primary)] bg-[var(--brand-primary)] text-white"
+                                : "border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--ink-primary)]"
+                            }`}
+                          >
+                            {opt.key}
+                          </span>
+                          <div className="min-w-0 space-y-1">
+                            <RichMathText
+                              text={opt.text}
+                              mathFormat={activeReview.mathFormat}
+                            />
+                            <span className="flex flex-wrap items-center gap-1.5 text-xs font-medium">
+                              {isBest && (
+                                <span className="text-[var(--success-accent)]">
+                                  ✓ Skor Tertinggi
+                                </span>
+                              )}
+                              {isSelected && (
+                                <span
+                                  className={
+                                    isTkp || isBest
+                                      ? "text-[var(--brand-primary)]"
+                                      : "text-[var(--danger-accent)]"
+                                  }
+                                >
+                                  {isTkp || isBest
+                                    ? "✓ Pilihan Anda"
+                                    : "✗ Jawaban Anda"}
+                                </span>
+                              )}
                             </span>
-                            <div>
-                              <RichMathText
-                                text={opt.text}
-                                mathFormat={activeReview.mathFormat}
-                              />
-                            </div>
-                          </div>
-                          <div className="flex shrink-0 flex-wrap items-center gap-1.5">
-                            {isSelected && (
-                              <span className="rounded-full bg-[var(--ink-primary)] px-2 py-0.5 text-[11px] font-medium text-white">
-                                Jawaban Anda
-                              </span>
-                            )}
-                            {isBest && !isTkp && (
-                              <span className="inline-flex items-center gap-1 rounded-full bg-[var(--success-accent)] px-2 py-0.5 text-[11px] font-medium text-white">
-                                <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
-                                <span>Kunci Jawaban</span>
-                              </span>
-                            )}
-                            {isTkp && (
-                              <span className="tabular-nums rounded-full bg-[var(--bg-subtle)] px-2 py-0.5 text-[11px] font-semibold text-[var(--ink-primary)]">
-                                +{opt.points} poin
-                              </span>
-                            )}
                           </div>
                         </div>
-                      </div>
+                        {isTkp && (
+                          <span
+                            className={`shrink-0 text-sm font-semibold tabular-nums ${scoreClass}`}
+                          >
+                            +{opt.points} poin
+                          </span>
+                        )}
+                      </li>
                     );
                   })}
-                </div>
+                </ul>
 
-                <div className="rounded-lg border border-[var(--border-default)] bg-[var(--bg-subtle)]/60 p-4 text-sm">
-                  <h3 className="font-semibold text-[var(--ink-primary)]">
+                <section
+                  aria-label="Pembahasan"
+                  className="space-y-3 rounded-lg border-l-[3px] border-l-[var(--brand-primary)] bg-[var(--bg-subtle)] p-4"
+                >
+                  <h3 className="font-editorial text-base font-bold text-[var(--brand-navy)]">
                     Pembahasan
                   </h3>
-                  <p className="mt-1 font-medium text-[var(--brand-primary)]">
-                    {activeReview.explanation.summary}
-                  </p>
-                  <div className="mt-2 leading-relaxed text-[var(--ink-primary)]">
+                  <p className="font-medium leading-relaxed text-[var(--ink-primary)]">
                     <RichMathText
-                      text={activeReview.explanation.rationale}
+                      text={activeReview.explanation.summary}
                       mathFormat={activeReview.mathFormat}
                     />
-                  </div>
+                  </p>
+                  {activeReview.explanation.rationale && (
+                    <p className="text-sm leading-relaxed text-[var(--ink-primary)]">
+                      <RichMathText
+                        text={activeReview.explanation.rationale}
+                        mathFormat={activeReview.mathFormat}
+                      />
+                    </p>
+                  )}
                   {activeReview.explanation.optionRationales && (
-                    <dl className="mt-3 space-y-1.5 border-t border-[var(--border-default)] pt-3 text-xs">
+                    <dl className="mt-2 space-y-1.5 border-t border-[var(--border-default)] pt-3 text-xs">
                       {Object.entries(
                         activeReview.explanation.optionRationales
                       ).map(([k, desc]) => (
@@ -827,16 +852,15 @@ export default function GuestTryoutPage() {
                       ))}
                     </dl>
                   )}
-                </div>
+                </section>
 
                 <div className="flex items-center justify-between pt-2">
                   <button
                     type="button"
                     disabled={reviewIdx === 0}
                     onClick={() => setReviewIdx((i) => Math.max(0, i - 1))}
-                    className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[var(--border-default)] px-4 py-2 text-sm font-medium disabled:opacity-40"
+                    className={guestActionBtn}
                   >
-                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                     <span>Sebelumnya</span>
                   </button>
                   <span className="tabular-nums text-xs text-[var(--ink-secondary)]">
@@ -850,16 +874,17 @@ export default function GuestTryoutPage() {
                         Math.min(filteredReviewItems.length - 1, i + 1)
                       )
                     }
-                    className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg bg-[var(--brand-primary)] px-4 py-2 text-sm font-semibold text-white disabled:opacity-40"
+                    className={guestPrimaryBtn}
                   >
                     <span>Selanjutnya</span>
-                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
                   </button>
                 </div>
               </article>
 
               <aside className="h-fit rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-4">
-                <h2 className="text-sm font-semibold">Daftar Soal Pratinjau</h2>
+                <h2 className="font-editorial text-sm font-bold text-[var(--brand-navy)]">
+                  Navigator pembahasan
+                </h2>
                 <div className="mt-3 grid grid-cols-5 gap-2">
                   {filteredReviewItems.map((it, i) => {
                     const active = i === reviewIdx;
@@ -868,14 +893,16 @@ export default function GuestTryoutPage() {
                         key={it.questionId}
                         type="button"
                         onClick={() => setReviewIdx(i)}
-                        className={`flex h-10 items-center justify-center rounded-lg border text-xs font-semibold tabular-nums ${
+                        aria-current={active ? "step" : undefined}
+                        aria-label={`Soal ${it.position}, ${it.section}`}
+                        className={`flex h-10 items-center justify-center rounded-md border text-xs font-semibold tabular-nums ${
                           active
-                            ? "border-[var(--brand-primary)] bg-[var(--brand-primary)] text-white"
+                            ? "border-2 border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-navy)]"
                             : it.selectedOptionKey === null
-                              ? "border-[var(--border-default)] bg-[var(--bg-subtle)] text-[var(--ink-secondary)]"
+                              ? "border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]"
                               : it.awardedPoints === it.maxPoints
-                                ? "border-[var(--success-accent)] bg-[var(--success-tint)] text-[var(--success-accent)]"
-                                : "border-[var(--warn-accent)] bg-[var(--warn-tint)] text-[var(--warn-accent)]"
+                                ? "border-[var(--success-accent)] bg-[var(--success-tint)] text-[var(--ink-primary)]"
+                                : "border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[var(--flag-accent)]"
                         }`}
                       >
                         {it.position}
@@ -901,10 +928,10 @@ export default function GuestTryoutPage() {
     <div className="flex min-h-screen flex-col bg-[var(--bg-canvas)] text-[var(--ink-primary)]">
       <TimerAnnouncer remainingMs={remainingMs} />
 
-      <header className="sticky top-0 z-30 border-b border-[var(--border-default)] bg-[var(--bg-surface)]">
+      <header className="sticky top-0 z-30 border-b border-b-[var(--border-default)] border-t-[3px] border-t-[var(--brand-navy)] bg-[var(--bg-surface)]">
         <div className="mx-auto flex h-14 max-w-[1200px] items-center justify-between gap-3 px-4 lg:px-6">
           <div className="flex min-w-0 items-center gap-3">
-            <span className="shrink-0 text-base font-semibold tracking-tight text-[var(--brand-primary)]">
+            <span className="shrink-0 font-editorial text-base font-bold text-[var(--brand-navy)]">
               TryoutCPNS
             </span>
             <span
@@ -913,25 +940,33 @@ export default function GuestTryoutPage() {
             >
               {session.attempt.packageTitle}
             </span>
+            {currentItem && (
+              <span className="shrink-0 text-sm font-semibold tabular-nums text-[var(--brand-navy)] lg:hidden">
+                {currentItem.section} {currentIndex + 1}/{items.length}
+              </span>
+            )}
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
-            <span className="rounded-full bg-[var(--warn-tint)] px-2.5 py-1 text-xs font-medium text-[var(--warn-accent)]">
-              Mode Tamu · Progres tidak disimpan
-            </span>
-            <div className="lg:hidden">
-              <CountdownTimer
-                remainingMs={remainingMs}
-                tier={tier}
-                deadlineAt={session.attempt.deadlineAt}
-                layout="compact"
-              />
-            </div>
+            <CountdownTimer
+              layout="compact"
+              remainingMs={remainingMs}
+              tier={tier}
+              deadlineAt={session.attempt.deadlineAt}
+              className="lg:hidden"
+            />
+            <button
+              type="button"
+              onClick={() => setSheetOpen(true)}
+              className="inline-flex min-h-11 items-center justify-center rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 text-sm font-medium text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] lg:hidden"
+            >
+              Daftar
+            </button>
             <button
               type="button"
               onClick={() => setShortcutsOpen(true)}
               aria-label="Pintasan papan ketik"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[var(--border-default)] text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)]"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[var(--border-strong)] text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)]"
             >
               <HelpCircle className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -939,35 +974,35 @@ export default function GuestTryoutPage() {
         </div>
       </header>
 
+      <div className="border-b border-[var(--flag-accent)]/30 bg-[var(--flag-tint)]">
+        <div className="mx-auto flex max-w-[1200px] flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between lg:px-6">
+          <p className="text-sm font-medium text-[var(--flag-accent)]">
+            Mode Tamu · Progres tidak disimpan
+          </p>
+          <Link
+            to="/masuk"
+            className="inline-flex min-h-10 shrink-0 items-center justify-center rounded-lg bg-[var(--accent-terracotta)] px-4 text-sm font-semibold text-white hover:opacity-90"
+          >
+            Masuk untuk 110 soal
+          </Link>
+        </div>
+      </div>
+
       <main className="mx-auto w-full max-w-[1200px] flex-1 px-4 py-5 pb-24 lg:px-6 lg:pb-10">
         {submitError && (
           <div
             role="alert"
-            className="mb-4 flex items-center gap-2 rounded-lg border border-[var(--danger-accent)]/30 bg-[var(--danger-tint)] px-4 py-3 text-sm text-[var(--danger-accent)]"
+            className="mb-4 flex items-center gap-2 rounded-lg border border-[var(--danger-accent)] bg-[var(--danger-tint)] px-4 py-3 text-sm text-[var(--danger-accent)]"
           >
             <AlertCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>{submitError}</span>
           </div>
         )}
 
-        <div className="mb-3 flex items-center justify-between gap-2 lg:hidden">
-          <span className="rounded-full bg-[var(--brand-tint)] px-3 py-1 text-xs font-semibold text-[var(--brand-primary)]">
-            {currentItem?.section} · {currentIndex + 1}/{items.length}
-          </span>
-          <button
-            type="button"
-            onClick={() => setSheetOpen(true)}
-            className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold"
-          >
-            <LayoutGrid className="h-4 w-4" aria-hidden="true" />
-            <span>Daftar Soal ({answeredCount}/{items.length})</span>
-          </button>
-        </div>
-
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_320px]">
           <div className="min-w-0 space-y-4">
             {currentItem && (
-              <article className="space-y-5 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 shadow-xs sm:p-6">
+              <article className="space-y-5 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 sm:p-6">
                 <QuestionStimulus
                   item={currentItem}
                   number={currentIndex + 1}
@@ -995,9 +1030,8 @@ export default function GuestTryoutPage() {
                     type="button"
                     disabled={currentIndex === 0}
                     onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-                    className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-4 py-2 text-sm font-medium disabled:opacity-40"
+                    className={guestActionBtn}
                   >
-                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                     <span>Sebelumnya</span>
                   </button>
 
@@ -1005,10 +1039,10 @@ export default function GuestTryoutPage() {
                     type="button"
                     aria-pressed={isFlagged}
                     onClick={() => toggleFlag(currentItem.id)}
-                    className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border px-4 py-2 text-sm font-medium ${
+                    className={`inline-flex min-h-11 items-center gap-1.5 rounded-lg border px-4 text-sm font-medium ${
                       isFlagged
                         ? "border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[var(--flag-accent)]"
-                        : "border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-primary)]"
+                        : "border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)]"
                     }`}
                   >
                     <Flag className="h-4 w-4" aria-hidden="true" />
@@ -1019,7 +1053,7 @@ export default function GuestTryoutPage() {
                     <button
                       type="button"
                       onClick={() => selectOption(currentItem.id, null)}
-                      className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3 py-2 text-sm text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)]"
+                      className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3 text-sm text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)]"
                     >
                       <Eraser className="h-4 w-4" aria-hidden="true" />
                       <span>Hapus pilihan</span>
@@ -1033,16 +1067,15 @@ export default function GuestTryoutPage() {
                     onClick={() =>
                       setCurrentIndex((i) => Math.min(items.length - 1, i + 1))
                     }
-                    className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg bg-[var(--brand-primary)] px-5 py-2 text-sm font-semibold text-white hover:bg-[var(--brand-hover)]"
+                    className={guestPrimaryBtn}
                   >
                     <span>Selanjutnya</span>
-                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
                   </button>
                 ) : (
                   <button
                     type="button"
                     onClick={() => setConfirmOpen(true)}
-                    className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg bg-[var(--brand-primary)] px-5 py-2 text-sm font-semibold text-white hover:bg-[var(--brand-hover)]"
+                    className={guestPrimaryBtn}
                   >
                     <span>Selesaikan Pratinjau</span>
                   </button>
@@ -1055,10 +1088,10 @@ export default function GuestTryoutPage() {
           <aside className="hidden lg:block" data-nav-rail>
             <div className="sticky top-20 space-y-4">
               <CountdownTimer
+                layout="card"
                 remainingMs={remainingMs}
                 tier={tier}
                 deadlineAt={session.attempt.deadlineAt}
-                layout="card"
               />
               <QuestionNavigator
                 tiles={tiles}
@@ -1078,59 +1111,54 @@ export default function GuestTryoutPage() {
       {currentItem && (
         <nav
           aria-label="Navigasi soal cepat"
-          className="fixed inset-x-0 bottom-0 z-30 border-t border-[var(--border-default)] bg-[var(--bg-surface)] px-3 py-2 lg:hidden"
+          className="fixed inset-x-0 bottom-0 z-30 flex h-16 items-center gap-2 border-t border-[var(--border-default)] bg-[var(--bg-surface)] px-3 lg:hidden"
         >
-          <div className="mx-auto flex max-w-lg items-center justify-between gap-2">
+          <button
+            type="button"
+            disabled={currentIndex === 0}
+            onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
+            className={`${guestActionBtn} flex-1 px-2`}
+          >
+            Prev
+          </button>
+          <button
+            type="button"
+            aria-pressed={isFlagged}
+            onClick={() => toggleFlag(currentItem.id)}
+            className={`inline-flex min-h-11 flex-1 items-center justify-center gap-1 rounded-lg border px-2 text-sm font-medium ${
+              isFlagged
+                ? "border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[var(--flag-accent)]"
+                : "border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--ink-primary)]"
+            }`}
+          >
+            <Flag className="h-4 w-4" aria-hidden="true" />
+            <span>Tandai</span>
+          </button>
+          {currentIndex < items.length - 1 ? (
             <button
               type="button"
-              disabled={currentIndex === 0}
-              onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-              className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-1 rounded-lg border border-[var(--border-default)] px-3 text-sm font-medium disabled:opacity-40"
+              onClick={() =>
+                setCurrentIndex((i) => Math.min(items.length - 1, i + 1))
+              }
+              className={`${guestPrimaryBtn} flex-1 px-2`}
             >
-              <ChevronLeft className="h-4 w-4" aria-hidden="true" />
-              <span>Prev</span>
+              <span>Next</span>
             </button>
+          ) : (
             <button
               type="button"
-              aria-pressed={isFlagged}
-              onClick={() => toggleFlag(currentItem.id)}
-              className={`inline-flex min-h-[44px] flex-1 items-center justify-center gap-1 rounded-lg border px-3 text-sm font-medium ${
-                isFlagged
-                  ? "border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[var(--flag-accent)]"
-                  : "border-[var(--border-default)]"
-              }`}
+              onClick={() => setConfirmOpen(true)}
+              className={`${guestPrimaryBtn} flex-1 px-2`}
             >
-              <Flag className="h-4 w-4" aria-hidden="true" />
-              <span>Tandai</span>
+              <span>Selesai</span>
             </button>
-            {currentIndex < items.length - 1 ? (
-              <button
-                type="button"
-                onClick={() =>
-                  setCurrentIndex((i) => Math.min(items.length - 1, i + 1))
-                }
-                className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-1 rounded-lg bg-[var(--brand-primary)] px-3 text-sm font-semibold text-white"
-              >
-                <span>Next</span>
-                <ChevronRight className="h-4 w-4" aria-hidden="true" />
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={() => setConfirmOpen(true)}
-                className="inline-flex min-h-[44px] flex-1 items-center justify-center rounded-lg bg-[var(--brand-primary)] px-3 text-sm font-semibold text-white"
-              >
-                <span>Selesai</span>
-              </button>
-            )}
-          </div>
+          )}
         </nav>
       )}
 
       <QuestionNavigatorSheet
         open={sheetOpen}
         onOpenChange={setSheetOpen}
-        sectionChipLabel={`${currentItem?.section ?? "TWK"} · ${currentIndex + 1}/${items.length}`}
         tiles={tiles}
         currentId={currentItem?.id ?? null}
         onSelect={(qId) => {
