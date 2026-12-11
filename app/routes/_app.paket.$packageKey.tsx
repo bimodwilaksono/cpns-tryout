@@ -427,7 +427,13 @@ export default function PackageInstructionsPage() {
             </div>
           </div>
 
-          <div className="rounded-lg border border-[var(--border-default)] bg-[var(--bg-subtle)]/50 p-3.5">
+          <div
+            className={`rounded-lg border p-3.5 ${
+              errors.acknowledged
+                ? "border-[var(--danger-accent)] bg-[var(--danger-tint)]/40"
+                : "border-[var(--border-default)] bg-[var(--bg-subtle)]/50"
+            }`}
+          >
             <Controller
               name="acknowledged"
               control={control}
