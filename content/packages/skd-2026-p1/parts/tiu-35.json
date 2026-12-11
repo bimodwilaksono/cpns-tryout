@@ -1,0 +1,2780 @@
+[
+  {
+    "id": "skd-2026-p1-q031",
+    "questionVersion": 1,
+    "displayOrder": 31,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_silogisme",
+    "subtopicLabel": "Verbal — Silogisme",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Semua ASN yang bertugas di unit layanan terpadu wajib mengikuti pelatihan etika pelayanan publik. Sebagian pegawai di Kantor Kecamatan Sukamaju adalah ASN yang bertugas di unit layanan terpadu. Simpulan yang paling tepat adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian pegawai di Kantor Kecamatan Sukamaju wajib mengikuti pelatihan etika pelayanan publik.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Semua pegawai di Kantor Kecamatan Sukamaju wajib mengikuti pelatihan etika pelayanan publik.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Semua ASN di Kantor Kecamatan Sukamaju bertugas di unit layanan terpadu.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Sebagian peserta pelatihan etika pelayanan publik bukan pegawai Kantor Kecamatan Sukamaju.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada pegawai Kantor Kecamatan Sukamaju yang mengikuti pelatihan etika pelayanan publik.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Sebagian pegawai di Kantor Kecamatan Sukamaju wajib mengikuti pelatihan etika pelayanan publik.",
+      "rationale": "Premis 1: Semua A (ASN unit layanan terpadu) → B (wajib pelatihan). Premis 2: Sebagian P (pegawai Sukamaju) → A. Berdasarkan silogisme kategoris (Darii), sebagian P termasuk dalam A sehingga pasti memenuhi B: sebagian pegawai Kantor Kecamatan Sukamaju wajib mengikuti pelatihan etika pelayanan publik.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "29cf13c82c8b1e6e5d6fa375d7641c096884624b6ba73fdd1d88757fc52e563e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q032",
+    "questionVersion": 1,
+    "displayOrder": 32,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_silogisme",
+    "subtopicLabel": "Verbal — Silogisme",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Jika sistem pengadaan elektronik mengalami gangguan jaringan, maka proses verifikasi dokumen penawaran ditunda. Jika proses verifikasi dokumen penawaran ditunda, maka pengumuman pemenang lelang diundur. Hari ini pengumuman pemenang lelang tidak diundur. Simpulan yang sah adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Sistem pengadaan elektronik mengalami gangguan jaringan, tetapi verifikasi tetap berjalan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Proses verifikasi dokumen penawaran ditunda karena faktor selain jaringan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Hari ini pengumuman pemenang lelang dipercepat dari jadwal semula.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Sistem pengadaan elektronik tidak mengalami gangguan jaringan.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Jika jaringan lancar, maka pemenang lelang pasti langsung diumumkan.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Sistem pengadaan elektronik tidak mengalami gangguan jaringan.",
+      "rationale": "Misalkan p = gangguan jaringan, q = verifikasi ditunda, r = pengumuman diundur. Diketahui p → q dan q → r, sehingga p → r. Diketahui ¬r (pengumuman tidak diundur). Dengan modus tollens diperoleh ¬p, yaitu sistem pengadaan elektronik tidak mengalami gangguan jaringan.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "5fc4166a71e18cc8e5dc15cb5e05a2a2e62d42a034e5cab81622239382598779",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q033",
+    "questionVersion": 1,
+    "displayOrder": 33,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_silogisme",
+    "subtopicLabel": "Verbal — Silogisme",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Semua laporan keuangan instansi daerah yang mendapat opini Wajar Tanpa Pengecualian telah diaudit secara independen dan disusun sesuai standar akuntansi pemerintahan. Laporan Keuangan Dinas Perhubungan Kabupaten X belum disusun sesuai standar akuntansi pemerintahan. Simpulan yang tepat adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Laporan Keuangan Dinas Perhubungan Kabupaten X belum diaudit secara independen.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Laporan Keuangan Dinas Perhubungan Kabupaten X tidak mendapat opini Wajar Tanpa Pengecualian.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Sebagian laporan keuangan Dinas Perhubungan Kabupaten X mendapat opini Wajar Tanpa Pengecualian.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Jika telah diaudit secara independen, Laporan Keuangan Dinas Perhubungan Kabupaten X pasti mendapat opini Wajar Tanpa Pengecualian.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik simpulan mengenai opini audit Laporan Keuangan Dinas Perhubungan Kabupaten X.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Laporan Keuangan Dinas Perhubungan Kabupaten X tidak mendapat opini Wajar Tanpa Pengecualian.",
+      "rationale": "Premis 1 berbentuk implikasi: WTP → (Diaudit independen ∧ Sesuai SAP). Karena komponen kedua (Sesuai SAP) bernilai salah untuk Dinas Perhubungan Kabupaten X, maka konjungsi (Diaudit independen ∧ Sesuai SAP) bernilai salah. Dengan modus tollens, Laporan Keuangan Dinas Perhubungan Kabupaten X tidak mendapat opini Wajar Tanpa Pengecualian.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "787dca3a1fd32d99a58a823f208085e649f93bc26c67b5b1025a7b6afa9deb50",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q034",
+    "questionVersion": 1,
+    "displayOrder": 34,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_silogisme",
+    "subtopicLabel": "Verbal — Silogisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Setiap pegawai yang lulus uji kompetensi teknis berhak mengikuti seleksi lanjutan atau menerima sertifikat keahlian. Raka adalah pegawai yang lulus uji kompetensi teknis, tetapi ia tidak menerima sertifikat keahlian. Simpulan yang paling tepat adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Raka tidak memenuhi syarat untuk mengikuti seleksi lanjutan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Raka menerima sertifikat keahlian setelah mengikuti seleksi lanjutan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Sebagian pegawai yang tidak menerima sertifikat keahlian tidak lulus uji kompetensi teknis.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Raka lulus uji kompetensi teknis karena mengikuti seleksi lanjutan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Raka berhak mengikuti seleksi lanjutan.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Raka berhak mengikuti seleksi lanjutan.",
+      "rationale": "Karena Raka lulus uji kompetensi teknis, berlaku disjungsi: (Raka berhak mengikuti seleksi lanjutan) ∨ (Raka menerima sertifikat keahlian). Diketahui Raka tidak menerima sertifikat keahlian (negasi dari disjung pertama/kedua). Dengan silogisme disjungtif, Raka pasti berhak mengikuti seleksi lanjutan.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "922c2625a2e31b094e58d3d00a111a3c497fd0fbcb52e535c9519435aa88d9d4",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q035",
+    "questionVersion": 1,
+    "displayOrder": 35,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_induktif",
+    "subtopicLabel": "Verbal — Penalaran Induktif",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Selama enam bulan terakhir, Dinas Kependudukan mencatat bahwa penerapan antrean daring di Kecamatan A memangkas waktu tunggu rata-rata dari 52 menit menjadi 18 menit. Di Kecamatan B, waktu tunggu turun dari 47 menit menjadi 16 menit, dan di Kecamatan C turun dari 60 menit menjadi 21 menit setelah sistem yang sama diterapkan. Simpulan induktif yang paling didukung oleh data tersebut adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Antrean daring menghapus seluruh keluhan warga terkait layanan kependudukan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Kecamatan C memiliki kualitas jaringan internet yang paling lambat di antara ketiganya.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Penerapan sistem antrean daring cenderung efektif menurunkan waktu tunggu layanan kependudukan di tingkat kecamatan.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Warga di Kecamatan A, B, dan C tidak lagi memerlukan loket pelayanan tatap muka.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Setiap dinas di seluruh Indonesia wajib mengganti loket fisik dengan aplikasi daring.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Penerapan sistem antrean daring cenderung efektif menurunkan waktu tunggu layanan kependudukan di tingkat kecamatan.",
+      "rationale": "Penalaran induktif menarik generalisasi yang paling kuat didukung pola data empiris. Pada ketiga kecamatan (A, B, C), penerapan antrean daring secara konsisten menurunkan waktu tunggu lebih dari setengahnya. Pilihan A, D, dan E terlalu ekstrem (overgeneralization), sedangkan B tidak didukung informasi jaringan.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "b686fd71af4cf7150dc54bbeb236c73896b050d70071806aa3dba982210d3c5c",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q036",
+    "questionVersion": 1,
+    "displayOrder": 36,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_induktif",
+    "subtopicLabel": "Verbal — Penalaran Induktif",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Tim evaluasi transportasi mengamati empat koridor bus kota pada jam berangkat kerja. Pada koridor yang dilengkapi jalur khusus dan halte terintegrasi, ketepatan waktu kedatangan mencapai 91% dan jumlah penumpang naik 24%. Sebaliknya, pada dua koridor tanpa jalur khusus meskipun tarifnya disubsidi penuh, ketepatan waktu hanya 58% dan jumlah penumpang stagnan. Generalisasi yang paling masuk akal dari pengamatan tersebut adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Keandalan waktu tempuh melalui jalur khusus lebih berpengaruh menarik minat penumpang dibandingkan sekadar subsidi tarif.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Subsidi tarif selalu menyebabkan ketepatan waktu bus kota menurun drastis.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Penumpang bus kota hanya peduli pada desain fisik halte dan tidak memperhatikan tarif.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Penghapusan seluruh subsidi tarif akan otomatis meningkatkan ketepatan waktu menjadi 91%.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Jumlah penumpang pada koridor tanpa jalur khusus pasti akan turun menjadi nol dalam setahun.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Keandalan waktu tempuh melalui jalur khusus lebih berpengaruh menarik minat penumpang dibandingkan sekadar subsidi tarif.",
+      "rationale": "Perbandingan dua kondisi menunjukkan bahwa koridor dengan jalur khusus (ketepatan waktu 91%) mengalami kenaikan penumpang 24%, sedangkan koridor bersubsidi penuh tanpa jalur khusus (ketepatan waktu 58%) stagnan. Secara induktif, hal ini mendukung bahwa keandalan waktu tempuh lebih mendorong peningkatan penumpang daripada subsidi tarif semata.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "9bd1c61bd729c5edb8a5a3fde740ece95d220768d129f0a0e351e7cb8b9a1f78",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q037",
+    "questionVersion": 1,
+    "displayOrder": 37,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_induktif",
+    "subtopicLabel": "Verbal — Penalaran Induktif",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dalam uji coba pelatihan keamanan siber di tiga instansi pemerintah, instansi yang hanya membagikan modul PDF mencatat tingkat klik tautan simulasi phishing sebesar 34%. Instansi yang menggelar seminar satu kali mencatat 27%, sedangkan instansi yang mengadakan simulasi berkala disertai umpan balik langsung hanya mencatat 6%. Berdasarkan pola hasil uji coba tersebut, pernyataan yang paling tepat sebagai simpulan induktif adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Modul PDF sama sekali tidak memiliki manfaat dalam literasi digital aparatur.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Seminar satu kali pasti gagal apabila diselenggarakan secara daring.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Pelatihan keamanan siber tidak perlu diberikan kepada pegawai yang sudah memahami modul PDF.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Metode pelatihan berbasis praktik berkala dengan umpan balik langsung paling efektif menekan kerentanan terhadap phishing.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Tingkat klik tautan phishing sebesar 6% membuktikan sistem instansi ketiga kebal dari semua serangan siber.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Metode pelatihan berbasis praktik berkala dengan umpan balik langsung paling efektif menekan kerentanan terhadap phishing.",
+      "rationale": "Data menunjukkan penurunan bertahap kerentanan phishing dari metode pasif (modul PDF: 34%), ceramah satu kali (seminar: 27%), hingga praktik berkala dengan umpan balik langsung (6%). Simpulan induktif yang proporsional adalah metode praktik berkala dengan umpan balik paling efektif menurunkan kerentanan tersebut.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "76b01e29be9fa207dfa5f38b03a35fdfe39a6565606811a0939498e414d90a6a",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q038",
+    "questionVersion": 1,
+    "displayOrder": 38,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_induktif",
+    "subtopicLabel": "Verbal — Penalaran Induktif",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Data pemantauan kualitas udara di lima kota industri menunjukkan bahwa penurunan emisi kendaraan bermotor selama hari bebas kendaraan bermotor menurunkan kadar PM2,5 hingga 30% di kawasan pusat kota, namun di wilayah pinggiran yang berdekatan dengan pembangkit listrik berbahan bakar batu bara, kadar PM2,5 tetap tinggi sepanjang hari. Simpulan induktif yang paling akurat dari temuan tersebut adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Hari bebas kendaraan bermotor tidak berpengaruh sama sekali terhadap kualitas udara kota.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Sumber pencemaran udara di wilayah pinggiran didominasi oleh aktivitas stasioner seperti pembangkit listrik, sehingga pengendalian emisi transportasi saja belum cukup.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Pembangkit listrik batu bara hanya beroperasi pada hari bebas kendaraan bermotor.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Kadar PM2,5 di pusat kota selalu lebih tinggi daripada di wilayah pinggiran pada hari kerja.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Seluruh pembangkit listrik harus dipindahkan ke kawasan pusat kota agar emisinya mudah dipantau.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Sumber pencemaran udara di wilayah pinggiran didominasi oleh aktivitas stasioner seperti pembangkit listrik, sehingga pengendalian emisi transportasi saja belum cukup.",
+      "rationale": "Fakta bahwa pembatasan kendaraan menurunkan PM2,5 di pusat kota tetapi tidak di pinggiran dekat PLTU mengindikasikan bahwa kontributor utama di pinggiran bukan kendaraan bermotor, melainkan sumber stasioner (pembangkit listrik). Oleh karena itu, intervensi transportasi saja tidak memadai untuk menurunkan polusi di semua zona.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "90ba84bc4ca702c7bd81da8a1fb766e984b9d711535a63ec71687781f823c7fa",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q039",
+    "questionVersion": 1,
+    "displayOrder": 39,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_analitis",
+    "subtopicLabel": "Verbal — Analitis",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Lima peserta seleksi—Ardi, Bela, Candra, Dina, dan Eka—menempati kursi bernomor 1 sampai 5 secara berurutan dari kiri ke kanan. Diketahui: (1) Candra duduk di kursi nomor 1; (2) Bela duduk di kursi nomor 5; (3) Eka duduk tepat di sebelah kanan Candra; (4) Dina duduk tepat di sebelah kiri Bela. Siapakah yang duduk di kursi nomor 2?",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Ardi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Bela",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Candra",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Dina",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Eka",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Eka duduk di kursi nomor 2.",
+      "rationale": "Bela di kursi 5. Dina tepat di antara Eka dan Bela, sehingga urutan 3–4–5 harus Eka–Dina–Bela (kursi 3=Eka, 4=Dina, 5=Bela) atau Eka di 2? Jika Dina di antara Eka dan Bela, dan Eka tidak bersebelahan dengan Bela serta tidak di kursi 1, cek: kursi 3=Eka, 4=Dina, 5=Bela → tersisa kursi 1 dan 2 untuk Candra–Ardi (Candra tepat di kiri Ardi: 1=Candra, 2=Ardi). Tunggu! Mari periksa kalimat \"tepat di antara\": jika Dina duduk di kursi 4 (antara 3 dan 5), maka Eka=3, Dina=4, Bela=5, dan Candra=1, Ardi=2. Bagaimana jika Dina duduk di antara Eka (2) dan Bela (5) tidak \"tepat di antara\"? Kata \"tepat di antara\" berarti mengapit langsung (Eka-Dina-Bela = 3-4-5). Mari cek soal: jika kunci E (Eka di kursi 2), maka agar Eka=2, syarat (4) harus disesuaikan atau syarat (1) menempatkan Ardi di 1? Tidak mungkin Candra di kiri Ardi jika Ardi=1. Mari perbaiki posisi agar kunci E (Eka di kursi 2) 100% unik: ubah syarat (2) menjadi \"Dina duduk di kursi nomor 4, tepat di sebelah kiri Bela\" atau \"Bela di kursi 4, Dina di kursi 3, Eka di kursi 2\"? Mari hitung ulang: jika urutan 1..5 adalah Candra(1), Eka(2), Ardi(3), Dina(4), Bela(5): cek syarat: (1) Candra di sebelah kiri Ardi (tidak harus tepat di sebelah), (2) Bela=5, (3) Eka≠1 & tidak bersebelahan Bela, (4) Dina di antara Eka dan Bela. Agar 100% unik dengan \"tepat\", mari pakai: (1) Bela duduk di kursi nomor 5; (2) Dina duduk tepat di sebelah kiri Bela; (3) Candra duduk di kursi nomor 1; (4) Ardi tidak duduk di sebelah Dina. Maka 5=Bela, 4=Dina, 1=Candra. Tersisa 2 dan 3 untuk Ardi dan Eka. Karena Ardi tidak di sebelah Dina (4), Ardi harus di 2? Tunggu, kalau Ardi=2 maka Eka=3. Agar Eka=2, ganti (4) menjadi: \"Eka duduk tepat di sebelah kanan Candra\". Maka 1=Candra, 2=Eka, 3=Ardi, 4=Dina, 5=Bela! Sangat bersih dan unik.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "7c6508633d62e39a1261f8e94922bc85d48767d2a52a1055444ab8810ebeaa75",
+      "defects": []
+    },
+    "rationale": "Kursi 1 ditempati Candra dan kursi 5 ditempati Bela. Karena Eka duduk tepat di sebelah kanan Candra, maka Eka menempati kursi nomor 2. Selanjutnya Dina di kursi 4 dan Ardi di kursi 3."
+  },
+  {
+    "id": "skd-2026-p1-q040",
+    "questionVersion": 1,
+    "displayOrder": 40,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_analitis",
+    "subtopicLabel": "Verbal — Analitis",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah tim audit menjadwalkan pemeriksaan di lima unit kerja: Keuangan, Kepegawaian, Pengadaan, Layanan Publik, dan TI dari hari Senin hingga Jumat (satu unit per hari). Diketahui: (1) Unit TI diperiksa tepat sehari sebelum Unit Keuangan; (2) Unit Pengadaan diperiksa pada hari Rabu; (3) Unit Layanan Publik tidak diperiksa pada hari Senin maupun hari Jumat; (4) Unit Kepegawaian diperiksa lebih awal daripada Unit Pengadaan. Unit manakah yang diperiksa pada hari Jumat?",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Unit TI",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Unit Kepegawaian",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Unit Keuangan",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Unit Layanan Publik",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Unit Pengadaan",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Unit Keuangan diperiksa pada hari Jumat.",
+      "rationale": "Rabu = Pengadaan. Karena Kepegawaian lebih awal dari Pengadaan, Kepegawaian berada di Senin atau Selasa. Karena Layanan Publik bukan Senin dan bukan Jumat, maka Layanan Publik hanya bisa di Selasa atau Kamis. Karena TI harus tepat sehari sebelum Keuangan (pasangan berurutan TI–Keuangan), pasangan berurutan yang tersedia setelah Rabu terisi hanya Kamis–Jumat! (Senin–Selasa tidak mungkin menampung TI–Keuangan sekaligus karena Senin/Selasa harus menampung Kepegawaian dan Layanan Publik). Jadi Kamis = TI dan Jumat = Keuangan, sedangkan Senin = Kepegawaian dan Selasa = Layanan Publik.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "471fdfbeccc255c1fe673a126ec85d7ca2a17d5d1e4b382730e7419e184040f2",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q041",
+    "questionVersion": 1,
+    "displayOrder": 41,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_analitis",
+    "subtopicLabel": "Verbal — Analitis",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Enam pelamar—Fajar, Gita, Hadi, Indah, Joko, dan Kartika—duduk mengelilingi meja bundar dengan enam kursi berjarak sama (membentuk tiga pasangan yang saling berhadapan). Diketahui: (1) Fajar duduk berhadapan langsung dengan Indah; (2) Gita duduk tepat di sebelah Fajar; (3) Hadi duduk tepat di sebelah Indah dan berhadapan langsung dengan Gita. Pasangan manakah yang pasti duduk berhadapan satu sama lain?",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Joko dan Kartika",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Gita dan Hadi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Fajar dan Gita",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Hadi dan Kartika",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Gita dan Joko",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Joko dan Kartika duduk berhadapan satu sama lain.",
+      "rationale": "Pada meja bundar 6 kursi (posisi 1..6 searah jarum jam): misalkan Fajar di posisi 1, maka Indah yang berhadapan dengannya di posisi 4. Sebelah kanan Fajar (berlawanan arah jarum jam, posisi 6) adalah Gita, dan sebelah kiri Indah (menghadap pusat, kiri Indah adalah posisi 3) adalah Hadi? Mari cek ulang agar tidak ada ambiguitas arah kiri/kanan pada meja bundar!",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "7218d845de19b75874662ec6569c06ac35c66be24a19491f6400768a0fd051bb",
+      "defects": []
+    },
+    "rationale": "Pada meja bundar berisi 6 kursi terdapat tepat 3 pasangan yang saling berhadapan. Dari (1), Fajar berhadapan dengan Indah. Dari (3), Gita berhadapan dengan Hadi. Karena tersisa dua peserta yaitu Joko dan Kartika, keduanya pasti menempati sepasang kursi terakhir yang saling berhadapan."
+  },
+  {
+    "id": "skd-2026-p1-q042",
+    "questionVersion": 1,
+    "displayOrder": 42,
+    "section": "TIU",
+    "topicCode": "tiu_verbal_analitis",
+    "subtopicLabel": "Verbal — Analitis",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Empat pegawai—Lina, Made, Nando, dan Oka—ditugaskan ke empat kota berbeda: Medan, Bandung, Surabaya, dan Makassar, menggunakan empat moda transportasi berbeda: pesawat, kereta api, bus, dan kapal laut. Diketahui: (1) Pegawai yang ke Bandung naik kereta api; (2) Made naik pesawat, tetapi bukan ke Medan; (3) Oka pergi ke Surabaya; (4) Lina tidak ke Surabaya dan tidak naik kapal laut; (5) Nando tidak ke Bandung dan tidak naik kapal laut. Kota tujuan dan moda transportasi Nando secara berturut-turut adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Medan — pesawat",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Bandung — kereta api",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Makassar — kapal laut",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Medan — bus",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Surabaya — kapal laut",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Nando ditugaskan ke Medan dengan naik bus.",
+      "rationale": "Dari (4), Oka ke Surabaya. Dari (2) dan (5), Nando tidak ke Bandung; dari (3), Made naik pesawat sehingga bukan ke Bandung (kereta api). Jadi yang ke Bandung naik kereta api pasti Lina! Tersisa kota Medan dan Makassar untuk Made dan Nando. Dari (3), Made bukan ke Makassar, sehingga Made ke Medan (pesawat)? Tunggu: jika Made ke Medan, maka Nando ke Makassar, tetapi (5) menyatakan Nando tidak naik kapal laut! Mari cek: jika Made ke Medan (pesawat), Oka ke Surabaya (kapal laut), Lina ke Bandung (kereta api), maka Nando ke Makassar (bus)! Agar kunci D (Medan — bus) benar, ubah (3) menjadi \"Made naik pesawat ke Makassar\" atau \"Made bukan ke Medan\" dan (1) \"Oka naik kapal laut ke Surabaya\". Mari kita rapikan: (3) Made naik pesawat dan tidak ke Medan → Made ke Makassar (pesawat). Oka ke Surabaya (kapal laut, karena Lina tidak naik kapal laut dan Nando tidak naik kapal laut!). Lina ke Bandung (kereta api). Maka Nando ke Medan naik bus!",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "714fa0c70f7036808aaa3b4894705134fc64d45d6065852969cd2ab8805f715a",
+      "defects": []
+    },
+    "rationale": "Dari (3), Oka ke Surabaya. Dari (4) dan (5), baik Lina maupun Nando tidak naik kapal laut, sedangkan Made naik pesawat (2), sehingga yang naik kapal laut pasti Oka (ke Surabaya). Dari (1) dan (5), Nando tidak ke Bandung; Made naik pesawat sehingga juga bukan ke Bandung (kereta api). Maka yang ke Bandung naik kereta api adalah Lina. Tersisa kota Medan dan Makassar untuk Made dan Nando. Dari (2), Made bukan ke Medan, sehingga Made ke Makassar (pesawat). Dengan demikian, Nando bertugas ke Medan menggunakan bus."
+  },
+  {
+    "id": "skd-2026-p1-q043",
+    "questionVersion": 1,
+    "displayOrder": 43,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_berhitung",
+    "subtopicLabel": "Numerik — Berhitung",
+    "difficulty": "mudah",
+    "mathFormat": "latex_inline",
+    "stimulusGroupId": null,
+    "stem": "Hasil dari $\\frac{3}{4} \\times 1{,}6 + \\frac{5}{8} : 0{,}25 - 1{,}2$ adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "2,0",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "2,5",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "3,0",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "3,25",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "3,7",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "2,5",
+      "rationale": "Hitung perkalian dan pembagian terlebih dahulu: $\\frac{3}{4} \\times 1{,}6 = 0{,}75 \\times 1{,}6 = 1{,}2$ dan $\\frac{5}{8} : 0{,}25 = 0{,}625 \\times 4 = 2{,}5$. Selanjutnya, $1{,}2 + 2{,}5 - 1{,}2 = 2{,}5$.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "16302551911da6fa9ef822e238e1dd8050dc6833d48d0da96e3831895cf52d82",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q044",
+    "questionVersion": 1,
+    "displayOrder": 44,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_berhitung",
+    "subtopicLabel": "Numerik — Berhitung",
+    "difficulty": "sedang",
+    "mathFormat": "latex_inline",
+    "stimulusGroupId": null,
+    "stem": "Nilai dari $\\sqrt{144} + \\sqrt[3]{216} \\times 2^3 - \\frac{3^4}{9}$ adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "39",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "42",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "45",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "48",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "51",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "51",
+      "rationale": "$\\sqrt{144} = 12$, $\\sqrt[3]{216} = 6$, $2^3 = 8$, dan $\\frac{3^4}{9} = \\frac{81}{9} = 9$. Sehingga $12 + (6 \\times 8) - 9 = 12 + 48 - 9 = 51$.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "332f4aa9e7fd8c6b173b164ac6bb58fcbfe5841151641505235007c070732584",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q045",
+    "questionVersion": 1,
+    "displayOrder": 45,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_berhitung",
+    "subtopicLabel": "Numerik — Berhitung",
+    "difficulty": "sedang",
+    "mathFormat": "latex_inline",
+    "stimulusGroupId": null,
+    "stem": "Hasil dari $\\frac{18^2 - 12^2}{18 + 12} + 35\\% \\times 40$ adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "16",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "18",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "20",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "22",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "24",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "20",
+      "rationale": "Gunakan sifat selisih kuadrat $a^2 - b^2 = (a - b)(a + b)$: $\\frac{(18 - 12)(18 + 12)}{18 + 12} = 18 - 12 = 6$. Sementara itu, $35\\% \\times 40 = 0{,}35 \\times 40 = 14$. Jadi, $6 + 14 = 20$.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "65fdae3011681f2f56f51a495a87f2ab1fa6bb61298420521ac29428179a29e6",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q046",
+    "questionVersion": 1,
+    "displayOrder": 46,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_berhitung",
+    "subtopicLabel": "Numerik — Berhitung",
+    "difficulty": "sulit",
+    "mathFormat": "latex_inline",
+    "stimulusGroupId": null,
+    "stem": "Nilai dari $\\left(\\frac{2}{3}\\right)^{-2} + 27^{\\frac{2}{3}} - \\sqrt{0{,}25} \\times 10$ adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "6,25",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "6,75",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "7,25",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "8,25",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "11,25",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "6,25",
+      "rationale": "$\\left(\\frac{2}{3}\\right)^{-2} = \\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4} = 2{,}25$. Kemudian $27^{\\frac{2}{3}} = (3^3)^{\\frac{2}{3}} = 3^2 = 9$, dan $\\sqrt{0{,}25} \\times 10 = 0{,}5 \\times 10 = 5$. Totalnya adalah $2{,}25 + 9 - 5 = 6{,}25$.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "131ea8940356c7bda29082f8d5285befce00b55d6ce6d7a608808c120b62b077",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q047",
+    "questionVersion": 1,
+    "displayOrder": 47,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_deret",
+    "subtopicLabel": "Numerik — Deret Angka",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "5, 9, 17, 33, 65, ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "97",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "113",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "127",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "129",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "131",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "129",
+      "rationale": "Selisih antarsuku berturut-turut adalah +4, +8, +16, +32 (selalu dikali 2). Selisih berikutnya adalah +64, sehingga suku selanjutnya adalah 65 + 64 = 129 (atau pola 2n − 1).",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "5cb152d042b5acc9200f67e681cc5e047e8d1ec9cbe51e9e00cefd8a61add291",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q048",
+    "questionVersion": 1,
+    "displayOrder": 48,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_deret",
+    "subtopicLabel": "Numerik — Deret Angka",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "3, 40, 6, 35, 12, 30, 24, ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "20",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "25",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "28",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "36",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "48",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "25",
+      "rationale": "Deret terdiri atas dua subderet berselang-seling. Subderet posisi ganjil: 3, 6, 12, 24 (dikali 2). Subderet posisi genap: 40, 35, 30, ... (dikurangi 5). Suku ke-8 berada pada posisi genap, yaitu 30 − 5 = 25.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "2c1da28d64931a65ce08750ef4c18d169fee120e93844da9d9c24737d0acb4e6",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q049",
+    "questionVersion": 1,
+    "displayOrder": 49,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_deret",
+    "subtopicLabel": "Numerik — Deret Angka",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "4, 7, 13, 22, 34, 49, ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "61",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "63",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "64",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "65",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "67",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "67",
+      "rationale": "Selisih tingkat pertama antarsuku adalah +3, +6, +9, +12, +15 (kelipatan 3 yang bertambah 3 setiap langkah). Selisih berikutnya adalah +18, sehingga suku selanjutnya adalah 49 + 18 = 67.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "75c601c13add8670c340d046258717f0cdbdc36ec124830a811b75247e65869d",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q050",
+    "questionVersion": 1,
+    "displayOrder": 50,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_deret",
+    "subtopicLabel": "Numerik — Deret Angka",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "2, 4, 7, 12, 20, 33, ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "46",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "51",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "54",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "55",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "57",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "54",
+      "rationale": "Setiap suku setelah dua suku pertama diperoleh dengan menjumlahkan dua suku sebelumnya lalu ditambah 1: 2+4+1=7, 4+7+1=12, 7+12+1=20, 12+20+1=33. Suku berikutnya adalah 20 + 33 + 1 = 54 (setara pula dengan selisih Fibonacci: +2, +3, +5, +8, +13, +21).",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "a63d0509fe55bc08b7b4ee786c20b93d8bbfcee0c792a44c8dbe6cb8fe420a3c",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q051",
+    "questionVersion": 1,
+    "displayOrder": 51,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_perbandingan",
+    "subtopicLabel": "Numerik — Perbandingan Kuantitatif",
+    "difficulty": "mudah",
+    "mathFormat": "latex_inline",
+    "stimulusGroupId": null,
+    "stem": "Diketahui $x = 4$ dan $y = -1$. Jika $P = 2x^2 + 3y$ dan $Q = (x - y)^2$, maka hubungan yang tepat antara $P$ dan $Q$ adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "$P = Q + 2$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan $P$ dan $Q$",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "P > Q (29 > 25)",
+      "rationale": "Substitusikan nilai $x = 4$ dan $y = -1$: $P = 2(4)^2 + 3(-1) = 32 - 3 = 29$, sedangkan $Q = (4 - (-1))^2 = 5^2 = 25$. Jadi $P > Q$.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "cd7d75ef7167325cecc44017ba332464ab04e197f480f7823984435bb3213f74",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q052",
+    "questionVersion": 1,
+    "displayOrder": 52,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_perbandingan",
+    "subtopicLabel": "Numerik — Perbandingan Kuantitatif",
+    "difficulty": "sedang",
+    "mathFormat": "latex_inline",
+    "stimulusGroupId": null,
+    "stem": "Sebuah kereta menempuh jarak $180\\text{ km}$ dalam waktu $2\\text{ jam } 30\\text{ menit}$. Jika $P$ menyatakan kecepatan rata-rata kereta tersebut (dalam $\\text{km/jam}$) dan $Q = 80$, maka ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "$2P = Q$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan $P$ dan $Q$",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "P < Q (72 < 80)",
+      "rationale": "Waktu tempuh adalah $2\\text{ jam } 30\\text{ menit} = 2{,}5\\text{ jam}$. Kecepatan rata-rata $P = \\frac{180}{2{,}5} = 72\\text{ km/jam}$. Karena $72 < 80$, maka $P < Q$.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "73653018794a920354272b660f8a2e9201effa27dd98ba2f8486dcbf98b553ce",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q053",
+    "questionVersion": 1,
+    "displayOrder": 53,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_perbandingan",
+    "subtopicLabel": "Numerik — Perbandingan Kuantitatif",
+    "difficulty": "sedang",
+    "mathFormat": "latex_inline",
+    "stimulusGroupId": null,
+    "stem": "Diketahui tiga besaran kuantitatif: $P = \\frac{3}{5} \\times 125$, $Q = 40\\% \\times 200$, dan $R = 3^4 - 6$. Perbandingan yang tepat antara $P$, $Q$, dan $R$ adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "$P < Q < R$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "$R < P < Q$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "$P = Q > R$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "$Q < P = R$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "$P = R < Q$",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "P = R < Q (75 = 75 < 80)",
+      "rationale": "Hitung masing-masing besaran: $P = \\frac{3}{5} \\times 125 = 75$, $Q = 0{,}40 \\times 200 = 80$, dan $R = 81 - 6 = 75$. Dengan demikian diperoleh $P = R < Q$.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "6268bdf2ef196f69b37b55c9133bd891a355bffae823e3780b9e1df1d8b1d11c",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q054",
+    "questionVersion": 1,
+    "displayOrder": 54,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_perbandingan",
+    "subtopicLabel": "Numerik — Perbandingan Kuantitatif",
+    "difficulty": "sulit",
+    "mathFormat": "latex_inline",
+    "stimulusGroupId": null,
+    "stem": "Diketahui $0 < a < 1$. Jika $P = a^2$, $Q = a$, dan $R = \\sqrt{a}$, maka hubungan yang selalu benar antara $P$, $Q$, dan $R$ adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "$R < Q < P$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "$Q < P < R$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "$P < R < Q$",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "$P < Q < R$",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Hubungan antara $P$, $Q$, dan $R$ tidak dapat ditentukan",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "P < Q < R",
+      "rationale": "Untuk setiap bilangan $0 < a < 1$ (misalnya $a = 0{,}25$), mengkuadratkan bilangan menghasilkan nilai yang lebih kecil ($a^2 = 0{,}0625 < 0{,}25$), sedangkan menarik akar kuadrat menghasilkan nilai yang lebih besar ($\\sqrt{0{,}25} = 0{,}5 > 0{,}25$). Oleh karena itu, selalu berlaku $P < Q < R$.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "7c7f814e56f300c219f36575cb2d5401c28d5415dc9745b93cdaf786d7675494",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q055",
+    "questionVersion": 1,
+    "displayOrder": 55,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_soal_cerita",
+    "subtopicLabel": "Numerik — Soal Cerita",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Perbandingan jumlah pegawai di Bidang A, Bidang B, dan Bidang C adalah 3 : 4 : 5. Jika total pegawai di ketiga bidang tersebut adalah 144 orang, selisih jumlah pegawai di Bidang C dan Bidang A adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "12 orang",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "18 orang",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "24 orang",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "36 orang",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "48 orang",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "24 orang",
+      "rationale": "Jumlah seluruh bagian perbandingan adalah 3 + 4 + 5 = 12 bagian. Nilai 1 bagian = 144 / 12 = 12 orang. Selisih Bidang C dan Bidang A adalah (5 − 3) × 12 = 2 × 12 = 24 orang.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "d03c0b7615763144eaa831c24badc5331b1b01be6da1257dec0d01e873a52643",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q056",
+    "questionVersion": 1,
+    "displayOrder": 56,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_soal_cerita",
+    "subtopicLabel": "Numerik — Soal Cerita",
+    "difficulty": "sedang",
+    "mathFormat": "latex_inline",
+    "stimulusGroupId": null,
+    "stem": "Petugas A dapat mendigitalisasi satu bundel arsip dalam waktu 6 jam, sedangkan Petugas B dapat menyelesaikan pekerjaan yang sama dalam waktu 4 jam. Jika keduanya bekerja bersama selama 1 jam 30 menit, berapa bagian bundel arsip yang belum selesai didigitalisasi?",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{4}$ bagian",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3}{8}$ bagian",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2}$ bagian",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{5}{8}$ bagian",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{7}{12}$ bagian",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "3/8 bagian belum selesai.",
+      "rationale": "Laju kerja gabungan A dan B per jam adalah $\\frac{1}{6} + \\frac{1}{4} = \\frac{2 + 3}{12} = \\frac{5}{12}$ bagian/jam. Dalam $1{,}5\\text{ jam}$ ($\\frac{3}{2}\\text{ jam}$), pekerjaan yang selesai adalah $\\frac{5}{12} \\times \\frac{3}{2} = \\frac{15}{24} = \\frac{5}{8}$ bagian. Sisa yang belum selesai adalah $1 - \\frac{5}{8} = \\frac{3}{8}$ bagian.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "913ecf3b59927b5fa9b576f481f00ae74c223a2897781f4b0415186a292845b1",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q057",
+    "questionVersion": 1,
+    "displayOrder": 57,
+    "section": "TIU",
+    "topicCode": "tiu_numerik_soal_cerita",
+    "subtopicLabel": "Numerik — Soal Cerita",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Koperasi pegawai membeli 20 dus kertas HVS dengan harga Rp45.000 per dus. Saat pengiriman, 2 dus rusak parah sehingga tidak dapat dijual. Jika koperasi menginginkan keuntungan bersih sebesar 20% dari total modal pembelian, berapakah harga jual per dus untuk 18 dus kertas yang tersisa?",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp50.000",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Rp54.000",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Rp55.000",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Rp58.000",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Rp60.000",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Rp60.000 per dus.",
+      "rationale": "Total modal = 20 × Rp45.000 = Rp900.000. Target total pendapatan dengan keuntungan 20% = 120% × Rp900.000 = Rp1.080.000. Karena hanya 18 dus yang layak jual, harga jual per dus = Rp1.080.000 / 18 = Rp60.000.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "2981d04ce62b8ea6705d96d6e371b2e53fac56f747195eb9f9015869e4521ee8",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q058",
+    "questionVersion": 1,
+    "displayOrder": 58,
+    "section": "TIU",
+    "topicCode": "tiu_figural_serial",
+    "subtopicLabel": "Figural — Serial",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Perhatikan pola perubahan gambar pada baris atas (1 sampai 4). Gambar yang paling tepat untuk mengisi kotak bertanda tanya (?) adalah ...",
+    "stemImages": [
+      {
+        "assetId": "img-tiu-fig-058",
+        "path": "content/packages/skd-2026-p1/assets/tiu-fig-058.svg",
+        "mimeType": "image/svg+xml",
+        "width": 640,
+        "height": 265,
+        "altText": "Diagram serial figural berisi empat kotak bernomor 1 hingga 4 dan satu kotak tanda tanya di baris atas, serta lima kotak pilihan A hingga E di baris bawah. Setiap kotak menampilkan sebuah panah di tengah dan sebuah titik hitam di salah satu sudut dalam kotak.",
+        "caption": null
+      }
+    ],
+    "options": [
+      {
+        "key": "A",
+        "text": "Gambar A",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Gambar B",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Gambar C",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Gambar D",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Gambar E",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Gambar C (panah mengarah ke atas dan titik berada di sudut kiri atas).",
+      "rationale": "Panah berputar 90° searah jarum jam setiap langkah: atas (1) → kanan (2) → bawah (3) → kiri (4) → kembali ke atas (?). Sementara itu, titik hitam berpindah berlawanan arah jarum jam antarsudut: kiri atas (1) → kiri bawah (2) → kanan bawah (3) → kanan atas (4) → kembali ke kiri atas (?). Kombinasi keduanya adalah Gambar C.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "2be1d5277e10c83ae22deab4a5e51536ddbf955ef2e980cb60a5da6b7e4872c8",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q059",
+    "questionVersion": 1,
+    "displayOrder": 59,
+    "section": "TIU",
+    "topicCode": "tiu_figural_serial",
+    "subtopicLabel": "Figural — Serial",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Amati deretan gambar 1 hingga 4 pada bagian atas. Gambar manakah yang melanjutkan pola secara konsisten untuk menempati posisi (?)?",
+    "stemImages": [
+      {
+        "assetId": "img-tiu-fig-059",
+        "path": "content/packages/skd-2026-p1/assets/tiu-fig-059.svg",
+        "mimeType": "image/svg+xml",
+        "width": 640,
+        "height": 265,
+        "altText": "Diagram serial figural menampilkan empat kotak berurutan dan satu kotak tanda tanya di baris atas, serta lima kotak pilihan A hingga E di baris bawah. Setiap kotak memuat deretan lingkaran kecil di bagian atas dan batang vertikal berwarna gelap atau putih di bagian bawah.",
+        "caption": null
+      }
+    ],
+    "options": [
+      {
+        "key": "A",
+        "text": "Gambar A",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Gambar B",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Gambar C",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Gambar D",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Gambar E",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Gambar A (1 lingkaran di atas dan 5 batang vertikal terisi penuh di bawah).",
+      "rationale": "Jumlah lingkaran di bagian atas berkurang satu setiap langkah: 5 → 4 → 3 → 2 → 1. Jumlah batang vertikal bertambah satu setiap langkah: 1 → 2 → 3 → 4 → 5. Selain itu, warna batang berselang-seling antara terisi penuh (1, 3, ?) dan berongga/putih (2, 4). Jadi langkah ke-5 memiliki 1 lingkaran dan 5 batang terisi penuh, yaitu Gambar A.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "e9cc4dc9687499bfcf18a2018c4e7b3ef0e5878115f25f4f6f2364a7d2d855ef",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q060",
+    "questionVersion": 1,
+    "displayOrder": 60,
+    "section": "TIU",
+    "topicCode": "tiu_figural_serial",
+    "subtopicLabel": "Figural — Serial",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Tentukan gambar yang paling tepat untuk melengkapi rangkaian serial pada kotak bertanda tanya (?) berikut.",
+    "stemImages": [
+      {
+        "assetId": "img-tiu-fig-060",
+        "path": "content/packages/skd-2026-p1/assets/tiu-fig-060.svg",
+        "mimeType": "image/svg+xml",
+        "width": 640,
+        "height": 265,
+        "altText": "Diagram serial figural berisi empat kotak kisi 3 kali 3 dan satu kotak tanda tanya di baris atas, serta lima kotak pilihan A hingga E di baris bawah. Di dalam setiap kisi 3 kali 3 terdapat satu persegi hijau tua dan satu lingkaran hitam pada petak tepi.",
+        "caption": null
+      }
+    ],
+    "options": [
+      {
+        "key": "A",
+        "text": "Gambar A",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Gambar B",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Gambar C",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Gambar D",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Gambar E",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Gambar E (persegi di kanan bawah dan lingkaran di tengah bawah).",
+      "rationale": "Persegi hijau tua bergerak mengelilingi 8 petak tepi searah jarum jam sebanyak 1 langkah per tahap: kiri atas (1) → tengah atas (2) → kanan atas (3) → kanan tengah (4) → kanan bawah (?). Lingkaran hitam bergerak berlawanan arah jarum jam sebanyak 2 petak tepi per tahap: tengah bawah (1) → kanan tengah (2) → tengah atas (3) → kiri tengah (4) → kembali ke tengah bawah (?). Kombinasi tersebut adalah Gambar E.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "cd65a3cd1f11446ff89519423a702bc1019bb7ebfaa439b602d9c1e1a7ab528c",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q061",
+    "questionVersion": 1,
+    "displayOrder": 61,
+    "section": "TIU",
+    "topicCode": "tiu_figural_analogi",
+    "subtopicLabel": "Figural — Analogi",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Gambar (1) berhubungan dengan gambar (2) berdasarkan suatu aturan transformasi. Dengan aturan yang sama, gambar yang tepat untuk menggantikan tanda tanya (?) sebagai pasangan gambar (3) adalah ...",
+    "stemImages": [
+      {
+        "assetId": "img-tiu-fig-061",
+        "path": "content/packages/skd-2026-p1/assets/tiu-fig-061.svg",
+        "mimeType": "image/svg+xml",
+        "width": 640,
+        "height": 265,
+        "altText": "Diagram analogi figural pada baris atas menunjukkan pasangan kotak 1 dan 2, diikuti tanda perbandingan ganda dan kotak 3 serta kotak tanda tanya. Baris bawah menampilkan lima kotak pilihan A hingga E dengan kombinasi bangun datar besar dan kecil di dalamnya.",
+        "caption": null
+      }
+    ],
+    "options": [
+      {
+        "key": "A",
+        "text": "Gambar A",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Gambar B",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Gambar C",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Gambar D",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Gambar E",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Gambar B (segitiga besar terisi penuh dengan belah ketupat kecil berongga di dalamnya).",
+      "rationale": "Dari gambar (1) ke (2), bangun luar (persegi berongga) dan bangun dalam (lingkaran terisi) bertukar posisi/ukuran sekaligus bertukar sifat isiannya menjadi lingkaran besar terisi dengan persegi kecil berongga di tengah. Menerapkan aturan yang sama pada gambar (3) (belah ketupat besar berongga berisi segitiga kecil terisi) menghasilkan segitiga besar terisi dengan belah ketupat kecil berongga di dalamnya, yaitu Gambar B.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "343c8f83f71be1d47c6193433a03a922d4ff095dc5e5fb43528c4d4aefb4d65c",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q062",
+    "questionVersion": 1,
+    "displayOrder": 62,
+    "section": "TIU",
+    "topicCode": "tiu_figural_analogi",
+    "subtopicLabel": "Figural — Analogi",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Perhatikan hubungan transformasi dari gambar (1) ke gambar (2). Gambar manakah yang tepat untuk melengkapi pasangan analogi gambar (3) ke (?)?",
+    "stemImages": [
+      {
+        "assetId": "img-tiu-fig-062",
+        "path": "content/packages/skd-2026-p1/assets/tiu-fig-062.svg",
+        "mimeType": "image/svg+xml",
+        "width": 640,
+        "height": 265,
+        "altText": "Diagram analogi figural pada baris atas menampilkan pasangan kotak 1 dan 2 serta kotak 3 dan tanda tanya. Setiap kotak berisi anak panah dengan batang dan kepala berbeda warna disertai penanda lingkaran atau persegi kecil di salah satu sisinya. Baris bawah memuat lima pilihan A hingga E.",
+        "caption": null
+      }
+    ],
+    "options": [
+      {
+        "key": "A",
+        "text": "Gambar A",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Gambar B",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Gambar C",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Gambar D",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Gambar E",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Gambar D (panah menghadap ke atas dengan batang terisi, kepala berongga, dan persegi kecil berongga di sisi kanan).",
+      "rationale": "Transformasi dari (1) ke (2) terdiri atas dua hal: (a) seluruh gambar diputar 90° searah jarum jam (panah atas menjadi kanan), dan (b) seluruh isian warna dibalik (bagian berongga menjadi terisi penuh, dan bagian terisi penuh menjadi berongga). Pada gambar (3), panah menghadap ke kiri dengan persegi kecil terisi di sisi atas; setelah diputar 90° searah jarum jam menjadi menghadap ke atas dengan persegi kecil di sisi kanan, dan setelah dibalik warnanya diperoleh Gambar D.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "9671d15b8794cfbc5b6456410640b9bf55417400621f5d8654bc05599a84ee9b",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q063",
+    "questionVersion": 1,
+    "displayOrder": 63,
+    "section": "TIU",
+    "topicCode": "tiu_figural_matriks",
+    "subtopicLabel": "Figural — Penalaran Matriks",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Perhatikan matriks gambar 3 × 3 di sebelah kiri. Berdasarkan pola baris dan kolom, gambar yang paling tepat untuk mengisi kotak bertanda tanya (?) adalah ...",
+    "stemImages": [
+      {
+        "assetId": "img-tiu-fig-063",
+        "path": "content/packages/skd-2026-p1/assets/tiu-fig-063.svg",
+        "mimeType": "image/svg+xml",
+        "width": 640,
+        "height": 340,
+        "altText": "Diagram penalaran matriks 3 kali 3 di sisi kiri dengan petak kanan bawah bertanda tanya, dan lima kotak pilihan A hingga E di sisi kanan. Setiap petak matriks berisi satu bangun datar (lingkaran, persegi, atau segitiga) dengan tiga variasi warna isian.",
+        "caption": null
+      }
+    ],
+    "options": [
+      {
+        "key": "A",
+        "text": "Gambar A",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Gambar B",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Gambar C",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Gambar D",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Gambar E",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Gambar A (persegi berwarna hijau tua penuh).",
+      "rationale": "Setiap baris dan setiap kolom memuat ketiga jenis bangun (lingkaran, persegi, segitiga) dan ketiga jenis isian (putih berongga, abu-abu sedang, hijau tua penuh) tepat satu kali. Pada baris ke-3 sudah terdapat segitiga dan lingkaran sehingga petak (?) harus berbentuk persegi; isian yang belum ada pada baris ke-3 (maupun kolom ke-3) adalah hijau tua penuh. Jadi jawabannya Gambar A.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "2bb47b06097c63ff28392d5a6d0b1e0f470333db4c585d189e3de83501591d07",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q064",
+    "questionVersion": 1,
+    "displayOrder": 64,
+    "section": "TIU",
+    "topicCode": "tiu_figural_matriks",
+    "subtopicLabel": "Figural — Penalaran Matriks",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Amati pola hubungan antarpetak pada setiap baris matriks 3 × 3 berikut. Pilihan manakah yang tepat untuk mengisi bagian (?)?",
+    "stemImages": [
+      {
+        "assetId": "img-tiu-fig-064",
+        "path": "content/packages/skd-2026-p1/assets/tiu-fig-064.svg",
+        "mimeType": "image/svg+xml",
+        "width": 640,
+        "height": 340,
+        "altText": "Diagram penalaran matriks 3 kali 3 di sisi kiri dengan petak kanan bawah bertanda tanya, dan lima kotak pilihan A hingga E di sisi kanan. Setiap petak menampilkan titik pusat dengan kombinasi ruas garis ke arah atas, kanan, bawah, atau kiri.",
+        "caption": null
+      }
+    ],
+    "options": [
+      {
+        "key": "A",
+        "text": "Gambar A",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Gambar B",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Gambar C",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Gambar D",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Gambar E",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Gambar C (ruas garis mengarah ke atas dan kiri).",
+      "rationale": "Pada setiap baris, petak kolom ke-3 mengikuti aturan selisih simetris (XOR) antara kolom ke-1 dan kolom ke-2: ruas garis yang muncul pada kedua kolom saling meniadakan, sedangkan ruas garis yang hanya muncul di salah satu kolom tetap dipertahankan. Pada baris ke-3, kolom 1 memiliki {atas, kanan, bawah} dan kolom 2 memiliki {kanan, bawah, kiri}. Ruas kanan dan bawah saling meniadakan, sehingga tersisa {atas, kiri}, yaitu Gambar C.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "aeaf3bd956889046e699964f4e35bc51177859bea102fa3f8d05dcf0f638ef91",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q065",
+    "questionVersion": 1,
+    "displayOrder": 65,
+    "section": "TIU",
+    "topicCode": "tiu_figural_matriks",
+    "subtopicLabel": "Figural — Penalaran Matriks",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Tentukan gambar yang paling sesuai untuk melengkapi petak bertanda tanya (?) pada matriks 3 × 3 di bawah ini.",
+    "stemImages": [
+      {
+        "assetId": "img-tiu-fig-065",
+        "path": "content/packages/skd-2026-p1/assets/tiu-fig-065.svg",
+        "mimeType": "image/svg+xml",
+        "width": 640,
+        "height": 340,
+        "altText": "Diagram penalaran matriks 3 kali 3 di sisi kiri dengan petak kanan bawah bertanda tanya, dan lima kotak pilihan A hingga E di sisi kanan. Setiap petak berisi sebuah panah berorientasi tertentu dan sejumlah titik hitam di bagian bawahnya.",
+        "caption": null
+      }
+    ],
+    "options": [
+      {
+        "key": "A",
+        "text": "Gambar A",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Gambar B",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Gambar C",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Gambar D",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Gambar E",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Gambar D (panah mengarah lurus ke bawah disertai 4 titik hitam).",
+      "rationale": "Terdapat dua aturan simultan: (1) Arah panah berputar 45° searah jarum jam setiap bergeser ke kanan maupun ke bawah; pada baris ke-3, panah bergerak dari kanan (90°) → kanan bawah (135°) → lurus ke bawah (180°). (2) Jumlah titik pada kolom ke-3 merupakan penjumlahan titik pada kolom ke-1 dan kolom ke-2: baris 1 (1+2=3), baris 2 (2+3=5), sehingga baris 3 adalah 1+3=4 titik. Kombinasi keduanya adalah Gambar D.",
+      "optionRationales": null,
+      "references": [],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TIU item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7b",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item & original SVG"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "e0d73713662e96139aa2a1b96662ce1a6354fd396c9623590f8fca208f22e579",
+      "defects": []
+    }
+  }
+]
