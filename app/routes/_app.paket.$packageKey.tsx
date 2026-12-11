@@ -104,6 +104,7 @@ export default function PackageInstructionsPage() {
     try {
       const res = await fetch("/api/attempts", {
         method: "POST",
+        credentials: "same-origin",
         headers: {
           "Content-Type": "application/json",
           "Idempotency-Key": idempotencyKeyRef.current,
@@ -360,7 +361,10 @@ export default function PackageInstructionsPage() {
         </div>
       ) : (
         <form
-          onSubmit={handleSubmit(onSubmit)}
+          onSubmit={(event) => {
+            event.preventDefault();
+            void handleSubmit(onSubmit)(event);
+          }}
           noValidate
           className="space-y-5 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 sm:p-6"
         >
