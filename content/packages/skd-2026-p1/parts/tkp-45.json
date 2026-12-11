@@ -44,7 +44,7 @@
       }
     ],
     "explanation": {
-      "summary": "Membantu warga lansia mengambil antrean melalui perangkat layanan serta mengedukasi prosedur pendampingan yang ramah disabilitas dan lansia.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Membantu warga lansia mengambil antrean melalui perangkat layanan serta mengedukasi prosedur pendampingan yang ramah disabilitas dan lansia.",
       "rationale": "Pelayanan publik yang berorientasi pada kepuasan masyarakat menuntut petugas proaktif, empatik, dan inklusif terhadap kelompok rentan seperti lansia tanpa melanggar tata tertib antrean. Opsi bernilai 5 menyelesaikan masalah pemohon secara langsung dan memberi informasi solusi berkelanjutan. Opsi lebih rendah hanya bersifat pasif, menunda, atau menolak tanpa solusi.",
       "optionRationales": {
         "A": "Poin 5: Proaktif, empatik, inklusif, dan langsung menyelesaikan hambatan akses layanan.",
@@ -76,10 +76,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "7cf6f8394be45d9ac6ee2ea7bd0f2b6fb3b861dfcc3a213e81b28130943c5f8b",
       "defects": []
     }
@@ -129,7 +129,7 @@
       }
     ],
     "explanation": {
-      "summary": "Meredakan emosi pemohon dengan tenang, mengajak ke ruang konsultasi, memeriksa detail kekurangan berkas, dan mencatat evaluasi sosialisasi syarat layanan.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Meredakan emosi pemohon dengan tenang, mengajak ke ruang konsultasi, memeriksa detail kekurangan berkas, dan mencatat evaluasi sosialisasi syarat layanan.",
       "rationale": "Dalam menghadapi komplain masyarakat di ruang publik, ASN harus menjaga ketenangan, empati, dan profesionalitas agar tidak mengganggu kenyamanan pemohon lain sekaligus menuntaskan akar masalah. Opsi 5 memisahkan konflik dari kerumunan, menuntaskan verifikasi, dan mendorong perbaikan informasi layanan.",
       "optionRationales": {
         "A": "Poin 3: Prosedural tetapi terkesan defensif dan kurang meredakan emosi pemohon.",
@@ -161,10 +161,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "df6ad10b5669e10937d548d7b5616c212cd3628696f187e9f2741b192ddad11c",
       "defects": []
     }
@@ -214,7 +214,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menolak permintaan jalan pintas secara santun dan tetap melayani sesuai urutan antrean serta mekanisme resmi yang berlaku.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Menolak permintaan jalan pintas secara santun dan tetap melayani sesuai urutan antrean serta mekanisme resmi yang berlaku.",
       "rationale": "Pelayanan publik wajib menjunjung keadilan dan nondiskriminasi tanpa mengistimewakan relasi pribadi. Opsi 5 menolak dengan santun sekaligus mengedukasi kanal layanan resmi yang efisien.",
       "optionRationales": {
         "A": "Poin 2: Tetap melanggar prinsip kesetaraan layanan meskipun dilakukan di jam istirahat.",
@@ -246,10 +246,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "709a78fc40f0e33a5519f0364f52c89fc0325fdc28f2f8ff3e1e8496bec2ea4e",
       "defects": []
     }
@@ -299,7 +299,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menginformasikan kondisi gangguan secara transparan, berkoordinasi dengan tim TI untuk estimasi pemulihan, dan menerapkan mekanisme pencatatan manual sementara.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menginformasikan kondisi gangguan secara transparan, berkoordinasi dengan tim TI untuk estimasi pemulihan, dan menerapkan mekanisme pencatatan manual sementara.",
       "rationale": "Ketika terjadi gangguan teknis, transparansi, koordinasi cepat, dan kontingensi layanan (pencatatan manual sementara atau penjadwalan ulang terukur) menjaga kepercayaan publik.",
       "optionRationales": {
         "A": "Poin 1: Pasif, tidak komunikatif, dan memicu keresahan masyarakat.",
@@ -331,10 +331,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "becbb3a02a7e6fd1418d3c92bbde322ddd63ed1980f0576ad5b39c33699141e9",
       "defects": []
     }
@@ -384,7 +384,7 @@
       }
     ],
     "explanation": {
-      "summary": "Meneruskan laporan dengan sistem pelacakan tenggat, berkoordinasi dengan unit teknis untuk mengurai hambatan, dan memberi pembaruan status kepada pelapor.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Meneruskan laporan dengan sistem pelacakan tenggat, berkoordinasi dengan unit teknis untuk mengurai hambatan, dan memberi pembaruan status kepada pelapor.",
       "rationale": "Pengelolaan pengaduan publik yang efektif menuntut penutupan siklus (closed-loop): tidak sekadar meneruskan, tetapi memantau SLA dan mengomunikasikan perkembangan kepada warga.",
       "optionRationales": {
         "A": "Poin 4: Ada upaya tindak lanjut, namun belum menggali hambatan teknis maupun memberi kabar ke pelapor.",
@@ -416,10 +416,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "ee7f6f4e81388076439be88a419e0f4459cc6b7fc167f5ab9ebe6229f8bce2b9",
       "defects": []
     }
@@ -469,7 +469,7 @@
       }
     ],
     "explanation": {
-      "summary": "Tetap melayani pemohon dengan ramah hingga tuntas atau memberikan kepastian penyelesaian yang tidak memberatkan warga dari wilayah terpencil.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Tetap melayani pemohon dengan ramah hingga tuntas atau memberikan kepastian penyelesaian yang tidak memberatkan warga dari wilayah terpencil.",
       "rationale": "Pelayanan publik yang berempati mempertimbangkan kondisi geografis dan aksesibilitas warga selama jam kerja masih berlangsung.",
       "optionRationales": {
         "A": "Poin 5: Sangat responsif, empatik terhadap kendala geografis, dan berorientasi solusi.",
@@ -501,10 +501,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "6fb1b916522747e1e93afe92a34e788d40944616a77413e2e8eb1ef2180e4db0",
       "defects": []
     }
@@ -554,7 +554,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menjadikan hasil SKM sebagai bahan evaluasi diri dan tim, lalu mengusulkan perbaikan materi informasi visual serta pelatihan komunikasi layanan.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Menjadikan hasil SKM sebagai bahan evaluasi diri dan tim, lalu mengusulkan perbaikan materi informasi visual serta pelatihan komunikasi layanan.",
       "rationale": "SKM adalah instrumen perbaikan berkelanjutan. ASN profesional menerima masukan publik secara terbuka dan mengambil langkah perbaikan konkret.",
       "optionRationales": {
         "A": "Poin 3: Patuh pada hierarki tetapi kurang memiliki inisiatif perbaikan.",
@@ -586,10 +586,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "8d51405f8f8a5a426a398cff59cda7ee1673ca2892b43b0be1b7ce2b97648068",
       "defects": []
     }
@@ -639,7 +639,7 @@
       }
     ],
     "explanation": {
-      "summary": "Membantu pengisian formulir dengan bahasa yang mudah dipahami serta mengusulkan panduan visual atau pendampingan komunikatif di area layanan.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Membantu pengisian formulir dengan bahasa yang mudah dipahami serta mengusulkan panduan visual atau pendampingan komunikatif di area layanan.",
       "rationale": "Komunikasi pelayanan publik harus menyesuaikan tingkat pemahaman penerima layanan agar hak warga terpenuhi tanpa kesalahan administratif.",
       "optionRationales": {
         "A": "Poin 2: Kurang membantu akar kendala pemahaman bahasa.",
@@ -671,10 +671,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "d2b22c8a58b44000215301f7796bd4e49383f24924008ae1857874de6c0206aa",
       "defects": []
     }
@@ -724,7 +724,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menginisiasi penyelarasan jadwal daring yang ringkas, menyepakati pembagian peran dan linimasa bersama, serta memantau progres melalui dokumen kolaboratif.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menginisiasi penyelarasan jadwal daring yang ringkas, menyepakati pembagian peran dan linimasa bersama, serta memantau progres melalui dokumen kolaboratif.",
       "rationale": "Jejaring kerja menuntut kemampuan membangun sinergi lintas unit di tengah keterbatasan waktu melalui komunikasi efektif dan kesepakatan kerja yang jelas.",
       "optionRationales": {
         "A": "Poin 1: Mengabaikan semangat kolaborasi lintas unit dan berisiko menghasilkan data yang tidak akurat.",
@@ -756,10 +756,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "b9821d05f3e66b13756b3694cda227352d7919ba977fca91260f8dc8f8228549",
       "defects": []
     }
@@ -809,7 +809,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menghubungi narahubung mitra secara persuasif untuk menanyakan kendala, menawarkan bantuan format penyampaian data, dan menyiapkan skenario cadangan jika data masih tertunda.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Menghubungi narahubung mitra secara persuasif untuk menanyakan kendala, menawarkan bantuan format penyampaian data, dan menyiapkan skenario cadangan jika data masih tertunda.",
       "rationale": "Dalam jejaring kerja antarinstansi, menjaga hubungan baik sambil memastikan target rapat tercapai memerlukan komunikasi asertif, empatik, dan rencana mitigasi.",
       "optionRationales": {
         "A": "Poin 4: Tegas mengingatkan, tetapi kurang menggali kendala maupun menyiapkan mitigasi.",
@@ -841,10 +841,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "116c8d58c0f23c50e6dccfafef11409c384c3997ca2bf0e912cad48c43ab28fb",
       "defects": []
     }
@@ -894,7 +894,7 @@
       }
     ],
     "explanation": {
-      "summary": "Membangun keakraban profesional, memperkenalkan diri secara proaktif, dan mengajak berbagi pembaruan progres secara ringan namun terstruktur.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Membangun keakraban profesional, memperkenalkan diri secara proaktif, dan mengajak berbagi pembaruan progres secara ringan namun terstruktur.",
       "rationale": "Kemampuan berjejaring bagi pegawai baru ditunjukkan dengan kerendahan hati untuk belajar, inisiatif membangun komunikasi, dan kontribusi nyata tanpa menggurui.",
       "optionRationales": {
         "A": "Poin 5: Adaptif, menghargai senioritas, dan memberi teladan komunikasi kolaboratif.",
@@ -926,10 +926,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "9fadc6b599a25a354d017463bec805a5dfe36997cb96ab715137c25cb72298f9",
       "defects": []
     }
@@ -979,7 +979,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mempertemukan kedua tim dalam suasana konstruktif, memetakan titik hambat alur berkas, dan menyepakati daftar periksa bersama.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Mempertemukan kedua tim dalam suasana konstruktif, memetakan titik hambat alur berkas, dan menyepakati daftar periksa bersama.",
       "rationale": "Konflik lintas tim dalam jejaring kerja harus diselesaikan dengan mediasi berorientasi solusi dan perbaikan alur kerja, bukan mencari pihak yang paling bersalah.",
       "optionRationales": {
         "A": "Poin 3: Praktis untuk jangka pendek, tetapi bisa menimbulkan rasa tidak adil jika kendala ada di alur komunikasi.",
@@ -1011,10 +1011,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "aebc73667cdaa1e623fc28054777ab4ff38ad9633d0202f188b57bc59352ae69",
       "defects": []
     }
@@ -1064,7 +1064,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mendengarkan aspirasi dan pengalaman tokoh masyarakat dengan terbuka, menjelaskan komitmen tindak lanjut yang terukur, serta melibatkan mereka dalam perencanaan.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Mendengarkan aspirasi dan pengalaman tokoh masyarakat dengan terbuka, menjelaskan komitmen tindak lanjut yang terukur, serta melibatkan mereka dalam perencanaan.",
       "rationale": "Jejaring kerja dengan pemangku kepentingan eksternal bertumpu pada kepercayaan (trust) yang dibangun melalui keterbukaan mendengar dan pelibatan aktif.",
       "optionRationales": {
         "A": "Poin 2: Melemahkan efektivitas program dan jejaring komunitas.",
@@ -1096,10 +1096,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "70c59419d51a4bff0f388533665faed54ce56bee73b942931c3c9cedca9aff64",
       "defects": []
     }
@@ -1149,7 +1149,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menanggapi kritik secara objektif dan tenang dengan fokus pada substansi perbaikan program, lalu menjaga komunikasi profesional setelah rapat.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menanggapi kritik secara objektif dan tenang dengan fokus pada substansi perbaikan program, lalu menjaga komunikasi profesional setelah rapat.",
       "rationale": "Kematangan dalam jejaring kerja terlihat saat mampu memisahkan kritik terhadap gagasan dari serangan pribadi, sehingga kolaborasi tetap terjaga.",
       "optionRationales": {
         "A": "Poin 1: Tidak profesional dan merusak jejaring kerja instansi.",
@@ -1181,10 +1181,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "0fc0be916acbfc2cb758db0defdd8c6c50f9d23d425a385e4bdf59559d2d8bc0",
       "defects": []
     }
@@ -1234,7 +1234,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menyepakati ruang lingkup kajian, independensi akademik, keterbukaan data non-rahasia, serta tata kelola perjanjian kerja sama yang transparan.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Menyepakati ruang lingkup kajian, independensi akademik, keterbukaan data non-rahasia, serta tata kelola perjanjian kerja sama yang transparan.",
       "rationale": "Kemitraan pemerintah-akademisi yang sehat membutuhkan kejelasan peran, transparansi tata kelola, dan penghormatan terhadap objektivitas ilmiah.",
       "optionRationales": {
         "A": "Poin 4: Baik dalam aspek koordinasi, namun belum menegaskan aspek tata kelola data dan independensi.",
@@ -1266,10 +1266,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "0d297ea386aac062f1d3a6950969fc3f62bc55da6b361ae3cff4050e32bd179c",
       "defects": []
     }
@@ -1319,7 +1319,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mempelajari budaya dan bahasa setempat dengan penuh hormat, bersikap terbuka terhadap warga sekitar, sambil tetap menjaga nilai profesionalisme ASN.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Mempelajari budaya dan bahasa setempat dengan penuh hormat, bersikap terbuka terhadap warga sekitar, sambil tetap menjaga nilai profesionalisme ASN.",
       "rationale": "ASN merupakan perekat dan pemersatu bangsa yang siap ditempatkan di seluruh wilayah NKRI dengan sikap menghargai kearifan lokal.",
       "optionRationales": {
         "A": "Poin 5: Aktif beradaptasi, menghormati budaya lokal, dan membangun kedekatan dengan masyarakat.",
@@ -1351,10 +1351,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "25a78a6a2b737534ed968317c7ee40416d7c0ab9bcf13d9de93b4ec5c2823f04",
       "defects": []
     }
@@ -1404,7 +1404,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mengingatkan secara santun agar menjaga etika bercanda yang menghargai keberagaman dan tidak menyinggung latar belakang suku atau golongan.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Mengingatkan secara santun agar menjaga etika bercanda yang menghargai keberagaman dan tidak menyinggung latar belakang suku atau golongan.",
       "rationale": "Kepekaan sosial budaya menuntut ASN mencegah normalisasi candaan diskriminatif di lingkungan kerja secara bijak tanpa mempermalukan pihak mana pun.",
       "optionRationales": {
         "A": "Poin 3: Tidak ikut menyakiti, namun bersikap pasif terhadap perilaku kurang inklusif.",
@@ -1436,10 +1436,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "0e5bd23ccc6a4e5663765ab669c0362b14dd7f7bfb3fc07ad74542c4a414f393",
       "defects": []
     }
@@ -1489,7 +1489,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mengusulkan penyesuaian jadwal atau skema pelaksanaan yang menghormati hak ibadah seluruh pegawai tanpa mengganggu target organisasi.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Mengusulkan penyesuaian jadwal atau skema pelaksanaan yang menghormati hak ibadah seluruh pegawai tanpa mengganggu target organisasi.",
       "rationale": "Penghargaan terhadap keberagaman keyakinan diwujudkan melalui perencanaan kegiatan kerja yang inklusif dan adil bagi seluruh pegawai, termasuk kelompok minoritas.",
       "optionRationales": {
         "A": "Poin 2: Kurang menghormati kekhusyukan hari besar keagamaan rekan kerja.",
@@ -1521,10 +1521,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "afa3089571d2a9fbe890b0edee0a8fae8eec97e7948ed2a8ed85f6dd29fd8091",
       "defects": []
     }
@@ -1574,7 +1574,7 @@
       }
     ],
     "explanation": {
-      "summary": "Berdialog dengan para tetua adat secara hormat, menjelaskan tujuan pelestarian dan perlindungan akses data, serta melibatkan perwakilan adat dalam pengawasan arsip.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Berdialog dengan para tetua adat secara hormat, menjelaskan tujuan pelestarian dan perlindungan akses data, serta melibatkan perwakilan adat dalam pengawasan arsip.",
       "rationale": "Pendekatan sosial budaya menuntut penghormatan terhadap hak masyarakat adat, komunikasi partisipatif, dan jaminan perlindungan kearifan lokal.",
       "optionRationales": {
         "A": "Poin 1: Melanggar etika, merusak kepercayaan publik, dan tidak menghargai masyarakat adat.",
@@ -1606,10 +1606,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "a5ddd140f74f93d5d11c148075ed8dbb8d16f4e5f32e263b6683d1bfac4b923f",
       "defects": []
     }
@@ -1659,7 +1659,7 @@
       }
     ],
     "explanation": {
-      "summary": "Membantu menjembatani pemahaman gaya komunikasi antarrekan secara santai dan mendorong fokus pada maksud baik serta tujuan kerja bersama.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Membantu menjembatani pemahaman gaya komunikasi antarrekan secara santai dan mendorong fokus pada maksud baik serta tujuan kerja bersama.",
       "rationale": "Kecerdasan sosial budaya di lingkungan kerja multikultural membantu mereduksi kesalahpahaman akibat perbedaan gaya ekspresi.",
       "optionRationales": {
         "A": "Poin 4: Responsif meredam salah paham sesaat, meski belum membangun pemahaman jangka panjang.",
@@ -1691,10 +1691,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "16c6b9165b940ef2d37d929e35014415686f4ad3dee0cd135ba4e222c283b947",
       "defects": []
     }
@@ -1744,7 +1744,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mengusulkan penyesuaian ruang kerja yang aksesibel di lantai dasar serta mendorong pembenahan fasilitas ramah disabilitas secara bertahap.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Mengusulkan penyesuaian ruang kerja yang aksesibel di lantai dasar serta mendorong pembenahan fasilitas ramah disabilitas secara bertahap.",
       "rationale": "Kesetaraan sosial di tempat kerja ASN menuntut penyediaan akomodasi yang layak bagi penyandang disabilitas sesuai prinsip inklusi.",
       "optionRationales": {
         "A": "Poin 5: Solutif cepat sekaligus mendorong perbaikan infrastruktur inklusif jangka panjang.",
@@ -1776,10 +1776,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "949cb7b9feca4b135241b946eeeb2894ea5321a7045fb436b9d1d42d4b34325f",
       "defects": []
     }
@@ -1829,7 +1829,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mempertemukan perwakilan kedua kelompok dalam musyawarah yang adil, menyusun jadwal pemanfaatan bersama, dan mendorong kegiatan kolaboratif lintas warga.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Mempertemukan perwakilan kedua kelompok dalam musyawarah yang adil, menyusun jadwal pemanfaatan bersama, dan mendorong kegiatan kolaboratif lintas warga.",
       "rationale": "ASN sebagai perekat sosial menyelesaikan konflik komunal melalui musyawarah inklusif, keadilan akses, dan penguatan integrasi warga.",
       "optionRationales": {
         "A": "Poin 3: Berpotensi menimbulkan rasa ketidakadilan dan eksklusivitas.",
@@ -1861,10 +1861,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "47f0828ea1cd5da7c6a48287216622a386e456c17fdadfedc59dc0ae80f03170",
       "defects": []
     }
@@ -1914,7 +1914,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mengingatkan rekan kerja untuk tidak mengunggah data pribadi warga ke layanan AI publik serta menunjukkan cara anonimisasi data atau penggunaan perangkat resmi instansi.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Mengingatkan rekan kerja untuk tidak mengunggah data pribadi warga ke layanan AI publik serta menunjukkan cara anonimisasi data atau penggunaan perangkat resmi instansi.",
       "rationale": "Adaptasi teknologi dan AI di lingkungan ASN tahun 2026 menuntut literasi etika digital dan perlindungan data pribadi (UU PDP). Pemanfaatan AI tetap dapat dilakukan selama data sensitif dianonimkan dan sesuai kebijakan keamanan informasi instansi.",
       "optionRationales": {
         "A": "Poin 2: Kurang mengedepankan komunikasi pencegahan langsung sebelum data telanjur diunggah.",
@@ -1946,10 +1946,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "74ad3dc6ccc31b8ff2a0bb84019039df051d95ade22817208db759bcf4466623",
       "defects": []
     }
@@ -1999,7 +1999,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menguasai sistem baru terlebih dahulu, lalu meluangkan waktu membimbing rekan senior secara sabar dengan panduan langkah praktis hingga mereka mandiri.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menguasai sistem baru terlebih dahulu, lalu meluangkan waktu membimbing rekan senior secara sabar dengan panduan langkah praktis hingga mereka mandiri.",
       "rationale": "Adaptasi TIK tidak hanya soal kemampuan individu, tetapi juga kesediaan membantu rekan kerja bertransformasi digital tanpa mengambil alih tanggung jawab akun pribadi mereka.",
       "optionRationales": {
         "A": "Poin 1: Menghambat standarisasi pemerintahan berbasis elektronik.",
@@ -2031,10 +2031,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "544cba884f9a4da0940af8175ee9c8edf4e522357db469c713819df122e1890e",
       "defects": []
     }
@@ -2084,7 +2084,7 @@
       }
     ],
     "explanation": {
-      "summary": "Segera memperingatkan rekan di grup agar tidak membuka tautan atau memasukkan kredensial, memverifikasi domain resmi, dan melaporkannya ke tim keamanan siber/TI instansi.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Segera memperingatkan rekan di grup agar tidak membuka tautan atau memasukkan kredensial, memverifikasi domain resmi, dan melaporkannya ke tim keamanan siber/TI instansi.",
       "rationale": "Kewaspadaan terhadap serangan rekayasa sosial (phishing) merupakan bagian penting literasi keamanan siber ASN.",
       "optionRationales": {
         "A": "Poin 4: Mencegah rekan menjadi korban, namun belum melaporkannya ke tim TI untuk penanganan lebih luas.",
@@ -2116,10 +2116,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "3f295521f8578c92e43d3cd3e5ef9e4f4dd5dd18c4a593d9fb73f69562b0a15a",
       "defects": []
     }
@@ -2169,7 +2169,7 @@
       }
     ],
     "explanation": {
-      "summary": "Belajar secara mandiri melalui pelatihan daring atau dokumentasi resmi, mempraktikkannya pada data uji, dan berdiskusi dengan rekan yang lebih mahir.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Belajar secara mandiri melalui pelatihan daring atau dokumentasi resmi, mempraktikkannya pada data uji, dan berdiskusi dengan rekan yang lebih mahir.",
       "rationale": "Kemauan belajar mandiri (upskilling) adalah inti kompetensi adaptasi terhadap perkembangan TIK di era birokrasi digital.",
       "optionRationales": {
         "A": "Poin 5: Proaktif meningkatkan kompetensi, terstruktur dalam belajar, dan bertanggung jawab.",
@@ -2201,10 +2201,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "170f59d485d1e12f9fd8314bc696b6f4378587dc49c90510575636860acf0126",
       "defects": []
     }
@@ -2254,7 +2254,7 @@
       }
     ],
     "explanation": {
-      "summary": "Memverifikasi setiap kutipan pasal dan substansi regulasi langsung pada dokumen JDIH resmi sebelum digunakan, karena tanggung jawab akurasi tetap pada ASN.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Memverifikasi setiap kutipan pasal dan substansi regulasi langsung pada dokumen JDIH resmi sebelum digunakan, karena tanggung jawab akurasi tetap pada ASN.",
       "rationale": "Penggunaan AI dalam pekerjaan ASN wajib menerapkan prinsip \"human-in-the-loop\" dan verifikasi sumber primer guna menghindari halusinasi AI.",
       "optionRationales": {
         "A": "Poin 3: Masih bergantung pada sistem AI yang sama tanpa verifikasi dokumen hukum resmi.",
@@ -2286,10 +2286,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "ced9f482a24087dd8418f18f1969f5651c4377eff3ff178e1dcca1babdc3c91b",
       "defects": []
     }
@@ -2339,7 +2339,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mengingatkan rekan tersebut mengenai risiko kebocoran dokumen dinas dan mengajak memindahkannya ke ruang penyimpanan resmi instansi dengan pengaturan akses terbatas.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Mengingatkan rekan tersebut mengenai risiko kebocoran dokumen dinas dan mengajak memindahkannya ke ruang penyimpanan resmi instansi dengan pengaturan akses terbatas.",
       "rationale": "Kemudahan kolaborasi digital harus selalu diimbangi dengan tata kelola keamanan informasi dan klasifikasi akses dokumen dinas.",
       "optionRationales": {
         "A": "Poin 2: Memperluas penyebaran dokumen rahasia di luar kendali instansi.",
@@ -2371,10 +2371,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "bb9e6bb579e7c5bb46532d1c90e4a47e45c752f970dcb491d03859bd606ab082",
       "defects": []
     }
@@ -2424,7 +2424,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mematuhi standar penamaan file dan metadata secara konsisten serta menjelaskan manfaat pencarian cepat dan keberlanjutan arsip bagi tim.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Mematuhi standar penamaan file dan metadata secara konsisten serta menjelaskan manfaat pencarian cepat dan keberlanjutan arsip bagi tim.",
       "rationale": "Disiplin tata kelola data (data hygiene) adalah fondasi transformasi digital agar sistem informasi benar-benar bermanfaat jangka panjang.",
       "optionRationales": {
         "A": "Poin 1: Mengorbankan kualitas tata kelola arsip digital demi kemudahan sesaat.",
@@ -2456,10 +2456,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "fb01079c88e0c878a7be528df5fbc183ac6acc18e5d74a00a093269776362600",
       "defects": []
     }
@@ -2509,7 +2509,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mengevaluasi log pertanyaan yang gagal dijawab chatbot, memperbarui basis pengetahuan dengan bahasa yang lebih empatik, serta menyediakan jalur eskalasi cepat ke petugas manusia.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Mengevaluasi log pertanyaan yang gagal dijawab chatbot, memperbarui basis pengetahuan dengan bahasa yang lebih empatik, serta menyediakan jalur eskalasi cepat ke petugas manusia.",
       "rationale": "Otomasi layanan publik harus tetap human-centered: teknologi menangani pertanyaan rutin, sementara kasus kompleks diarahkan mulus ke petugas manusia.",
       "optionRationales": {
         "A": "Poin 4: Membantu melengkapi informasi, namun belum memperbaiki alur eskalasi dan respons chatbot.",
@@ -2541,10 +2541,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "871c220b8ceba56cbd38d63383ae7c9e7c2c0a3c45ee5a3739b2a99f440e8f50",
       "defects": []
     }
@@ -2594,7 +2594,7 @@
       }
     ],
     "explanation": {
-      "summary": "Memetakan tingkat urgensi dan estimasi waktu kedua tugas, mengomunikasikan prioritas secara jujur kepada kedua pemberi tugas, lalu mengeksekusi secara terukur.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Memetakan tingkat urgensi dan estimasi waktu kedua tugas, mengomunikasikan prioritas secara jujur kepada kedua pemberi tugas, lalu mengeksekusi secara terukur.",
       "rationale": "Profesionalisme dalam manajemen beban kerja menuntut kemampuan memilah prioritas dan komunikasi transparan agar tidak ada tenggat yang gagal secara diam-diam.",
       "optionRationales": {
         "A": "Poin 5: Terencana, komunikatif secara profesional, dan menjaga kualitas serta ketepatan waktu.",
@@ -2626,10 +2626,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "cc9f84331f41060b4a874854a7b3e1e5b56fc00fefd3559a137bb52d265257a2",
       "defects": []
     }
@@ -2679,7 +2679,7 @@
       }
     ],
     "explanation": {
-      "summary": "Segera melapor kepada atasan secara jujur sebelum laporan dikirim, memperbaiki data dengan akurat, dan memohon penandatanganan ulang.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Segera melapor kepada atasan secara jujur sebelum laporan dikirim, memperbaiki data dengan akurat, dan memohon penandatanganan ulang.",
       "rationale": "Profesionalisme dan akuntabilitas ASN menuntut keberanian mengakui kesalahan teknis serta memperbaikinya sebelum berdampak pada integritas data instansi.",
       "optionRationales": {
         "A": "Poin 3: Membiarkan data tidak akurat masuk ke sistem pusat terlebih dahulu.",
@@ -2711,10 +2711,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "fb44cdbc7f67097239ba51ecce3877f1c13cfb391c2ff70a80f56903ed10acd2",
       "defects": []
     }
@@ -2764,7 +2764,7 @@
       }
     ],
     "explanation": {
-      "summary": "Tetap tenang, memastikan kondisi rekan dengan empati, membagi sisa pekerjaan di antara anggota tim yang siap agar tenggat tetap terpenuhi, lalu mengevaluasi mitigasi tim.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Tetap tenang, memastikan kondisi rekan dengan empati, membagi sisa pekerjaan di antara anggota tim yang siap agar tenggat tetap terpenuhi, lalu mengevaluasi mitigasi tim.",
       "rationale": "Profesionalisme kepemimpinan tim menyeimbangkan empati pada situasi darurat anggota dengan tanggung jawab penuh terhadap ketepatan waktu target tim.",
       "optionRationales": {
         "A": "Poin 2: Kaku dan kurang memiliki empati kemanusiaan.",
@@ -2796,10 +2796,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "86eb462419e8ebbab2f8bd1e6de31ae80faa9067f876ce1ab39311983e67df3a",
       "defects": []
     }
@@ -2849,7 +2849,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menolak atau mengembalikan bingkisan tersebut secara santun serta melaporkannya sesuai mekanisme pengendalian gratifikasi yang berlaku.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menolak atau mengembalikan bingkisan tersebut secara santun serta melaporkannya sesuai mekanisme pengendalian gratifikasi yang berlaku.",
       "rationale": "Menolak gratifikasi yang berhubungan dengan jabatan merupakan wujud nyata integritas dan profesionalisme ASN agar terhindar dari konflik kepentingan.",
       "optionRationales": {
         "A": "Poin 1: Melanggar aturan gratifikasi dan berpotensi menimbulkan konflik kepentingan di masa depan.",
@@ -2881,10 +2881,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "7da8e625f8685627d04a6777eb4fccd018495e27a4b229e706941f1450068a7e",
       "defects": []
     }
@@ -2934,7 +2934,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menerima amanah dengan sigap, segera mempelajari panduan teknis dan berdiskusi dengan ahli atau senior terkait, lalu menyusun rencana kerja terukur.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Menerima amanah dengan sigap, segera mempelajari panduan teknis dan berdiskusi dengan ahli atau senior terkait, lalu menyusun rencana kerja terukur.",
       "rationale": "ASN profesional tidak menolak penugasan di luar zona nyaman, melainkan menutup kesenjangan kompetensi secara cepat melalui belajar dan kolaborasi.",
       "optionRationales": {
         "A": "Poin 4: Mandiri dan bertanggung jawab, namun kurang memanfaatkan konsultasi dengan ahli internal.",
@@ -2966,10 +2966,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "8c5adeee72a1ae0b9e771248d99eb484d20d04ce433dd7a45a152759dace9f74",
       "defects": []
     }
@@ -3019,7 +3019,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mendengarkan kritik dengan lapang dada tanpa defensif, mencatat poin perbaikan secara rinci, dan segera menyempurnakan naskah sesuai standar yang diharapkan.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Mendengarkan kritik dengan lapang dada tanpa defensif, mencatat poin perbaikan secara rinci, dan segera menyempurnakan naskah sesuai standar yang diharapkan.",
       "rationale": "Kematangan profesional diukur dari kemampuan mengelola emosi saat menerima kritik keras dan mengubahnya menjadi peningkatan mutu kerja.",
       "optionRationales": {
         "A": "Poin 5: Dewasa secara emosional, berorientasi pada kualitas hasil, dan komunikatif.",
@@ -3051,10 +3051,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "b00645943b34a10defff0dce4eb2ec6fadc51ef76bf3ceb5e98978a9bee4ef20",
       "defects": []
     }
@@ -3104,7 +3104,7 @@
       }
     ],
     "explanation": {
-      "summary": "Tetap menjaga ketelitian dan prosedur pemeriksaan demi akurasi layanan sambil mengoptimalkan cara kerja agar target kuantitas tetap tercapai tanpa mengorbankan mutu.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Tetap menjaga ketelitian dan prosedur pemeriksaan demi akurasi layanan sambil mengoptimalkan cara kerja agar target kuantitas tetap tercapai tanpa mengorbankan mutu.",
       "rationale": "Profesionalisme ASN memadukan efektivitas pencapaian target kuantitatif dengan integritas mutu dan ketepatan prosedur.",
       "optionRationales": {
         "A": "Poin 3: Memilih-milih ketelitian yang berisiko meloloskan kesalahan pada berkas rutin.",
@@ -3136,10 +3136,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "b94af0a0ea669783f00f47c0d46094520375243924a81049be3ef91dea2ae426",
       "defects": []
     }
@@ -3189,7 +3189,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mengutamakan kepentingan kemanusiaan dan tugas darurat instansi dengan menunda atau menyesuaikan jadwal cuti serta berkoordinasi baik dengan keluarga.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Mengutamakan kepentingan kemanusiaan dan tugas darurat instansi dengan menunda atau menyesuaikan jadwal cuti serta berkoordinasi baik dengan keluarga.",
       "rationale": "Jiwa pengabdian dan profesionalisme ASN tampak saat bersedia mendahulukan kepentingan publik dalam situasi darurat tanpa mengabaikan komunikasi keluarga.",
       "optionRationales": {
         "A": "Poin 2: Menghindar dari tanggung jawab kolektif dengan alasan status pribadi.",
@@ -3221,10 +3221,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "1805277441b3552a727915bdd3a41db8458ff7ffa1737e462d8d3548b9f85e0f",
       "defects": []
     }
@@ -3274,7 +3274,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mengajak rekan memeriksa fakta dari sumber kredibel, mengingatkan bahaya ujaran kebencian bagi persatuan, dan melapor sesuai mekanisme jika mengandung pelanggaran etik.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Mengajak rekan memeriksa fakta dari sumber kredibel, mengingatkan bahaya ujaran kebencian bagi persatuan, dan melapor sesuai mekanisme jika mengandung pelanggaran etik.",
       "rationale": "Sikap anti-radikalisme ASN dimulai dari literasi kritis terhadap disinformasi pemicu kebencian dan keberanian menjaga ruang publik tetap damai.",
       "optionRationales": {
         "A": "Poin 1: Turut menyebarkan provokasi dan narasi kebencian.",
@@ -3306,10 +3306,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "444388e5a1030ded1d6636b923dbcd7674f27cf82babe3f572a818f9d61b8c5d",
       "defects": []
     }
@@ -3359,7 +3359,7 @@
       }
     ],
     "explanation": {
-      "summary": "Meluruskan pandangan tersebut secara dialogis dan santun bahwa ASN terikat sumpah jabatan, Pancasila, UUD 1945, dan peraturan perundang-undangan yang berlaku.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Meluruskan pandangan tersebut secara dialogis dan santun bahwa ASN terikat sumpah jabatan, Pancasila, UUD 1945, dan peraturan perundang-undangan yang berlaku.",
       "rationale": "Kesetiaan terhadap Pancasila, UUD 1945, NKRI, dan pemerintahan yang sah merupakan prinsip mutlak ASN dalam mencegah paham anti-konstitusi.",
       "optionRationales": {
         "A": "Poin 4: Tegas pada aspek aturan disiplin, meski kurang menyentuh kesadaran ideologis dan saluran aspirasi.",
@@ -3391,10 +3391,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "96e11b7df18367bfcf0e69ca32653bf9f798bcbda7e806f9e1df8dffc1668924",
       "defects": []
     }
@@ -3444,7 +3444,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mengajak berdialog secara persuasif untuk membangun inklusivitas kerja serta berkoordinasi dengan atasan atau tim pembinaan kepegawaian jika sikap eksklusif berlanjut.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Mengajak berdialog secara persuasif untuk membangun inklusivitas kerja serta berkoordinasi dengan atasan atau tim pembinaan kepegawaian jika sikap eksklusif berlanjut.",
       "rationale": "Deteksi dini dan penanganan intoleransi di lingkungan birokrasi dilakukan melalui pendekatan dialogis yang berimbang dengan pelaporan pembinaan internal.",
       "optionRationales": {
         "A": "Poin 5: Menggabungkan pendekatan persuasif-edukatif dan mekanisme pembinaan organisasi yang tepat.",
@@ -3476,10 +3476,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "d1f8add4e2daa13a54c8cdadbc4276c59b16a096b9cd4f562c518a2a71491083",
       "defects": []
     }
@@ -3529,7 +3529,7 @@
       }
     ],
     "explanation": {
-      "summary": "Segera mengklarifikasi informasi secara transparan bersama tokoh masyarakat setempat, meluruskan narasi provokatif, dan mengedepankan nilai toleransi serta musyawarah.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Segera mengklarifikasi informasi secara transparan bersama tokoh masyarakat setempat, meluruskan narasi provokatif, dan mengedepankan nilai toleransi serta musyawarah.",
       "rationale": "ASN berperan aktif menangkal provokasi intoleran di masyarakat melalui klarifikasi cepat, pelibatan tokoh lintas elemen, dan penegakan harmoni sosial.",
       "optionRationales": {
         "A": "Poin 3: Mengalah pada tekanan provokasi tanpa upaya edukasi toleransi.",
@@ -3561,10 +3561,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "83466c261a1891648f6af71b341e134cc3faaa556f3ad9e4f5be33fbb032f744",
       "defects": []
     }
@@ -3614,7 +3614,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menolak ajakan tersebut secara tegas dan santun, mengingatkan kenalan akan bahaya pemikiran anti-Pancasila, serta tetap teguh pada komitmen kebangsaan.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Menolak ajakan tersebut secara tegas dan santun, mengingatkan kenalan akan bahaya pemikiran anti-Pancasila, serta tetap teguh pada komitmen kebangsaan.",
       "rationale": "ASN wajib menolak segala bentuk indoktrinasi yang bertujuan mengganti Pancasila dan UUD 1945, sekaligus berani menyatakan sikap kebangsaan secara santun.",
       "optionRationales": {
         "A": "Poin 2: Meremehkan risiko paparan indoktrinasi dan menunjukkan dukungan kehadiran.",
@@ -3646,10 +3646,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "3476703185eb4b060fb0ec192f30a375004968b5f36b27e7f2edb1a6ab4ef28a",
       "defects": []
     }
@@ -3699,7 +3699,7 @@
       }
     ],
     "explanation": {
-      "summary": "Menolak penggunaan materi yang diskriminatif secara objektif dalam rapat dan menawarkan rumusan bahasa yang inklusif, bermartabat, serta tetap kuat pesannya.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menolak penggunaan materi yang diskriminatif secara objektif dalam rapat dan menawarkan rumusan bahasa yang inklusif, bermartabat, serta tetap kuat pesannya.",
       "rationale": "Komunikasi resmi pemerintah harus bebas dari bias, stigma, maupun diskriminasi terhadap kelompok warga negara mana pun.",
       "optionRationales": {
         "A": "Poin 1: Menunjukkan sikap tidak inklusif dan melanggar prinsip keadilan sosial.",
@@ -3731,10 +3731,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "1a450526bfbf45fb2bcf31b66c40b4f066da070046c7235d9fe11fada96dde12",
       "defects": []
     }
@@ -3784,7 +3784,7 @@
       }
     ],
     "explanation": {
-      "summary": "Mengamankan lokasi temuan tanpa menyebarluaskannya di media sosial, segera melapor kepada pimpinan dan aparat berwenang sesuai prosedur, serta menjaga ketenangan layanan publik.",
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Mengamankan lokasi temuan tanpa menyebarluaskannya di media sosial, segera melapor kepada pimpinan dan aparat berwenang sesuai prosedur, serta menjaga ketenangan layanan publik.",
       "rationale": "Penanganan ancaman provokasi dan potensi radikalisme-anarkisme membutuhkan ketenangan, pelaporan cepat ke pihak berwenang, dan pencegahan kepanikan massal.",
       "optionRationales": {
         "A": "Poin 4: Mencegah warga terprovokasi, namun menghilangkan barang bukti yang dibutuhkan untuk penelusuran keamanan.",
@@ -3816,10 +3816,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "9cab50b42073f5c66d7259f780d3e54847c9d3ce5e0bc1cd129f5f97b2f44601",
       "defects": []
     }

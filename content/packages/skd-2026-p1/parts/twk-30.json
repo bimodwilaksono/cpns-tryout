@@ -71,10 +71,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "23f14d91456d0f578bc664de936cae6ff543bb4093a0e28da4066d35d10048a8",
       "defects": []
     }
@@ -151,10 +151,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "6b311bca1d6eb421f85330b2425023adf5fc73e368e00cdebbc6aaa79cbde661",
       "defects": []
     }
@@ -231,10 +231,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "c5cc50e4ff4c8cade49a6296991d5d981704a52f68209f969abe0d0ad14a6fe5",
       "defects": []
     }
@@ -311,10 +311,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "2a91bd2b0c2de537e8af7b0fe4ba5573453aff54005c95f4d766652eeb69c2e3",
       "defects": []
     }
@@ -391,10 +391,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "2316b46763e9720635a6f103c545398164b4b2eb5e6d32cd3d9fceec7d9dd568",
       "defects": []
     }
@@ -470,10 +470,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "b545c461ac3a2cf2c4e1fe1f6ce472038143f8cb13268ffe7680ea9c5009e0e7",
       "defects": []
     }
@@ -550,10 +550,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "a5ce74a970d2c9d290d6e8a46adc38840ef1e1cf71d54397e7edec4732c69575",
       "defects": []
     }
@@ -629,10 +629,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "1b8eb111963cdfb58384e4aa3a66136b0b418775fab6a45a30e157f73ed4dbe3",
       "defects": []
     }
@@ -709,10 +709,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "852c0913cde778bd41c510b141d25fc6b3e9c5307d903be8af4f692433b8b859",
       "defects": []
     }
@@ -789,10 +789,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "5a0f6323e9951a06dfb286c00a82e7acde69ecb596d8966d418b4fdff50bd813",
       "defects": []
     }
@@ -869,10 +869,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "a1cf4e4d0cd1b5cfca7064a37d01ca9c8f858487f5dbe3e18c7e3582973a1eef",
       "defects": []
     }
@@ -948,10 +948,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "40b576bd0e8d4f8e8caaeb144dcb927570286f26fefc2d67801822d8e4ea0198",
       "defects": []
     }
@@ -1028,10 +1028,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "60cb018e79ab409208c7ceda51c2555355de86a79b317302d279eb6bb9dd1e19",
       "defects": []
     }
@@ -1108,10 +1108,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "b3fa632156ec3d18f3fade368cce3f7b5e6e3a7bda22adb1d8c10611d6627192",
       "defects": []
     }
@@ -1187,10 +1187,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "7ed9a0176b425c134f740966f38cb63d3732a056662fc7733f785927b50714e9",
       "defects": []
     }
@@ -1266,10 +1266,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "dc86a918a59c544f6055fef9ece4acbff0d4dda0a52c3a8174fa4dcb74811a10",
       "defects": []
     }
@@ -1345,10 +1345,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "0d9d70b6ea9b0306d70a49fd293ec371c58be911e1700f3333ef2e3ecbd47c3e",
       "defects": []
     }
@@ -1425,10 +1425,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "71f96a28675fcf81ddfe9818e7c890c37bd45b56e04ac9f7198f0c92f831c43d",
       "defects": []
     }
@@ -1505,10 +1505,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "a7e8eb6e88fb818cdc78878ec6b94ae8384899e2c40552d2b741494498f9cd74",
       "defects": []
     }
@@ -1584,10 +1584,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "28924796fe849b0a41f771d62d438abb7ce61cdc2b266b3f3e1b09b119d6016f",
       "defects": []
     }
@@ -1664,10 +1664,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "bdadd0db236fcd6b0a91b271233b95c164f6f606874863d15bd73c594363fcca",
       "defects": []
     }
@@ -1743,10 +1743,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "33d349111f1a28697461eeec80f3a12b9a0e232e12e521c5f390b42349e1a66e",
       "defects": []
     }
@@ -1823,10 +1823,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "05b1f306ac782559f06ec128965a3c93349a84903a011f5eac369c27ead27a72",
       "defects": []
     }
@@ -1902,10 +1902,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "ced7fadea1103cb40ff7a56392c465e7c196563ee9ee97fb6dbb288a3a1d2f10",
       "defects": []
     }
@@ -1982,10 +1982,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "4c1fc7c8f46bc9e825883b2195f500f721bc3986d98f2e3811c6eb0f4d33d435",
       "defects": []
     }
@@ -2062,10 +2062,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "52d3eab3d795fe6b1e59e90fa88fe4d8f0522f43cefc1a1eb05f63ba35b4070e",
       "defects": []
     }
@@ -2141,10 +2141,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "e6189b519f4de2aca8a39c22a4a0217bc23f5772c4501ec64e4bef56c9e6ef50",
       "defects": []
     }
@@ -2220,10 +2220,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "766e7ce1d8177c826b1cb47cfa96d81182b017da78b07027dbb070318d0d069d",
       "defects": []
     }
@@ -2299,10 +2299,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "b1b118fbaac5485123f2e096477aaad38ed486bdaa439bf3e1b029dfad13f9b6",
       "defects": []
     }
@@ -2379,10 +2379,10 @@
       "notes": "100% original authored item"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
       "dedupNormalizedHash": "2b37c221120350d5076153977ec055ad0ecb8ab40045bdd769d4e6a80d682608",
       "defects": []
     }

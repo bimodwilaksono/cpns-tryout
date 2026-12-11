@@ -68,11 +68,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "29cf13c82c8b1e6e5d6fa375d7641c096884624b6ba73fdd1d88757fc52e563e",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "e9a14c193a9be260e6a713e7e79c56de8cd5a0291f0fb7aa67ff021f0c00f3a5",
       "defects": []
     }
   },
@@ -145,11 +145,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "5fc4166a71e18cc8e5dc15cb5e05a2a2e62d42a034e5cab81622239382598779",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "013f0530770617a5236bd7e4180ca3e799f02f847f41a23c3e8a071fe7c2fc87",
       "defects": []
     }
   },
@@ -222,11 +222,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "787dca3a1fd32d99a58a823f208085e649f93bc26c67b5b1025a7b6afa9deb50",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "186277cb25d8dc8dae18b875c9d7a5f4cd3a1f64a4fe699c5923855ebac86a58",
       "defects": []
     }
   },
@@ -299,11 +299,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "922c2625a2e31b094e58d3d00a111a3c497fd0fbcb52e535c9519435aa88d9d4",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "d20c3c39c0c598b5a3e9d513979ec8be3a0c3d28fd9f0b4ba1c97edd68881eeb",
       "defects": []
     }
   },
@@ -376,11 +376,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "b686fd71af4cf7150dc54bbeb236c73896b050d70071806aa3dba982210d3c5c",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "d6033055253a4811c9969521526e3511a5d53f999a54ad0c9b7302509168ab68",
       "defects": []
     }
   },
@@ -453,11 +453,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "9bd1c61bd729c5edb8a5a3fde740ece95d220768d129f0a0e351e7cb8b9a1f78",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "647c23441909c61e82804033b2a32f20972d9536b3e269876fb85b2dba452647",
       "defects": []
     }
   },
@@ -530,11 +530,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "76b01e29be9fa207dfa5f38b03a35fdfe39a6565606811a0939498e414d90a6a",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "e183457e8a5e779b8ba4e6e45a03fda47b17d5e0385e44efe0774c9875cc75b1",
       "defects": []
     }
   },
@@ -607,11 +607,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "90ba84bc4ca702c7bd81da8a1fb766e984b9d711535a63ec71687781f823c7fa",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "7ee846c2553be71845dd0a07468fd6191d9a0a4d2200613d158f2979803cd744",
       "defects": []
     }
   },
@@ -684,11 +684,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "7c6508633d62e39a1261f8e94922bc85d48767d2a52a1055444ab8810ebeaa75",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "a8e31f37b682ea1e83494748382a68b6543772afb6d3a0054da23d2ff8cad659",
       "defects": []
     },
     "rationale": "Kursi 1 ditempati Candra dan kursi 5 ditempati Bela. Karena Eka duduk tepat di sebelah kanan Candra, maka Eka menempati kursi nomor 2. Selanjutnya Dina di kursi 4 dan Ardi di kursi 3."
@@ -762,11 +762,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "471fdfbeccc255c1fe673a126ec85d7ca2a17d5d1e4b382730e7419e184040f2",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "99918b68821e99fc7ef701df18549344385db5222bbd6cb09ea94a6b7dc3b7de",
       "defects": []
     }
   },
@@ -839,11 +839,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "7218d845de19b75874662ec6569c06ac35c66be24a19491f6400768a0fd051bb",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "8eac79cca8b07a7e1737e7e7a44285ebbd43bd82f17a76e7ba445d36f72f688b",
       "defects": []
     },
     "rationale": "Pada meja bundar berisi 6 kursi terdapat tepat 3 pasangan yang saling berhadapan. Dari (1), Fajar berhadapan dengan Indah. Dari (3), Gita berhadapan dengan Hadi. Karena tersisa dua peserta yaitu Joko dan Kartika, keduanya pasti menempati sepasang kursi terakhir yang saling berhadapan."
@@ -917,11 +917,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "714fa0c70f7036808aaa3b4894705134fc64d45d6065852969cd2ab8805f715a",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "b839b646c5ea89a635edf05fa47f0a46688cdeb0af8c3c6a9c36691df65c3045",
       "defects": []
     },
     "rationale": "Dari (3), Oka ke Surabaya. Dari (4) dan (5), baik Lina maupun Nando tidak naik kapal laut, sedangkan Made naik pesawat (2), sehingga yang naik kapal laut pasti Oka (ke Surabaya). Dari (1) dan (5), Nando tidak ke Bandung; Made naik pesawat sehingga juga bukan ke Bandung (kereta api). Maka yang ke Bandung naik kereta api adalah Lina. Tersisa kota Medan dan Makassar untuk Made dan Nando. Dari (2), Made bukan ke Medan, sehingga Made ke Makassar (pesawat). Dengan demikian, Nando bertugas ke Medan menggunakan bus."
@@ -995,11 +995,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "16302551911da6fa9ef822e238e1dd8050dc6833d48d0da96e3831895cf52d82",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "2cd88bcd73cd4a31ef2fed0a08e0d735237dccc1f768bb1c4bb90b7782208b75",
       "defects": []
     }
   },
@@ -1072,11 +1072,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "332f4aa9e7fd8c6b173b164ac6bb58fcbfe5841151641505235007c070732584",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "e64a9aaf0afc07e750eb54e3c7305547ac475d2eaa16825f6ca99afbf3b17ec1",
       "defects": []
     }
   },
@@ -1149,11 +1149,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "65fdae3011681f2f56f51a495a87f2ab1fa6bb61298420521ac29428179a29e6",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "ac082cf93329007694b577c421d4dccaa7da7e0bf56396a2bac1ffee1c37b980",
       "defects": []
     }
   },
@@ -1226,11 +1226,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "131ea8940356c7bda29082f8d5285befce00b55d6ce6d7a608808c120b62b077",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "7c915ac28e4aa873e86434bacea850df2969ec308d6061e8fc9a39bdf4b44c03",
       "defects": []
     }
   },
@@ -1303,11 +1303,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "5cb152d042b5acc9200f67e681cc5e047e8d1ec9cbe51e9e00cefd8a61add291",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "dfded9c03b77f6f26bb5cb3ec9b760e2778761335a719ee19628c8a742229c5d",
       "defects": []
     }
   },
@@ -1380,11 +1380,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "2c1da28d64931a65ce08750ef4c18d169fee120e93844da9d9c24737d0acb4e6",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "7436b57a783c0a04d08cca3c09ee08b2269c7fdd201b9f3f3a61a3194e513a3f",
       "defects": []
     }
   },
@@ -1457,11 +1457,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "75c601c13add8670c340d046258717f0cdbdc36ec124830a811b75247e65869d",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "150f755562379431da49a01102c09d43261659f16f3316b9a74cb1da513cd90d",
       "defects": []
     }
   },
@@ -1534,11 +1534,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "a63d0509fe55bc08b7b4ee786c20b93d8bbfcee0c792a44c8dbe6cb8fe420a3c",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "530108c81ff519fcae646b4d04bc7937da3db8b1e591a784815a3a41fa989428",
       "defects": []
     }
   },
@@ -1611,11 +1611,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "cd7d75ef7167325cecc44017ba332464ab04e197f480f7823984435bb3213f74",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "d76e97981c9a685bc9cc3bad12de651aa112efdcbb224d1679683f898f9a4860",
       "defects": []
     }
   },
@@ -1688,11 +1688,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "73653018794a920354272b660f8a2e9201effa27dd98ba2f8486dcbf98b553ce",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "0f1096f302eb6322412788db0c6a41c8dc444fa47646e8f0595adf2a0bc8bf5c",
       "defects": []
     }
   },
@@ -1765,11 +1765,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "6268bdf2ef196f69b37b55c9133bd891a355bffae823e3780b9e1df1d8b1d11c",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "f9e7b6182185f9f760c91aabeddc23cb3ebba70aba1f98688c2691809987b854",
       "defects": []
     }
   },
@@ -1842,11 +1842,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "7c7f814e56f300c219f36575cb2d5401c28d5415dc9745b93cdaf786d7675494",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "e5d9d9e202c71af0fca4accce067428f6e1546f5c128d33936d20caeaadbb93d",
       "defects": []
     }
   },
@@ -1919,11 +1919,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "d03c0b7615763144eaa831c24badc5331b1b01be6da1257dec0d01e873a52643",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "1ecd253e029fc05a01d569a29cf0f94d2d638058f57a1d546447ee61112efb8a",
       "defects": []
     }
   },
@@ -1996,11 +1996,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "913ecf3b59927b5fa9b576f481f00ae74c223a2897781f4b0415186a292845b1",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "82b408e4073926ed9b7925f6e4b670adaf3d364e301bef9a4bb77a3ff61156c4",
       "defects": []
     }
   },
@@ -2073,11 +2073,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "2981d04ce62b8ea6705d96d6e371b2e53fac56f747195eb9f9015869e4521ee8",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "c7c2da24e73e828f7164652340166d64c948b1f0fca8714a3bb4c2308c24b333",
       "defects": []
     }
   },
@@ -2160,11 +2160,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "2be1d5277e10c83ae22deab4a5e51536ddbf955ef2e980cb60a5da6b7e4872c8",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "cf61ad74efdee92cb83e7b9cc1c45cf242521b163b12c1f091f98174ce06e948",
       "defects": []
     }
   },
@@ -2247,11 +2247,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "e9cc4dc9687499bfcf18a2018c4e7b3ef0e5878115f25f4f6f2364a7d2d855ef",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "1e1f4e76cc7fb89eaf6353bccbdc7dfe7f214f28e3e81637cdeca9dcdb89c8ee",
       "defects": []
     }
   },
@@ -2334,11 +2334,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "cd65a3cd1f11446ff89519423a702bc1019bb7ebfaa439b602d9c1e1a7ab528c",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "c27336a7413552e0aee6520fd7c21fba9131b0e4e7585c50c36350cc83662265",
       "defects": []
     }
   },
@@ -2421,11 +2421,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "343c8f83f71be1d47c6193433a03a922d4ff095dc5e5fb43528c4d4aefb4d65c",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "05e515cc6ef02e336b3deadebbdee74fd5959a2f74beef21c9220fa9e0e178e0",
       "defects": []
     }
   },
@@ -2508,11 +2508,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "9671d15b8794cfbc5b6456410640b9bf55417400621f5d8654bc05599a84ee9b",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "30d3858c620b7a37c28167829be7a4eec37e48a8ffe6ae06f2d51aef856b46d4",
       "defects": []
     }
   },
@@ -2595,11 +2595,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "2bb47b06097c63ff28392d5a6d0b1e0f470333db4c585d189e3de83501591d07",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "265a7f7b21d089b9eca23d591f1b4648d70934f12c150527adc6914ab51326d0",
       "defects": []
     }
   },
@@ -2682,11 +2682,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "aeaf3bd956889046e699964f4e35bc51177859bea102fa3f8d05dcf0f638ef91",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "8648b9f03acbad8bdf07b35b40cde20cd3327d2963c74e03057c7a4aa8e3f65e",
       "defects": []
     }
   },
@@ -2769,11 +2769,11 @@
       "notes": "100% original authored item & original SVG"
     },
     "qualityReview": {
-      "status": "in_review",
+      "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": null,
-      "factCheckedAt": null,
-      "dedupNormalizedHash": "e0d73713662e96139aa2a1b96662ce1a6354fd396c9623590f8fca208f22e579",
+      "factCheckedBy": "audit-slice-7d",
+      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "dedupNormalizedHash": "783ff0d584283933edc57e5171a7ae74fc0b05965a7ecb13f8cb99b44b785721",
       "defects": []
     }
   }
