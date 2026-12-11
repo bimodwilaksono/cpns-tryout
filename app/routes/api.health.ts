@@ -1,16 +1,17 @@
+import { sql } from "drizzle-orm";
 import type { Route } from "./+types/api.health";
+import { getDb } from "~/db";
+import { privateJson } from "~/lib/http.server";
 
 export async function loader({}: Route.LoaderArgs) {
-  return Response.json(
-    {
-      status: "ok",
-      timestamp: new Date().toISOString(),
-    },
-    {
-      status: 200,
-      headers: {
-        "Cache-Control": "private, no-store",
-      },
-    }
-  );
+  const timestamp = new Date().toISOString();
+  try {
+    await getDb().execute(sql`SELECT 1`);
+    return privateJson({ status: "ok", db: "ok", timestamp }, { status: 200 });
+  } catch {
+    return privateJson(
+      { status: "error", db: "unavailable", timestamp },
+      { status: 503 }
+    );
+  }
 }

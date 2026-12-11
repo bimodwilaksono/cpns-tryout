@@ -5,5 +5,25 @@ export default [
   route("masuk", "routes/masuk.tsx"),
   route("api/auth/*", "routes/api.auth.$.ts"),
   route("api/health", "routes/api.health.ts"),
+  route("api/packages", "routes/api.packages.ts"),
+  route("api/attempts", "routes/api.attempts.ts"),
+  route("api/attempts/active", "routes/api.attempts.active.ts"),
+  route("api/attempts/:attemptId", "routes/api.attempts.$attemptId.ts"),
+  route(
+    "api/attempts/:attemptId/answers/:questionId",
+    "routes/api.attempts.$attemptId.answers.$questionId.ts"
+  ),
+  route(
+    "api/attempts/:attemptId/submit",
+    "routes/api.attempts.$attemptId.submit.ts"
+  ),
+  route("api/results", "routes/api.results.ts"),
+  route("api/results/:attemptId", "routes/api.results.$attemptId.ts"),
+  route(
+    "api/results/:attemptId/review",
+    "routes/api.results.$attemptId.review.ts"
+  ),
+  route("api/results/:attemptId/pdf", "routes/api.results.$attemptId.pdf.ts"),
+  route("api/assets/:assetId", "routes/api.assets.$assetId.ts"),
   layout("routes/_app.tsx", []),
 ] satisfies RouteConfig;
