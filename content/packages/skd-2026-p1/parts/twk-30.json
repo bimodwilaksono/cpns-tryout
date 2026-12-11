@@ -1,0 +1,2390 @@
+[
+  {
+    "id": "skd-2026-p1-q001",
+    "questionVersion": 1,
+    "displayOrder": 1,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Menjelang perayaan hari besar keagamaan di sebuah kabupaten yang majemuk, beredar potongan video suntingan bernuansa SARA di media sosial yang memicu ketegangan antarwarga. Sebagai ASN di Dinas Komunikasi dan Informatika setempat, tindakan yang paling tepat untuk mencerminkan nilai nasionalisme kebangsaan serta peran ASN sebagai perekat dan pemersatu bangsa sesuai UU No. 20 Tahun 2023 adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "melakukan verifikasi fakta secara cepat bersama tokoh lintas agama dan aparat terkait, lalu menerbitkan klarifikasi resmi yang menekankan persatuan tanpa menyudutkan kelompok mana pun",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "mematikan seluruh kolom komentar pada akun resmi pemerintah daerah agar perdebatan tidak meluas hingga perayaan selesai",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "membagikan ulang unggahan tersebut di akun pribadi dengan menambahkan imbauan agar warga tidak mudah terprovokasi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menyerahkan sepenuhnya penanganan isu tersebut kepada pihak kepolisian tanpa perlu melakukan komunikasi publik dari instansi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengusulkan pembatalan seluruh kegiatan perayaan keagamaan di ruang publik demi menjaga stabilitas keamanan daerah",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "ASN berperan sebagai perekat dan pemersatu bangsa melalui komunikasi publik yang faktual, inklusif, dan meredakan ketegangan.",
+      "rationale": "Berdasarkan UU No. 20 Tahun 2023 tentang ASN Pasal 10 huruf c dan Pasal 11, ASN berfungsi sebagai perekat dan pemersatu bangsa. Dalam menghadapi disinformasi bernuansa SARA, nasionalisme kebangsaan menuntut langkah aktif yang adil, kolaboratif dengan tokoh masyarakat/lintas agama, serta penyampaian klarifikasi berbasis fakta agar persatuan tetap terjaga tanpa membatasi hak beribadah maupun memperkeruh suasana.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara Pasal 10–11",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "23f14d91456d0f578bc664de936cae6ff543bb4093a0e28da4066d35d10048a8",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q002",
+    "questionVersion": 1,
+    "displayOrder": 2,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah kementerian meluncurkan pusat layanan pengaduan terpadu yang petugasnya berasal dari berbagai provinsi dengan latar belakang budaya beragam. Saat melayani pemohon dari daerah terpencil melalui panggilan video, petugas tetap menggunakan bahasa Indonesia yang baik dan santun meski sesekali menyesuaikan istilah lokal agar mudah dipahami warga. Praktik ini paling tepat merefleksikan makna Sumpah Pemuda 1928 dalam konteks birokrasi modern, yaitu ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menghapus penggunaan bahasa daerah secara bertahap dari seluruh interaksi layanan publik",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menjadikan bahasa Indonesia sebagai bahasa persatuan yang menjembatani keragaman tanpa meniadakan penghormatan terhadap budaya lokal",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "mewajibkan seluruh pemohon layanan publik menguasai istilah administratif baku sebelum mengajukan pengaduan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menempatkan petugas pelayanan hanya di wilayah asal kelahirannya agar komunikasi lebih homogen",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengutamakan keseragaman prosedur teknis di atas pemahaman substansi keluhan masyarakat",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Bahasa Indonesia berfungsi sebagai bahasa persatuan yang inklusif dalam menjembatani pelayanan publik lintas budaya.",
+      "rationale": "Ikrar ketiga Sumpah Pemuda 28 Oktober 1928 menegaskan bahasa Indonesia sebagai bahasa persatuan. Dalam pelayanan publik modern, penggunaan bahasa Indonesia yang komunikatif dan santun—serta peka terhadap konteks istilah lokal masyarakat—menunjukkan nasionalisme yang inklusif: mempersatukan warga lintas daerah sekaligus menghargai kekayaan budaya lokal.",
+      "optionRationales": null,
+      "references": [
+        "Naskah Sumpah Pemuda 28 Oktober 1928",
+        "UU No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan Pasal 25"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "6b311bca1d6eb421f85330b2425023adf5fc73e368e00cdebbc6aaa79cbde661",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q003",
+    "questionVersion": 1,
+    "displayOrder": 3,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dalam rapat pengadaan perangkat medis rumah sakit daerah, seorang pejabat mengusulkan agar seluruh komponen—termasuk perangkat lunak diagnostik yang belum mampu diproduksi di dalam negeri—wajib dibeli dari produsen lokal meskipun akurasinya belum teruji. Pejabat lain menolak usulan tersebut dan memilih memprioritaskan produk dalam negeri untuk perangkat yang sudah memenuhi standar mutu nasional, sambil tetap membuka kerja sama alih teknologi untuk komponen berpresisi tinggi. Sikap pejabat kedua tersebut menunjukkan perbedaan mendasar antara nasionalisme yang sehat dan chauvinisme, yakni ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "nasionalisme yang sehat mengutamakan efisiensi harga semata tanpa mempertimbangkan kemandirian industri nasional",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "chauvinisme mendorong keterbukaan penuh terhadap produk impor tanpa perlindungan bagi pelaku usaha lokal",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "nasionalisme yang sehat memadukan keberpihakan pada produk bangsa dengan objektivitas mutu dan keterbukaan belajar, sedangkan chauvinisme memaksakan keunggulan sendiri secara membabi buta",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "chauvinisme merupakan bentuk cinta tanah air yang mengutamakan keselamatan pasien di atas kepentingan ekonomi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "nasionalisme yang sehat menolak segala bentuk alih teknologi asing agar kedaulatan ekonomi tidak terganggu",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Nasionalisme sehat berpihak pada kemajuan dan mutu bangsa secara rasional, berbeda dari chauvinisme yang fanatik tanpa objektivitas.",
+      "rationale": "Nasionalisme yang berorientasi pada kepentingan publik menempatkan cinta tanah air secara rasional: memberdayakan produk dalam negeri yang teruji sekaligus memanfaatkan alih teknologi demi keselamatan pasien dan kemandirian jangka panjang. Sebaliknya, chauvinisme mengagungkan produk atau bangsa sendiri secara berlebihan hingga mengabaikan standar objektif dan keselamatan publik.",
+      "optionRationales": null,
+      "references": [
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F (Nasionalisme)",
+        "Pembukaan UUD NRI Tahun 1945 Alinea ke-4"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "c5cc50e4ff4c8cade49a6296991d5d981704a52f68209f969abe0d0ad14a6fe5",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q004",
+    "questionVersion": 1,
+    "displayOrder": 4,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Pemerintah sebuah kabupaten di kawasan wisata menetapkan kebijakan penggunaan motif tenun khas masyarakat adat setempat pada seragam dinas hari tertentu, sekaligus memfasilitasi pendaftaran indikasi geografis dan kekayaan intelektual komunal bagi perajin lokal. Dari perspektif nasionalisme Indonesia, langkah tersebut bermakna strategis karena ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menunjukkan bahwa identitas daerah lebih penting daripada simbol kenegaraan nasional",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "membatasi peredaran produk tekstil dari daerah lain agar tidak masuk ke pasar lokal",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menggantikan fungsi museum daerah sebagai satu-satunya tempat pelestarian warisan budaya",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "merawat kekayaan budaya lokal sebagai bagian integral identitas nasional sekaligus melindungi hak ekonomi masyarakat adat",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "menyeragamkan seluruh motif kain Nusantara ke dalam satu corak resmi pemerintah pusat",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Pelestarian dan perlindungan hukum budaya lokal memperkuat identitas nasional sekaligus memberdayakan ekonomi warga.",
+      "rationale": "Nasionalisme Indonesia berakar pada kebhinekaan budaya daerah yang membentuk kebudayaan nasional (Pasal 32 ayat (1) UUD 1945). Kebijakan memakai tenun lokal dan mendaftarkan kekayaan intelektual komunal melindungi warisan budaya dari klaim pihak luar sekaligus meningkatkan kesejahteraan perajin daerah.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 32 ayat (1)",
+        "UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "2a91bd2b0c2de537e8af7b0fe4ba5573453aff54005c95f4d766652eeb69c2e3",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q005",
+    "questionVersion": 1,
+    "displayOrder": 5,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Di sebuah kecamatan perbatasan darat Indonesia, generasi mudanya lebih sering mengakses siaran hiburan, layanan pendidikan daring, dan transaksi ekonomi dari negara tetangga karena keterbatasan infrastruktur lokal dan rendahnya peluang kerja. Jika pemerintah ingin menumbuhkan nasionalisme yang kokoh dan berkelanjutan di wilayah tersebut, strategi kebijakan yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "memblokir seluruh sinyal telekomunikasi lintas batas agar warga hanya mengakses konten dalam negeri",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "mewajibkan upacara bendera harian bagi seluruh warga sipil di balai desa tanpa perbaikan layanan dasar",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "melarang warga perbatasan melakukan perdagangan lintas batas secara total meskipun belum tersedia pasar pengganti",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "memindahkan penduduk muda ke kota besar di luar pulau agar terhindar dari pengaruh budaya negara tetangga",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menghadirkan layanan publik yang setara, akses konektivitas nasional, dan pengembangan ekonomi lokal yang terhubung dengan nilai kebangsaan",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Nasionalisme di wilayah perbatasan tumbuh kuat ketika negara hadir melalui keadilan pembangunan, layanan dasar, dan pemberdayaan ekonomi.",
+      "rationale": "Pendekatan keamanan atau pelarangan semata tidak efektif menumbuhkan rasa memiliki terhadap negara. Kehadiran negara melalui pemerataan infrastruktur konektivitas, pendidikan berkualitas, serta penguatan ekonomi lokal membuat masyarakat perbatasan merasakan langsung manfaat menjadi bagian dari NKRI, sehingga nasionalisme tumbuh secara autentik.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 34 ayat (3)",
+        "UU No. 43 Tahun 2008 tentang Wilayah Negara"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "2316b46763e9720635a6f103c545398164b4b2eb5e6d32cd3d9fceec7d9dd568",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q006",
+    "questionVersion": 1,
+    "displayOrder": 6,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dalam sebuah konferensi internasional yang diselenggarakan di Jakarta oleh instansi pemerintah Indonesia dengan melibatkan delegasi asing, panitia menyiapkan tata upacara pembukaan. Berdasarkan UU No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, praktik yang paling tepat mencerminkan penghormatan terhadap kedaulatan dan identitas nasional adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menggunakan bahasa Indonesia dalam pidato resmi pejabat Indonesia disertai penerjemah/takarir bagi delegasi asing serta mengibarkan Bendera Merah Putih sesuai tata letak protokol",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "menggunakan bahasa Inggris sepenuhnya dalam seluruh dokumen dan pidato pejabat Indonesia demi kepraktisan acara",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menghilangkan pengibaran Bendera Negara dan lagu kebangsaan agar acara terkesan netral bagi seluruh delegasi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menempatkan bendera organisasi internasional lebih tinggi daripada Bendera Negara Merah Putih di panggung utama",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengubah aransemen lagu kebangsaan Indonesia Raya menjadi musik latar instrumental tanpa sikap berdiri",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "UU No. 24 Tahun 2009 mewajibkan penggunaan bahasa Indonesia oleh pejabat negara di forum resmi dalam negeri serta tata protokol bendera dan lagu kebangsaan.",
+      "rationale": "Pasal 28 UU No. 24 Tahun 2009 mengatur bahwa bahasa Indonesia wajib digunakan dalam pidato resmi Presiden, Wakil Presiden, dan pejabat negara lain di dalam maupun luar negeri (kecuali kepentingan khusus dengan tetap menjaga martabat bangsa), dan di forum dalam negeri wajib disertai layanan alih bahasa bagi tamu asing bila diperlukan. Bendera Merah Putih dan Lagu Kebangsaan Indonesia Raya juga memiliki tata tempat dan penghormatan resmi.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 24 Tahun 2009 Pasal 17–21, Pasal 28, dan Pasal 58–62"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "b545c461ac3a2cf2c4e1fe1f6ce472038143f8cb13268ffe7680ea9c5009e0e7",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q007",
+    "questionVersion": 1,
+    "displayOrder": 7,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN yang bertugas sebagai anggota tim verifikasi pengadaan sistem informasi layanan publik menemukan bahwa salah satu penyedia yang dinyatakan lolos administrasi ternyata dimiliki oleh kerabat dekat atasannya dan memiliki ketidaksesuaian spesifikasi keamanan data. Atasannya meminta agar kekurangan tersebut ditoleransi sementara. Tindakan yang paling sesuai dengan nilai dasar ASN BerAKHLAK (Akuntabel) dalam UU No. 20 Tahun 2023 serta nilai integritas KPK adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "mengikuti arahan atasan sambil membuat catatan pribadi di ponsel untuk melindungi diri apabila suatu saat diperiksa",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menolak meloloskan penyedia yang tidak memenuhi syarat, mendokumentasikan temuan secara objektif dalam berita acara, dan melaporkannya melalui mekanisme pengawasan internal bila ada tekanan berlanjut",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "mengundurkan diri secara lisan dari tim verifikasi tanpa menyampaikan alasan ketidaksesuaian teknis tersebut",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "memberikan waktu tambahan secara diam-diam kepada penyedia tersebut untuk memperbaiki dokumen di luar jadwal resmi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengunggah tangkapan layar percakapan dengan atasan ke media sosial agar publik menekan proses pengadaan",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Nilai Akuntabel dalam UU No. 20 Tahun 2023 dan nilai berani/jujur KPK menuntut ASN menolak konflik kepentingan secara objektif dan melalui saluran resmi.",
+      "rationale": "UU No. 20 Tahun 2023 Pasal 3–4 menetapkan BerAKHLAK sebagai nilai dasar ASN, termasuk Akuntabel (melaksanakan tugas dengan jujur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi serta tidak menyalahgunakan kewenangan jabatan). Dalam sembilan nilai integritas KPK, sikap ini mencerminkan nilai jujur, berani, dan adil dengan tetap menempuh mekanisme pengawasan internal yang sah.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara Pasal 3–4",
+        "9 Nilai Integritas KPK (Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, Adil)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "a5ce74a970d2c9d290d6e8a46adc38840ef1e1cf71d54397e7edec4732c69575",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q008",
+    "questionVersion": 1,
+    "displayOrder": 8,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang pegawai negeri sipil di dinas perizinan menerima bingkisan hari raya senilai Rp1.500.000 yang dikirim ke rumahnya oleh pemohon izin usaha. Pemohon tersebut beralasan bingkisan itu hanya ucapan terima kasih karena izinnya terbit tepat waktu tanpa kendala. Mengacu pada ketentuan gratifikasi dalam UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001, langkah yang wajib dilakukan pegawai tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menerima bingkisan tersebut karena proses perizinan sudah sesuai prosedur dan tidak ada janji imbalan sebelumnya",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "membagikan isi bingkisan kepada seluruh rekan kerja di kantor agar tidak dinikmati secara pribadi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menolak pemberian tersebut atau apabila sudah terlanjur diterima, melaporkannya kepada Unit Pengendalian Gratifikasi (UPG) atau KPK paling lambat 30 hari kerja sejak diterima",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "mengembalikan bingkisan secara diam-diam tanpa pencatatan apabila nilainya melebihi gaji pokok bulanan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menyimpan bingkisan di gudang kantor selama satu tahun dan menggunakannya jika tidak ada pemeriksaan",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Setiap gratifikasi yang berhubungan dengan jabatan dan berlawanan dengan kewajiban wajib ditolak atau dilaporkan ke KPK/UPG maksimal 30 hari kerja.",
+      "rationale": "Berdasarkan Pasal 12B dan Pasal 12C UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001, pemberian kepada pegawai negeri atau penyelenggara negara yang berhubungan dengan jabatannya dianggap suap kecuali dilaporkan kepada KPK paling lambat 30 hari kerja terhitung sejak tanggal gratifikasi tersebut diterima (dapat melalui Unit Pengendalian Gratifikasi/UPG instansi).",
+      "optionRationales": null,
+      "references": [
+        "UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 Pasal 12B dan Pasal 12C"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "1b8eb111963cdfb58384e4aa3a66136b0b418775fab6a45a30e157f73ed4dbe3",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q009",
+    "questionVersion": 1,
+    "displayOrder": 9,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Pada akhir tahun anggaran, seorang kepala subbagian meminta staf perbendaharaan membuat daftar hadir dan bukti pembayaran honorarium rapat fiktif agar sisa anggaran perjalanan dinas dapat dicairkan dan target serapan anggaran unit mencapai 98%. Staf tersebut ragu karena perintah berasal dari atasan langsung. Menurut UU No. 20 Tahun 2023 tentang ASN, sikap yang paling tepat diambil oleh staf tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "melaksanakan perintah tersebut karena loyalitas kepada atasan merupakan kewajiban utama ASN",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menyetujui pencairan dana asalkan honorarium tersebut dibagikan merata kepada seluruh pegawai honorer",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "meminta izin cuti mendadak hingga pergantian tahun agar dokumen ditandatangani oleh staf pengganti",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menolak secara santun pembuatan pertanggungjawaban fiktif karena melanggar hukum dan prinsip akuntabilitas, serta mengusulkan pengembalian sisa anggaran sesuai ketentuan",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "membuat dokumen fiktif tersebut namun menuliskan catatan kecil di balik kuitansi bahwa hal itu atas perintah atasan",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Loyalitas ASN dalam UU No. 20 Tahun 2023 tunduk pada peraturan perundang-undangan dan Pancasila, bukan pada perintah yang melanggar hukum.",
+      "rationale": "Dalam UU No. 20 Tahun 2023 Pasal 4, nilai Loyal berarti setia kepada Pancasila, UUD 1945, NKRI, dan pemerintahan yang sah, serta sejalan dengan kewajiban ASN Pasal 24 untuk menaati ketentuan peraturan perundang-undangan. Pembuatan bukti pertanggungjawaban fiktif merupakan tindak pidana korupsi/penyalahgunaan keuangan negara sehingga wajib ditolak.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara Pasal 4 dan Pasal 24",
+        "UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 Pasal 3"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "852c0913cde778bd41c510b141d25fc6b3e9c5307d903be8af4f692433b8b859",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q010",
+    "questionVersion": 1,
+    "displayOrder": 10,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN muda sering mengunggah gaya hidup mewah beserta barang bermerek di akun media sosial pribadinya yang mencantumkan identitas instansi tempatnya bekerja, meskipun sebagian barang tersebut merupakan pemberian keluarga. Dalam kerangka sembilan nilai integritas KPK dan etika ASN UU No. 20 Tahun 2023, perilaku tersebut perlu dihindari terutama karena ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "ASN dilarang keras memiliki akun media sosial pribadi selama masih berstatus pegawai aktif",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "kepemilikan barang bermerek oleh pegawai negeri otomatis dianggap sebagai hasil tindak pidana pencucian uang",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "unggahan pribadi tersebut dapat mengurangi jumlah pengikut akun resmi instansi pemerintah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "pegawai pemerintah wajib menyembunyikan seluruh aktivitas keluarganya dari lingkungan kerja",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "bertentangan dengan nilai integritas kesederhanaan serta berpotensi menggerus kepercayaan publik terhadap kewajaran dan akuntabilitas aparatur negara",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Nilai integritas 'sederhana' KPK dan etika perilaku ASN menuntut sikap bersahaja untuk menjaga kepercayaan publik.",
+      "rationale": "Salah satu dari sembilan nilai integritas KPK adalah kesederhanaan (hidup bersahaja, tidak berlebihan/hedonis). Bagi ASN yang terikat kode etik dan kode perilaku dalam UU No. 20 Tahun 2023 Pasal 4 ayat (2), menampilkan gaya hidup mewah di ruang publik dapat menimbulkan kecurigaan masyarakat dan merusak wibawa serta kepercayaan publik terhadap instansi.",
+      "optionRationales": null,
+      "references": [
+        "9 Nilai Integritas KPK (Nilai Sederhana)",
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara Pasal 4"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "5a0f6323e9951a06dfb286c00a82e7acde69ecb596d8966d418b4fdff50bd813",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q011",
+    "questionVersion": 1,
+    "displayOrder": 11,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang analis data menemukan indikasi penggelembungan anggaran pada proyek di unit kerjanya. Ia ingin melaporkan dugaan penyimpangan tersebut tanpa melanggar aturan kerahasiaan data instansi. Jalur pelaporan yang paling mencerminkan integritas sekaligus kepatuhan hukum adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menyampaikan laporan beserta bukti pendukung melalui Sistem Pelaporan Pelanggaran (Whistleblowing System) resmi inspektorat atau lembaga penegak hukum berwenang",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "mengunggah seluruh dokumen kontrak rahasia instansi ke forum daring anonim agar segera viral",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "mengirimkan surat kaleng tanpa bukti pendukung kepada media massa lokal",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "mendiamkan temuan tersebut sampai masa jabatan pimpinan unit berakhir agar tidak memicu konflik",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengonfrontasi rekan kerja yang diduga terlibat secara terbuka di grup percakapan kantor",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Pelaporan dugaan penyimpangan melalui Whistleblowing System (WBS) resmi menjaga efektivitas penegakan integritas dan perlindungan pelapor.",
+      "rationale": "ASN berkewajiban menjaga rahasia jabatan dan negara sesuai ketentuan perundang-undangan (UU No. 20 Tahun 2023 Pasal 24) sekaligus berani melaporkan penyimpangan. Menggunakan Whistleblowing System resmi Aparat Pengawasan Intern Pemerintah (APIP/Inspektorat) atau KPK memastikan bukti ditindaklanjuti secara sah, terukur, dan melindungi kerahasiaan pelapor.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara Pasal 24",
+        "9 Nilai Integritas KPK (Berani dan Tanggung Jawab)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "a1cf4e4d0cd1b5cfca7064a37d01ca9c8f858487f5dbe3e18c7e3582973a1eef",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q012",
+    "questionVersion": 1,
+    "displayOrder": 12,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Menjelang pemilihan kepala daerah, seorang pejabat pengelola kepegawaian daerah diminta oleh tim sukses petahana untuk memutasi beberapa camat yang dianggap tidak mendukung petahana ke jabatan staf non-struktural. Dalam perspektif integritas dan netralitas ASN menurut UU No. 20 Tahun 2023, tindakan yang wajib dilakukan pejabat kepegawaian tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "memproses mutasi tersebut secara administratif asalkan terdapat surat permohonan resmi dari partai pengusung",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menolak intervensi politik tersebut dan memastikan seluruh mutasi hanya didasarkan pada sistem merit, kompetensi, serta evaluasi kinerja objektif",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "melakukan mutasi sementara hingga pemilihan selesai lalu mengembalikan mereka ke jabatan semula",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "meminta para camat tersebut mengundurkan diri agar tidak menjadi sasaran tekanan politik",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menyetujui mutasi dengan syarat tim sukses memberikan jaminan tertulis bahwa tidak ada pelanggaran prosedur",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Pengelolaan kepegawaian ASN wajib berlandaskan sistem merit dan netralitas politik, bebas dari intervensi praktis.",
+      "rationale": "UU No. 20 Tahun 2023 tentang ASN Pasal 2 dan Pasal 9 ayat (2) menegaskan asas netralitas dan sistem merit dalam manajemen ASN. Pejabat yang berintegritas wajib menolak mutasi bermotif politik dan menjaga agar promosi maupun mutasi hanya didasarkan pada kualifikasi, kompetensi, dan kinerja secara adil dan wajar.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara Pasal 2, Pasal 9 ayat (2), dan Pasal 24"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "40b576bd0e8d4f8e8caaeb144dcb927570286f26fefc2d67801822d8e4ea0198",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q013",
+    "questionVersion": 1,
+    "displayOrder": 13,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Ketika terjadi wabah penyakit menular di wilayah kepulauan terluar, seorang dokter ASN secara sukarela mengajukan diri bertugas di puskesmas setempat untuk memutus rantai penularan dan menjaga kesehatan warga. Berdasarkan UUD NRI Tahun 1945 Pasal 27 ayat (3) dan UU No. 3 Tahun 2002 tentang Pertahanan Negara Pasal 9 ayat (2), tindakan dokter tersebut merupakan wujud keikutsertaan dalam upaya bela negara melalui ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "pelatihan dasar kemiliteran secara wajib",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "pengabdian sebagai prajurit Tentara Nasional Indonesia secara sukarela",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "pengabdian sesuai dengan profesi",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "pendidikan kewarganegaraan di tingkat perguruan tinggi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mobilisasi kekuatan cadangan dalam keadaan darurat perang",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Pengabdian tenaga medis di daerah terpencil merupakan bentuk bela negara melalui jalur pengabdian sesuai profesi.",
+      "rationale": "Pasal 27 ayat (3) UUD 1945 menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Penjabaran dalam UU No. 3 Tahun 2002 Pasal 9 ayat (2) menyebutkan empat jalur keikutsertaan warga negara, yaitu pendidikan kewarganegaraan, pelatihan dasar kemiliteran secara wajib, pengabdian sebagai prajurit TNI secara sukarela/wajib, dan pengabdian sesuai dengan profesi.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 27 ayat (3)",
+        "UU No. 3 Tahun 2002 tentang Pertahanan Negara Pasal 9 ayat (2)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "60cb018e79ab409208c7ceda51c2555355de86a79b317302d279eb6bb9dd1e19",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q014",
+    "questionVersion": 1,
+    "displayOrder": 14,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang pranata komputer ASN merancang sistem deteksi dini dan pencadangan terenkripsi guna melindungi pusat data kependudukan daerah dari serangan peretas lintas negara. Dalam kerangka UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara (PSDN), langkah tersebut relevan dengan konsep Bela Negara karena ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "bela negara hanya berlaku bagi pegawai yang bertugas di kementerian bidang pertahanan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "serangan siber terhadap data warga negara termasuk ancaman militer yang harus ditangani dengan senjata",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "pengamanan sistem digital pemerintah sepenuhnya menjadi tanggung jawab penyedia layanan internet swasta",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "ancaman non-militer di ruang siber menuntut kesiapsiagaan dan kemampuan awal bela negara warga negara sesuai bidang keahliannya",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "perlindungan data kependudukan tidak berkaitan dengan kedaulatan negara di era transformasi digital",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Perlindungan infrastruktur digital dari ancaman siber merupakan implementasi bela negara non-fisik sesuai keahlian profesi.",
+      "rationale": "UU No. 23 Tahun 2019 tentang PSDN menegaskan bahwa bela negara menghadapi ancaman militer, ancaman non-militer, maupun ancaman hibrida. Serangan siber terhadap data kependudukan adalah ancaman non-militer/hibrida yang mengancam keamanan nasional, sehingga pengamanan sistem oleh ASN IT merupakan wujud nilai dasar bela negara dan pengabdian profesi.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 23 Tahun 2019 tentang PSDN Pasal 4–6",
+        "UUD NRI Tahun 1945 Pasal 27 ayat (3)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "b3fa632156ec3d18f3fade368cce3f7b5e6e3a7bda22adb1d8c10611d6627192",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q015",
+    "questionVersion": 1,
+    "displayOrder": 15,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dalam diskusi publik mengenai pembentukan Komponen Cadangan (Komcad) menurut UU No. 23 Tahun 2019 tentang PSDN, muncul kekhawatiran bahwa kebijakan tersebut identik dengan wajib militer permanen bagi seluruh warga negara. Penjelasan hukum yang paling tepat untuk meluruskan anggapan tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Komcad bersifat wajib bagi seluruh ASN laki-laki yang berusia di bawah 35 tahun tanpa pengecualian",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "anggota Komcad langsung berstatus prajurit aktif TNI sepanjang masa kerjanya setelah lulus pelatihan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Komcad hanya dapat dibentuk oleh pemerintah provinsi ketika terjadi konflik sosial lokal",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "pembentukan Komcad menggantikan peran Kepolisian Negara Republik Indonesia dalam menjaga ketertiban umum",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "pengabdian dalam Komcad bersifat sukarela melalui seleksi dan pelatihan dasar kemiliteran, serta hanya dimobilisasi Presiden dengan persetujuan DPR pada masa darurat/perang",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Komponen Cadangan dalam UU No. 23 Tahun 2019 bersifat sukarela, bukan wajib militer permanen, dan hanya aktif saat mobilisasi sah.",
+      "rationale": "Berdasarkan UU No. 23 Tahun 2019 tentang PSDN Pasal 28–30 dan Pasal 46, keikutsertaan warga negara dalam Komponen Cadangan bersifat sukarela (bukan wajib militer massal), melalui pendaftaran dan seleksi. Setelah masa pelatihan dasar kemiliteran, anggota Komcad kembali ke profesi sipil masing-masing dan hanya digunakan bila terjadi mobilisasi yang ditetapkan Presiden dengan persetujuan DPR.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 23 Tahun 2019 tentang PSDN Pasal 28, Pasal 30, dan Pasal 46"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "7ed9a0176b425c134f740966f38cb63d3732a056662fc7733f785927b50714e9",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q016",
+    "questionVersion": 1,
+    "displayOrder": 16,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Pasal 30 ayat (1) dan (2) UUD NRI Tahun 1945 mengamanatkan Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata). Dalam konteks bencana alam besar yang melumpuhkan jalur logistik antarkabupaten, penerapan prinsip Sishankamrata yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "sinergi antara TNI dan Polri sebagai kekuatan utama bersama pemerintah daerah, relawan sipil, serta masyarakat lokal sebagai kekuatan pendukung dalam evakuasi dan distribusi logistik",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "menunggu kedatangan pasukan pusat sepenuhnya dan melarang warga sipil terlibat dalam pendirian posko logistik",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menyerahkan seluruh komando keamanan dan distribusi bantuan kepada organisasi swasta tanpa koordinasi aparat",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "membagi wilayah terdampak berdasarkan kelompok asal suku warga untuk mempermudah penyaluran bantuan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengalihkan seluruh tugas keamanan daerah kepada masyarakat desa tanpa pendampingan aparat berwenang",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Sishankamrata menempatkan TNI dan Polri sebagai kekuatan utama serta rakyat sebagai kekuatan pendukung dalam sinergi nasional.",
+      "rationale": "Pasal 30 ayat (2) UUD 1945 menyatakan bahwa usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Kepolisian Negara RI sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung. Dalam penanggulangan krisis seperti bencana besar, kolaborasi terpadu antara aparat, pemda, dan warga mencerminkan kesemestaan tersebut.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 30 ayat (1) dan (2)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "dc86a918a59c544f6055fef9ece4acbff0d4dda0a52c3a8174fa4dcb74811a10",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q017",
+    "questionVersion": 1,
+    "displayOrder": 17,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang guru ASN di sekolah menengah meluangkan waktu di luar jam mengajar untuk membimbing siswa dan warga sekitar mengenali ciri-ciri berita bohong, penipuan daring, serta ujaran kebencian yang dapat memecah belah masyarakat. Berdasarkan UU No. 23 Tahun 2019 tentang PSDN, kegiatan guru tersebut paling kuat mencerminkan nilai dasar Bela Negara berupa ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "kemampuan fisik tempur sebagai syarat komponen utama",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "kesadaran berbangsa dan bernegara serta rela berkorban untuk bangsa dan negara",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "pembatasan kebebasan berpendapat warga di ruang digital",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "kewajiban penyensoran media sosial oleh satuan pendidikan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "pengambilalihan fungsi penegakan hukum siber oleh tenaga pendidik",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Meluangkan waktu mendidik warga melawan disinformasi mencerminkan kesadaran berbangsa/bernegara dan kerelaan berkorban.",
+      "rationale": "Pasal 7 ayat (3) UU No. 23 Tahun 2019 menyebutkan lima nilai dasar Bela Negara: cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila sebagai ideologi negara, rela berkorban untuk bangsa dan negara, serta kemampuan awal Bela Negara. Pengorbanan waktu guru untuk memperkuat ketahanan informasi masyarakat merupakan implementasi nyata nilai-nilai tersebut.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 23 Tahun 2019 tentang PSDN Pasal 7 ayat (3)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "0d9d70b6ea9b0306d70a49fd293ec371c58be911e1700f3333ef2e3ecbd47c3e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q018",
+    "questionVersion": 1,
+    "displayOrder": 18,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Ketergantungan penuh suatu instansi publik pada layanan komputasi awan (*cloud*) yang seluruh server dan kendali enkripsinya berada di yurisdiksi asing tanpa salinan lokal berisiko melumpuhkan layanan negara jika terjadi sanksi sepihak atau gangguan geopolitik. Dari perspektif Bela Negara dalam menghadapi ancaman non-militer strategis, kebijakan paling tepat yang harus diambil instansi adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menghentikan seluruh digitalisasi layanan publik dan kembali menggunakan arsip kertas secara total",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "membiarkan kondisi tersebut selama harga sewa layanan luar negeri lebih murah dibandingkan dalam negeri",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menerapkan prinsip kedaulatan data dengan menempatkan data strategis di pusat data nasional, memegang kendali kunci enkripsi secara mandiri, serta membangun kapasitas SDM lokal",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "membeli seluruh perangkat lunak dari satu vendor tunggal luar negeri agar pemeliharaan lebih seragam",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menghapus data historis layanan publik secara berkala agar tidak menjadi target gangguan eksternal",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Kedaulatan data melalui pusat data nasional, kendali enkripsi mandiri, dan penguatan SDM lokal adalah bentuk bela negara strategis di sektor teknologi.",
+      "rationale": "Dalam konsep pertahanan nirmiliter (UU No. 3 Tahun 2002 dan UU No. 23 Tahun 2019), ketahanan teknologi dan kedaulatan data merupakan bagian vital keamanan nasional. Mengandalkan pusat data nasional, menguasai kunci enkripsi, dan menyiapkan talenta digital dalam negeri mencegah ketergantungan strategis sekaligus menjaga kesinambungan layanan publik.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 3 Tahun 2002 tentang Pertahanan Negara Pasal 7 ayat (3)",
+        "UU No. 23 Tahun 2019 tentang PSDN Pasal 4–6"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "71f96a28675fcf81ddfe9818e7c890c37bd45b56e04ac9f7198f0c92f831c43d",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q019",
+    "questionVersion": 1,
+    "displayOrder": 19,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah Peraturan Daerah (Perda) Kabupaten memuat ketentuan pungutan yang bertentangan dengan Undang-Undang tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah. Berdasarkan asas hierarki peraturan perundang-undangan dalam UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022, pernyataan yang paling tepat mengenai kedudukan dan penyelesaian norma tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Perda Kabupaten tetap berlaku karena disusun lebih baru daripada Undang-Undang tersebut",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Undang-Undang dapat dikesampingkan oleh Perda Kabupaten atas dasar asas otonomi daerah seluas-luasnya",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "pengujian Perda Kabupaten terhadap Undang-Undang merupakan kewenangan Mahkamah Konstitusi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Perda Kabupaten berada di bawah Undang-Undang dalam hierarki Pasal 7 ayat (1), sehingga tidak boleh bertentangan dan dapat diuji materiil oleh Mahkamah Agung",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Perda Kabupaten hanya dapat dibatalkan oleh Keputusan Presiden tanpa melalui mekanisme peradilan",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Sesuai UU No. 12 Tahun 2011 Pasal 7 ayat (1) dan Pasal 24A UUD 1945, Perda berada di bawah UU dan pengujiannya menjadi kewenangan Mahkamah Agung.",
+      "rationale": "Pasal 7 ayat (1) UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022 menetapkan hierarki peraturan perundang-undangan: UUD 1945, Tap MPR, UU/Perppu, PP, Perpres, Perda Provinsi, dan Perda Kabupaten/Kota. Berdasarkan asas lex superior derogat legi inferiori, peraturan lebih rendah tidak boleh bertentangan dengan yang lebih tinggi, dan pengujian peraturan di bawah UU terhadap UU merupakan kewenangan Mahkamah Agung (Pasal 24A ayat (1) UUD 1945).",
+      "optionRationales": null,
+      "references": [
+        "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022 Pasal 7 ayat (1) dan Pasal 9 ayat (2)",
+        "UUD NRI Tahun 1945 Pasal 24A ayat (1)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "a7e8eb6e88fb818cdc78878ec6b94ae8384899e2c40552d2b741494498f9cd74",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q020",
+    "questionVersion": 1,
+    "displayOrder": 20,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dalam sistem ketatanegaraan Indonesia berdasarkan UUD NRI Tahun 1945 pasca-amandemen, apabila sekelompok warga negara menilai suatu pasal dalam Undang-Undang melanggar hak konstitusional mereka yang dijamin UUD 1945, jalur konstitusional yang tepat adalah mengajukan permohonan pengujian kepada ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Majelis Permusyawaratan Rakyat agar menerbitkan ketetapan pencabutan undang-undang",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Komisi Yudisial untuk memeriksa proses pembentukan undang-undang di parlemen",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Mahkamah Agung melalui mekanisme kasasi atas keputusan presiden",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Dewan Perwakilan Daerah agar membatalkan persetujuan bersama dengan Presiden",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Mahkamah Konstitusi melalui mekanisme uji materiil undang-undang terhadap UUD 1945",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Pasal 24C ayat (1) UUD 1945 memberikan kewenangan kepada Mahkamah Konstitusi untuk menguji undang-undang terhadap UUD 1945.",
+      "rationale": "Salah satu hasil penting amandemen UUD 1945 adalah pembentukan Mahkamah Konstitusi (MK) sebagai bagian dari mekanisme checks and balances. Sesuai Pasal 24C ayat (1) UUD 1945, MK berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 24C ayat (1)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "28924796fe849b0a41f771d62d438abb7ce61cdc2b266b3f3e1b09b119d6016f",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q021",
+    "questionVersion": 1,
+    "displayOrder": 21,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Meskipun Indonesia menerapkan prinsip otonomi daerah seluas-luasnya sesuai Pasal 18 UUD NRI Tahun 1945, pemerintah provinsi tidak berwenang menandatangani perjanjian pertahanan dengan negara asing ataupun menerbitkan mata uang daerah sendiri. Pembatasan kewenangan tersebut menegaskan karakter Negara Kesatuan Republik Indonesia (NKRI) menurut UU No. 23 Tahun 2014 tentang Pemerintahan Daerah, yaitu ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "otonomi daerah dilaksanakan dalam bingkai negara kesatuan, di mana urusan pemerintahan absolut seperti politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama tetap menjadi kewenangan pemerintah pusat",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "pemerintah daerah hanya bertindak sebagai pelaksana administratif yang tidak memiliki kewenangan mengatur urusan rumah tangganya sendiri",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Indonesia menganut sistem negara federal sehingga pembagian kewenangan daerah dan pusat diatur melalui konstitusi masing-masing provinsi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "urusan pemerintahan absolut dapat dialihkan kepada pemerintah provinsi apabila disetujui oleh DPRD provinsi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "kewenangan fiskal daerah sama sekali tidak diperbolehkan dalam sistem desentralisasi NKRI",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Dalam NKRI, otonomi daerah mencakup kewenangan luas kecuali enam urusan pemerintahan absolut yang menjadi wewenang pemerintah pusat.",
+      "rationale": "Pasal 18 ayat (5) UUD 1945 menyatakan pemerintah daerah menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat. Pasal 10 ayat (1) UU No. 23 Tahun 2014 merinci enam urusan pemerintahan absolut tersebut: politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 1 ayat (1) dan Pasal 18 ayat (5)",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 10 ayat (1)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "bdadd0db236fcd6b0a91b271233b95c164f6f606874863d15bd73c594363fcca",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q022",
+    "questionVersion": 1,
+    "displayOrder": 22,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Pemerintah kota menyusun rencana tata ruang kawasan permukiman baru dengan menyediakan fasilitas umum serta menjamin kepastian hukum perizinan pendirian rumah ibadah bagi seluruh pemeluk agama secara proporsional dan adil tanpa diskriminasi terhadap kelompok minoritas. Kebijakan tersebut selaras dengan semboyan Bhinneka Tunggal Ika yang tercantum dalam Pasal 36A UUD NRI Tahun 1945 karena ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "mendorong asimilasi paksa agar seluruh warga memiliki tradisi keagamaan yang seragam",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menghormati keberagaman keyakinan warga negara dalam kesetaraan hak sehingga kerukunan dan persatuan sosial terjaga",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "memisahkan kawasan permukiman warga secara ketat berdasarkan latar belakang suku dan agama",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menyerahkan penentuan hak warga minoritas sepenuhnya kepada pemungutan suara mayoritas lingkungan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menghilangkan fungsi tata ruang kota demi mengakomodasi kepentingan kelompok tertentu",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Bhinneka Tunggal Ika menjamin pengakuan atas keberagaman sekaligus kesetaraan hak warga negara dalam persatuan.",
+      "rationale": "Semboyan Bhinneka Tunggal Ika (dari Kitab Sutasoma karya Mpu Tantular) yang dikukuhkan pada Pasal 36A UUD 1945 menegaskan bahwa keberagaman suku, agama, ras, dan budaya bukan penghalang persatuan, melainkan kekayaan bangsa yang harus dilindungi negara secara adil sesuai Pasal 28E dan Pasal 29 UUD 1945.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 28E, Pasal 29, dan Pasal 36A"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "33d349111f1a28697461eeec80f3a12b9a0e232e12e521c5f390b42349e1a66e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q023",
+    "questionVersion": 1,
+    "displayOrder": 23,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Pemerintah daerah mengembangkan sistem transportasi publik terintegrasi dengan tarif bersubsidi bagi pelajar, pekerja sektor informal, dan lansia, serta mewajibkan seluruh halte dilengkapi jalur pemandu dan akses kursi roda bagi penyandang disabilitas. Kebijakan tersebut terutama merupakan perwujudan nilai praksis Pancasila sila ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Ketuhanan Yang Maha Esa",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Persatuan Indonesia",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Kemandirian Ekonomi Daerah di atas Kepentingan Nasional",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Pemerataan akses transportasi publik bersubsidi dan ramah disabilitas merupakan wujud nyata Sila Kelima Pancasila.",
+      "rationale": "Sila Kelima Pancasila, 'Keadilan Sosial bagi Seluruh Rakyat Indonesia', menekankan pemerataan kesejahteraan, keberpihakan kepada kelompok rentan, dan pemenuhan akses layanan dasar yang adil bagi seluruh lapisan masyarakat tanpa kecuali.",
+      "optionRationales": null,
+      "references": [
+        "Pembukaan UUD NRI Tahun 1945 Alinea ke-4 (Pancasila Sila ke-5)",
+        "UUD NRI Tahun 1945 Pasal 28H ayat (2)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "05b1f306ac782559f06ec128965a3c93349a84903a011f5eac369c27ead27a72",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q024",
+    "questionVersion": 1,
+    "displayOrder": 24,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Perubahan Pasal 1 ayat (2) UUD NRI Tahun 1945 pada amandemen ketiga menegaskan bahwa kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Konsekuensi ketatanegaraan paling mendasar dari perubahan tersebut dalam sistem pemerintahan Indonesia saat ini adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "MPR tetap menjadi lembaga tertinggi negara yang membawahi Presiden, DPR, dan Mahkamah Agung",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Presiden dipilih langsung oleh Dewan Perwakilan Rakyat dalam sidang paripurna",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Mahkamah Agung berwenang memberhentikan Presiden tanpa melalui usulan DPR",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "tidak ada lagi lembaga tertinggi negara; lembaga-lembaga negara memiliki kedudukan sejajar dengan mekanisme saling mengawasi dan mengimbangi, serta Presiden dipilih langsung oleh rakyat",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "kekuasaan legislatif sepenuhnya dialihkan kepada DPD dalam pembentukan seluruh undang-undang",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Amandemen Pasal 1 ayat (2) UUD 1945 menghapus supremasi MPR sebagai lembaga tertinggi dan menegakkan prinsip checks and balances antarlembaga negara.",
+      "rationale": "Sebelum amandemen, kedaulatan rakyat dilaksanakan sepenuhnya oleh MPR sebagai lembaga tertinggi negara. Pasca-amandemen ketiga (2001), kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD: tidak ada lagi lembaga tertinggi negara, lembaga tinggi negara (MPR, DPR, DPD, Presiden, MA, MK, BPK) berkedudukan sejajar sesuai fungsi konstitusionalnya, dan Presiden serta Wakil Presiden dipilih langsung oleh rakyat (Pasal 6A).",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 1 ayat (2) dan Pasal 6A ayat (1)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "ced7fadea1103cb40ff7a56392c465e7c196563ee9ee97fb6dbb288a3a1d2f10",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q025",
+    "questionVersion": 1,
+    "displayOrder": 25,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Perhatikan kalimat-kalimat berikut!\n(1) Pedoman pelayanan baru itu telah disebarluaskan kesemua unit kerja di daerah.\n(2) Perubahan regulasi tersebut sangat memengaruhi sistem pelaporan kinerja tahunan.\n(3) Para pegawai wajib mempertanggung jawabkan penggunaan anggaran di akhir triwulan.\n(4) Resiko kebocoran data harus dimitigasi sejak tahap perencanaan aplikasi.\n\nKalimat yang seluruh penulisannya sesuai dengan kaidah EYD Edisi V dan KBBI adalah kalimat nomor ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "(1) dan (2)",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "(1) dan (3)",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "(3) saja",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "(4) saja",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "(2) saja",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Hanya kalimat (2) yang ejaannya baku; kalimat (1), (3), dan (4) mengandung kesalahan penulisan kata depan, gabungan kata, dan kata tidak baku.",
+      "rationale": "Pada kalimat (1), kata depan 'ke' harus ditulis terpisah dari 'semua' ('ke semua'). Pada kalimat (2), 'memengaruhi' (peluluhan huruf p pada kata dasar 'pengaruhi' setelah awalan meN-) dan 'sistem' sudah tepat. Pada kalimat (3), gabungan kata yang mendapat awalan dan akhiran sekaligus harus ditulis serangkai ('mempertanggungjawabkan'). Pada kalimat (4), bentuk baku menurut KBBI adalah 'risiko', bukan 'resiko'.",
+      "optionRationales": null,
+      "references": [
+        "EYD Edisi V (Keputusan Kepala Badan Pengembangan dan Pembinaan Bahasa No. 0424/I/BS.00.01/2022)",
+        "KBBI VI Daring (memengaruhi, sistem, risiko)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "4c1fc7c8f46bc9e825883b2195f500f721bc3986d98f2e3811c6eb0f4d33d435",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q026",
+    "questionVersion": 1,
+    "displayOrder": 26,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Cermati kalimat tidak efektif dalam draf pengumuman resmi berikut:\n\"Bagi seluruh pelamar yang telah mengunggah berkas administrasi diwajibkan untuk segera melakukan verifikasi ulang agar supaya datanya dapat diproses.\"\n\nPerbaikan yang paling tepat agar kalimat tersebut menjadi kalimat efektif sesuai kaidah bahasa Indonesia adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Seluruh pelamar yang telah mengunggah berkas administrasi wajib segera melakukan verifikasi ulang agar datanya dapat diproses.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Kepada seluruh pelamar yang telah mengunggah berkas administrasi diwajibkan segera melakukan verifikasi ulang supaya datanya diproses.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Bagi seluruh para pelamar yang telah mengunggah berkas administrasi diwajibkan melakukan verifikasi ulang agar datanya dapat diproses.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Seluruh pelamar yang telah mengunggah berkas administrasi diwajibkan untuk segera melakukan verifikasi ulang agar supaya datanya diproses.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Untuk seluruh pelamar yang telah mengunggah berkas administrasi wajib segera melakukan verifikasi ulang agar datanya diproses.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Menghapus preposisi 'bagi' di awal kalimat memulihkan fungsi subjek, dan menghapus pleonasme 'agar supaya' membuat kalimat hemat.",
+      "rationale": "Kalimat awal memiliki dua kesalahan utama: (1) penggunaan preposisi 'Bagi' sebelum subjek sehingga kalimat kehilangan subjek yang jelas, dan (2) pleonasme 'agar supaya' serta kata mubazir 'untuk' setelah 'diwajibkan'. Pilihan A memperbaiki struktur subjek-predikat sekaligus menerapkan kehematan kata.",
+      "optionRationales": null,
+      "references": [
+        "EYD Edisi V",
+        "Pedoman Tata Bahasa Baku Bahasa Indonesia (Kalimat Efektif)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "52d3eab3d795fe6b1e59e90fa88fe4d8f0522f43cefc1a1eb05f63ba35b4070e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q027",
+    "questionVersion": 1,
+    "displayOrder": 27,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Manakah kalimat di bawah ini yang menggunakan tanda baca dan penulisan unsur serapan secara tepat sesuai EYD Edisi V?",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Rapat koordinasi seIndonesia akan dilaksanakan pada hari Senin namun jadwal pembukaannya masih menunggu konfirmasi.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Tim pengembang menyiapkan portal pengaduan se-Indonesia; oleh karena itu, setiap instansi daerah perlu menunjuk narahubung resmi.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Kami sudah memperbarui data kepegawaian, sedangkan, unit kerja lain belum mengunggah laporannya.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Oleh karena itu banyak warga yang belum memahami prosedur baru, dinas terkait membuka loket informasi tambahan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Program reformasi birokrasi tahap ke-dua puluh satu menargetkan integrasi layanan publik secara bertahap.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Penggunaan tanda hubung 'se-Indonesia', tanda titik koma sebelum ungkapan penghubung, dan tanda koma setelah 'oleh karena itu' pada pilihan B sesuai EYD V.",
+      "rationale": "Dalam EYD V: (1) bentuk terikat 'se-' yang diikuti kata berhuruf kapital wajib dirangkai dengan tanda hubung ('se-Indonesia'); (2) ungkapan penghubung antarkalimat seperti 'oleh karena itu' diikuti tanda koma (dan jika digabung dalam kalimat majemuk setara dapat didahului titik koma); (3) konjungsi intrakalimat 'sedangkan' didahului koma tanpa koma di belakangnya; dan (4) penulisan bilangan tingkat dengan huruf tidak memakai tanda hubung ('kedua puluh satu').",
+      "optionRationales": null,
+      "references": [
+        "EYD Edisi V (Pemakaian Tanda Hubung, Tanda Koma, dan Tanda Titik Koma)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "e6189b519f4de2aca8a39c22a4a0217bc23f5772c4501ec64e4bef56c9e6ef50",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q028",
+    "questionVersion": 1,
+    "displayOrder": 28,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Bacalah paragraf berikut dengan saksama!\n\"Digitalisasi layanan kepegawaian terbukti mempercepat proses kenaikan pangkat dan mutasi pegawai di berbagai instansi. Jika sebelumnya pengurusan berkas memerlukan waktu berbulan-bulan karena pengiriman fisik antarunit, kini validasi dokumen dapat diselesaikan dalam hitungan hari melalui portal terintegrasi. Selain memangkas biaya cetak dan perjalanan dinas, sistem tersebut juga memudahkan pimpinan memantau rekam jejak kinerja aparatur secara objektif. Namun, keberhasilan transformasi ini tetap bergantung pada kedisiplinan setiap pegawai dalam memutakhirkan data pribadinya secara berkala.\"\n\nIde pokok paragraf tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "pengiriman berkas fisik antarunit selalu menghambat seluruh kinerja instansi pemerintah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "portal kepegawaian terintegrasi hanya berguna untuk menekan biaya perjalanan dinas",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "dampak positif digitalisasi layanan kepegawaian beserta prasyarat keberhasilannya",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "kewajiban pegawai negeri sipil memutakhirkan data pribadi setiap hari kerja",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "penghapusan seluruh mekanisme kenaikan pangkat konvensional di instansi pusat",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Ide pokok merangkum gagasan utama paragraf tentang manfaat digitalisasi kepegawaian sekaligus syarat kedisiplinan pemutakhiran data.",
+      "rationale": "Kalimat pertama memperkenalkan manfaat digitalisasi layanan kepegawaian, kalimat kedua dan ketiga menjelaskan rincian percepatan, efisiensi biaya, dan kemudahan pemantauan, sedangkan kalimat terakhir menegaskan syarat kedisiplinan pemutakhiran data. Pilihan C paling akurat merangkum keseluruhan gagasan utama paragraf tanpa menyempitkan atau melebih-lebihkan informasi teks.",
+      "optionRationales": null,
+      "references": [
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F (Bahasa Indonesia)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "766e7ce1d8177c826b1cb47cfa96d81182b017da78b07027dbb070318d0d069d",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q029",
+    "questionVersion": 1,
+    "displayOrder": 29,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Cermati paragraf berikut!\n\"Pemerintah daerah mulai mengalihkan pengurusan surat keterangan kependudukan ke aplikasi seluler untuk mengurangi antrean di kantor kecamatan. Di wilayah perkotaan yang jaringan internetnya stabil, jumlah warga yang datang langsung ke loket turun drastis dalam tiga bulan pertama. Sebaliknya, di beberapa desa pegunungan yang masih mengalami kendala sinyal dan keterbatasan kepemilikan ponsel pintar, warga tetap harus menempuh perjalanan jauh ke kantor kecamatan agar berkasnya dapat diproses oleh petugas.\"\n\nSimpulan yang paling tepat berdasarkan isi paragraf tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "aplikasi seluler kependudukan gagal total diterapkan karena tidak diminati warga perkotaan maupun pedesaan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "kantor kecamatan di wilayah perkotaan sebaiknya ditutup seluruhnya karena antrean sudah berkurang",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "warga desa pegunungan menolak menggunakan layanan digital meskipun akses internet telah tersedia merata",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "efektivitas layanan kependudukan berbasis aplikasi masih timpang antara kota dan desa akibat kesenjangan akses internet serta perangkat, sehingga layanan tatap muka tetap dibutuhkan di wilayah terkendala",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "pemerintah daerah harus mewajibkan setiap penduduk desa membeli ponsel pintar sebelum mengurus dokumen kependudukan",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Simpulan yang logis mencerminkan kontras keberhasilan di kota dan kendala akses di desa sehingga layanan tatap muka masih diperlukan.",
+      "rationale": "Paragraf membandingkan dua kondisi: keberhasilan aplikasi seluler di wilayah perkotaan yang stabil internetnya dan kendala sinyal serta perangkat di desa pegunungan yang membuat warga tetap bergantung pada kantor kecamatan. Pilihan D menyimpulkan fakta kontras tersebut secara objektif tanpa menambahkan asumsi yang tidak didukung teks.",
+      "optionRationales": null,
+      "references": [
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F (Bahasa Indonesia)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "b1b118fbaac5485123f2e096477aaad38ed486bdaa439bf3e1b029dfad13f9b6",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p1-q030",
+    "questionVersion": 1,
+    "displayOrder": 30,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Lengkapilah kalimat laporan kinerja berikut dengan deretan kata baku yang tepat sesuai KBBI dan EYD Edisi V!\n\"Tim inspektorat melakukan ... mendalam terhadap ... pelayanan pengaduan untuk menjaga ... penilaian dan mendorong ... prosedur kerja di seluruh unit.\"",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "analisa, kwalitas, obyektifitas, standarisasi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "analisis, kwalitas, objektivitas, standarisasi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "analisa, kualitas, objektivitas, standardisasi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "analisis, kualitas, obyektifitas, standarisasi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "analisis, kualitas, objektivitas, standardisasi",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Bentuk baku yang benar menurut KBBI VI dan EYD V adalah 'analisis', 'kualitas', 'objektivitas', dan 'standardisasi'.",
+      "rationale": "Dalam KBBI VI Daring dan kaidah penyerapan EYD V: (1) 'analisis' baku (bukan 'analisa'); (2) 'kualitas' baku (bukan 'kwalitas'); (3) 'objektivitas' baku (bukan 'obyektifitas'); dan (4) 'standardisasi' baku (diserap dari kata dasar 'standard' + '-isasi', bukan 'standarisasi').",
+      "optionRationales": null,
+      "references": [
+        "EYD Edisi V (Penulisan Unsur Serapan)",
+        "KBBI VI Daring (analisis, kualitas, objektivitas, standardisasi)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-batch-7a",
+      "reviewedAt": "2026-12-11T14:20:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "in_review",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": null,
+      "factCheckedAt": null,
+      "dedupNormalizedHash": "2b37c221120350d5076153977ec055ad0ecb8ab40045bdd769d4e6a80d682608",
+      "defects": []
+    }
+  }
+]
