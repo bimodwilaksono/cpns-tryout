@@ -1,0 +1,284 @@
+{
+  "$schema": "https://tryoutcpns.local/schemas/skd-package.v1.json",
+  "schemaVersion": "1.0.0",
+  "package": {
+    "packageId": "skd-2026-synthetic",
+    "version": "1.0.0",
+    "title": "Simulasi Sintetis SKD CPNS 2026 (QA Fixture)",
+    "description": "Paket uji sintetis 3 soal (1 TWK, 1 TIU, 1 TKP) untuk verifikasi skema dan mesin ujian.",
+    "language": "id",
+    "status": "published",
+    "regulationRef": {
+      "code": "KEPMENPANRB-674-2026",
+      "title": "KepmenPANRB Nomor 674 Tahun 2026",
+      "effectiveDate": "2026-11-20",
+      "sourceUrl": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    "timing": {
+      "standardMinutes": 100,
+      "visualImpairmentMinutes": 130
+    },
+    "sectionQuotas": {
+      "TWK": 1,
+      "TIU": 1,
+      "TKP": 1
+    },
+    "scoringRules": {
+      "TWK": { "correct": 5, "wrong": 0, "unanswered": 0, "maxScore": 5 },
+      "TIU": { "correct": 5, "wrong": 0, "unanswered": 0, "maxScore": 5 },
+      "TKP": {
+        "minOptionPoints": 1,
+        "maxOptionPoints": 5,
+        "unanswered": 0,
+        "maxScore": 5
+      },
+      "maxTotal": 15
+    },
+    "thresholdProfiles": [
+      {
+        "id": "umum",
+        "label": "Kebutuhan Umum",
+        "mode": "static",
+        "minTwk": 65,
+        "minTiu": 80,
+        "minTkp": 166,
+        "minTotal": null
+      },
+      {
+        "id": "cumlaude",
+        "label": "Kebutuhan Khusus — Cum Laude",
+        "mode": "static",
+        "minTwk": null,
+        "minTiu": 85,
+        "minTkp": null,
+        "minTotal": 311
+      },
+      {
+        "id": "diaspora",
+        "label": "Kebutuhan Khusus — Diaspora",
+        "mode": "static",
+        "minTwk": null,
+        "minTiu": 85,
+        "minTkp": null,
+        "minTotal": 311
+      },
+      {
+        "id": "disabilitas",
+        "label": "Kebutuhan Khusus — Penyandang Disabilitas",
+        "mode": "static",
+        "minTwk": null,
+        "minTiu": 60,
+        "minTkp": null,
+        "minTotal": 286
+      },
+      {
+        "id": "papua",
+        "label": "Kebutuhan Khusus — Putra/Putri Papua",
+        "mode": "static",
+        "minTwk": null,
+        "minTiu": 60,
+        "minTkp": null,
+        "minTotal": 286
+      },
+      {
+        "id": "olahragawan",
+        "label": "Kebutuhan Khusus — Olahragawan Berprestasi",
+        "mode": "dynamic_not_evaluable",
+        "minTwk": null,
+        "minTiu": null,
+        "minTkp": null,
+        "minTotal": null,
+        "note": "Nilai ambang batas mengikuti nilai terendah pelamar pada jalur ini."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "skd-2026-syn-twk-001",
+      "questionVersion": 1,
+      "displayOrder": 1,
+      "section": "TWK",
+      "topicCode": "twk_empat_konsensus",
+      "subtopicLabel": "Empat Konsensus Kebangsaan (Hierarki Peraturan)",
+      "difficulty": "mudah",
+      "mathFormat": "plain",
+      "stimulusGroupId": null,
+      "stem": "Dalam tata urutan peraturan perundang-undangan Indonesia menurut UU Nomor 12 Tahun 2011, peraturan yang berada tepat di bawah Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah ....",
+      "stemImages": [],
+      "options": [
+        { "key": "A", "text": "Ketetapan MPR", "image": null, "points": 5 },
+        { "key": "B", "text": "Peraturan Pemerintah", "image": null, "points": 0 },
+        { "key": "C", "text": "Peraturan Presiden", "image": null, "points": 0 },
+        { "key": "D", "text": "Undang-Undang", "image": null, "points": 0 },
+        { "key": "E", "text": "Peraturan Daerah Provinsi", "image": null, "points": 0 }
+      ],
+      "explanation": {
+        "summary": "Jawaban benar adalah A (Ketetapan MPR).",
+        "rationale": "Pasal 7 ayat (1) UU Nomor 12 Tahun 2011 menetapkan hierarki peraturan perundang-undangan dari tertinggi: UUD NRI Tahun 1945, Ketetapan MPR, UU/Perpu, Peraturan Pemerintah, Peraturan Presiden, Perda Provinsi, dan Perda Kabupaten/Kota.",
+        "optionRationales": {
+          "A": "Benar, Ketetapan MPR menempati urutan kedua tepat di bawah UUD 1945.",
+          "B": "Salah, Peraturan Pemerintah berada di bawah UU/Perpu.",
+          "C": "Salah, Peraturan Presiden berada di bawah Peraturan Pemerintah.",
+          "D": "Salah, Undang-Undang berada di bawah Ketetapan MPR.",
+          "E": "Salah, Perda Provinsi berada di bawah Peraturan Presiden."
+        },
+        "references": ["UU Nomor 12 Tahun 2011 Pasal 7 ayat (1)"],
+        "images": []
+      },
+      "provenance": {
+        "originType": "original_authored",
+        "sourceFile": null,
+        "sourceSha256": null,
+        "referenceNotes": "Sintetis QA fixture untuk pengujian Slice 1-6."
+      },
+      "publicationEligibility": {
+        "status": "cleared_original",
+        "licenseBasis": "original_work",
+        "attributionRequired": false,
+        "attributionText": null,
+        "reviewedBy": "qa-system",
+        "reviewedAt": "2026-12-11T00:00:00Z",
+        "notes": "Original synthetic test item."
+      },
+      "qualityReview": {
+        "status": "approved",
+        "kisiKisi2026Aligned": true,
+        "factCheckedBy": "qa-system",
+        "factCheckedAt": "2026-12-11T00:00:00Z",
+        "dedupNormalizedHash": "syn-twk-001-uu12-2011-tap-mpr",
+        "defects": []
+      }
+    },
+    {
+      "id": "skd-2026-syn-tiu-001",
+      "questionVersion": 1,
+      "displayOrder": 2,
+      "section": "TIU",
+      "topicCode": "tiu_numerik_berhitung",
+      "subtopicLabel": "Berhitung Sederhana",
+      "difficulty": "mudah",
+      "mathFormat": "latex_inline",
+      "stimulusGroupId": null,
+      "stem": "Jika nilai $x = 12$ dan $y = 8$, maka nilai dari $x^2 - y^2$ adalah ....",
+      "stemImages": [],
+      "options": [
+        { "key": "A", "text": "64", "image": null, "points": 0 },
+        { "key": "B", "text": "80", "image": null, "points": 5 },
+        { "key": "C", "text": "96", "image": null, "points": 0 },
+        { "key": "D", "text": "100", "image": null, "points": 0 },
+        { "key": "E", "text": "112", "image": null, "points": 0 }
+      ],
+      "explanation": {
+        "summary": "Jawaban benar adalah B (80).",
+        "rationale": "Menggunakan identitas selisih kuadrat: $x^2 - y^2 = (x - y)(x + y) = (12 - 8)(12 + 8) = 4 \\times 20 = 80$.",
+        "optionRationales": null,
+        "references": ["Aljabar dasar: selisih dua kuadrat"],
+        "images": []
+      },
+      "provenance": {
+        "originType": "original_authored",
+        "sourceFile": null,
+        "sourceSha256": null,
+        "referenceNotes": "Sintetis QA fixture untuk pengujian Slice 1-6."
+      },
+      "publicationEligibility": {
+        "status": "cleared_original",
+        "licenseBasis": "original_work",
+        "attributionRequired": false,
+        "attributionText": null,
+        "reviewedBy": "qa-system",
+        "reviewedAt": "2026-12-11T00:00:00Z",
+        "notes": "Original synthetic test item."
+      },
+      "qualityReview": {
+        "status": "approved",
+        "kisiKisi2026Aligned": true,
+        "factCheckedBy": "qa-system",
+        "factCheckedAt": "2026-12-11T00:00:00Z",
+        "dedupNormalizedHash": "syn-tiu-001-selisih-kuadrat-12-8",
+        "defects": []
+      }
+    },
+    {
+      "id": "skd-2026-syn-tkp-001",
+      "questionVersion": 1,
+      "displayOrder": 3,
+      "section": "TKP",
+      "topicCode": "tkp_adaptasi_tik",
+      "subtopicLabel": "Adaptasi terhadap Perkembangan TIK",
+      "difficulty": "sedang",
+      "mathFormat": "plain",
+      "stimulusGroupId": null,
+      "stem": "Instansi tempat Anda bekerja baru saja meluncurkan sistem persuratan elektronik berbasis awan untuk menggantikan arsip kertas. Beberapa rekan senior merasa kesulitan mengoperasikannya. Sikap Anda yang paling tepat adalah ....",
+      "stemImages": [],
+      "options": [
+        {
+          "key": "A",
+          "text": "Menawarkan pendampingan singkat dan menyusun panduan langkah demi langkah yang mudah diikuti rekan kerja.",
+          "image": null,
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Membantu menginputkan surat mereka ketika diminta, sambil menyarankan mereka membaca manual resmi.",
+          "image": null,
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mempelajari sistem baru tersebut untuk pekerjaan sendiri terlebih dahulu dan berbagi catatan jika ada yang bertanya.",
+          "image": null,
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta bagian TI mengadakan pelatihan ulang karena belum semua pegawai paham.",
+          "image": null,
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Tetap menggunakan cara manual sementara waktu agar pekerjaan tidak terhambat.",
+          "image": null,
+          "points": 1
+        }
+      ],
+      "explanation": {
+        "summary": "Skor tertinggi (5 poin) adalah A karena menunjukkan adopsi TIK aktif sekaligus kolaborasi membantu tim.",
+        "rationale": "Aspek Adaptasi TIK menuntut ASN proaktif menguasai teknologi baru dan mendukung transformasi digital unit kerja tanpa menghambat pelayanan.",
+        "optionRationales": {
+          "A": "5 poin: Proaktif menguasai teknologi dan memberdayakan rekan kerja secara berkelanjutan.",
+          "B": "4 poin: Membantu secara reaktif saat diminta, namun kurang membangun kemandirian.",
+          "C": "3 poin: Fokus pada penguasaan pribadi terlebih dahulu sebelum berbagi.",
+          "D": "2 poin: Bergantung penuh pada pihak lain tanpa inisiatif langsung.",
+          "E": "1 poin: Menolak perubahan dan kembali ke cara manual."
+        },
+        "references": ["KepmenPANRB Nomor 674 Tahun 2026 — Aspek TKP Adaptasi TIK"],
+        "images": []
+      },
+      "provenance": {
+        "originType": "original_authored",
+        "sourceFile": null,
+        "sourceSha256": null,
+        "referenceNotes": "Sintetis QA fixture untuk pengujian Slice 1-6."
+      },
+      "publicationEligibility": {
+        "status": "cleared_original",
+        "licenseBasis": "original_work",
+        "attributionRequired": false,
+        "attributionText": null,
+        "reviewedBy": "qa-system",
+        "reviewedAt": "2026-12-11T00:00:00Z",
+        "notes": "Original synthetic test item."
+      },
+      "qualityReview": {
+        "status": "approved",
+        "kisiKisi2026Aligned": true,
+        "factCheckedBy": "qa-system",
+        "factCheckedAt": "2026-12-11T00:00:00Z",
+        "dedupNormalizedHash": "syn-tkp-001-adaptasi-tik-persuratan",
+        "defects": []
+      }
+    }
+  ]
+}

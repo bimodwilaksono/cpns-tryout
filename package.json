@@ -11,6 +11,10 @@
     "test:e2e": "playwright test",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
+    "db:seed-rules": "tsx scripts/seed-rules-2026.ts",
+    "package:validate": "tsx scripts/validate-package.ts",
+    "package:publish": "tsx scripts/publish-package.ts",
+    "package:assemble": "tsx scripts/assemble-package.ts",
     "worker:expire": "tsx app/worker/expire-attempts.ts"
   },
   "dependencies": {
