@@ -39,6 +39,7 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
 
   const [isOnline, setIsOnline] = useState(true);
   const [googlePending, setGooglePending] = useState(false);
+  const [guestPending, setGuestPending] = useState(false);
   const [devMode, setDevMode] = useState<"signin" | "signup">("signin");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -135,7 +136,30 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
     }
   }
 
-  const isBusy = googlePending || devPending;
+  async function handleGuestEnter() {
+    if (!isOnline || isBusy) return;
+    setErrorMessage(null);
+    setGuestPending(true);
+    try {
+      const res = await fetch("/api/guest/enter", {
+        method: "POST",
+        credentials: "same-origin",
+      });
+      if (!res.ok) {
+        setErrorMessage("Gagal memulai Mode Tamu. Silakan coba lagi.");
+        setGuestPending(false);
+        return;
+      }
+      navigate("/paket", { replace: true });
+    } catch {
+      setErrorMessage(
+        "Tidak dapat terhubung ke server. Periksa koneksi internet Anda."
+      );
+      setGuestPending(false);
+    }
+  }
+
+  const isBusy = googlePending || guestPending || devPending;
 
   return (
     <div className="flex min-h-screen flex-col bg-[var(--bg-canvas)] text-[var(--ink-primary)]">
@@ -205,7 +229,7 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
             </div>
           )}
 
-          <div className="mt-6">
+          <div className="mt-6 space-y-3">
             <button
               type="button"
               onClick={handleGoogleSignIn}
@@ -233,6 +257,27 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
                 </>
               )}
             </button>
+
+            <button
+              type="button"
+              onClick={handleGuestEnter}
+              disabled={!isOnline || isBusy}
+              className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 py-2.5 text-sm font-medium text-[var(--ink-primary)] transition-colors hover:border-[var(--brand-primary)] hover:bg-[var(--brand-tint)]/50 disabled:cursor-not-allowed disabled:opacity-60"
+            >
+              {guestPending ? (
+                <>
+                  <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+                  <span>Membuka Mode Tamu…</span>
+                </>
+              ) : (
+                <span>Coba sebagai Tamu (Pratinjau 15 Soal)</span>
+              )}
+            </button>
+
+            <p className="text-center text-xs text-[var(--ink-secondary)]">
+              Mode Tamu membatasi paket ke 15 soal pratinjau (4 TWK, 5 TIU, 6 TKP)
+              tanpa menyimpan progres maupun riwayat.
+            </p>
           </div>
 
           {allowDevLogin && (

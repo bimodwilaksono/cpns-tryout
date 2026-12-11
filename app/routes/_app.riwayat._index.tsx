@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import type { Route } from "./+types/_app.riwayat._index";
 import { getDb } from "~/db";
-import { requirePageUser } from "~/lib/session.server";
+import { requirePageViewer } from "~/lib/session.server";
 import { getActiveAttempt } from "~/services/attempts.server";
 import { listUserResults, type HistoryListItem } from "~/services/results.server";
 
@@ -20,19 +20,28 @@ export function meta() {
 }
 
 export async function loader({ request }: Route.LoaderArgs) {
-  const { user } = await requirePageUser(request);
+  const viewer = await requirePageViewer(request);
+  if (viewer.kind === "guest") {
+    return {
+      isGuest: true as const,
+      items: [] as HistoryListItem[],
+      nextCursor: null as string | null,
+    };
+  }
+
   const db = getDb();
-  await getActiveAttempt(db, user.id);
+  await getActiveAttempt(db, viewer.user.id);
 
   const url = new URL(request.url);
   const cursor = url.searchParams.get("cursor") ?? undefined;
   const history = await listUserResults(db, {
-    userId: user.id,
+    userId: viewer.user.id,
     cursor,
     limit: 20,
   });
 
   return {
+    isGuest: false as const,
     items: history.items,
     nextCursor: history.nextCursor,
   };
@@ -87,7 +96,53 @@ function getSectionScore(item: HistoryListItem, code: "TWK" | "TIU" | "TKP") {
 }
 
 export default function AttemptHistoryPage() {
-  const { items, nextCursor } = useLoaderData<typeof loader>();
+  const { isGuest, items, nextCursor } = useLoaderData<typeof loader>();
+
+  if (isGuest) {
+    return (
+      <div className="space-y-6">
+        <header>
+          <h1 className="text-2xl font-semibold tracking-tight text-[var(--ink-primary)]">
+            Riwayat Tryout
+          </h1>
+          <p className="mt-1 text-sm text-[var(--ink-secondary)]">
+            Penyimpanan riwayat dan pembahasan lintas perangkat hanya tersedia
+            untuk akun terdaftar.
+          </p>
+        </header>
+
+        <section className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-8 text-center">
+          <div className="mx-auto inline-flex rounded-full bg-[var(--warn-tint)] px-3 py-1 text-xs font-medium text-[var(--warn-accent)]">
+            Mode Tamu — Riwayat Tidak Disimpan
+          </div>
+          <h2 className="mt-3 text-lg font-semibold text-[var(--ink-primary)]">
+            Masuk untuk menyimpan progres & riwayat tryout Anda
+          </h2>
+          <p className="mx-auto mt-2 max-w-lg text-sm text-[var(--ink-secondary)]">
+            Dengan masuk ke akun TryoutCPNS, Anda dapat mengakses paket penuh 110
+            soal sesuai KepmenPANRB 674/2026, melanjutkan pengerjaan lintas
+            perangkat, meninjau kembali pembahasan kapan saja, dan mengunduh ulang
+            ringkasan PDF.
+          </p>
+          <div className="mt-5 flex flex-wrap justify-center gap-3">
+            <Link
+              to="/masuk"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
+            >
+              <span>Masuk dengan Google</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+            <Link
+              to="/paket"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-5 py-2.5 text-sm font-medium text-[var(--ink-primary)] transition hover:border-[var(--brand-primary)]"
+            >
+              Coba Pratinjau 15 Soal
+            </Link>
+          </div>
+        </section>
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-6">

@@ -3,7 +3,8 @@ import { Link, useLoaderData } from "react-router";
 import { ArrowRight, Clock, FileCheck2, PlayCircle, ShieldCheck } from "lucide-react";
 import type { Route } from "./+types/_app.paket._index";
 import { getDb } from "~/db";
-import { requirePageUser } from "~/lib/session.server";
+import { listPublishedPackagesForGuest } from "~/lib/guest.server";
+import { requirePageViewer } from "~/lib/session.server";
 import { listPublishedPackages } from "~/services/attempts.server";
 import { listUserResults } from "~/services/results.server";
 
@@ -12,15 +13,26 @@ export function meta() {
 }
 
 export async function loader({ request }: Route.LoaderArgs) {
-  const { user } = await requirePageUser(request);
+  const viewer = await requirePageViewer(request);
   const db = getDb();
+
+  if (viewer.kind === "guest") {
+    const catalog = await listPublishedPackagesForGuest(db);
+    return {
+      ...catalog,
+      isGuest: true as const,
+      recentAttempts: [] as Awaited<ReturnType<typeof listUserResults>>["items"],
+    };
+  }
+
   const [catalog, recentHistory] = await Promise.all([
-    listPublishedPackages(db, user.id),
-    listUserResults(db, { userId: user.id, limit: 20 }),
+    listPublishedPackages(db, viewer.user.id),
+    listUserResults(db, { userId: viewer.user.id, limit: 20 }),
   ]);
 
   return {
     ...catalog,
+    isGuest: false as const,
     recentAttempts: recentHistory.items.filter((i) => i.status === "COMPLETED"),
   };
 }
@@ -43,7 +55,7 @@ function formatWibDate(iso: string): string {
 }
 
 export default function PackageListPage() {
-  const { packages, activeAttempt, serverNow, recentAttempts } =
+  const { packages, activeAttempt, serverNow, recentAttempts, isGuest } =
     useLoaderData<typeof loader>();
 
   const [remainingMs, setRemainingMs] = useState<number>(() => {
@@ -174,7 +186,11 @@ export default function PackageListPage() {
                           className="h-4 w-4 text-[var(--brand-primary)]"
                           aria-hidden="true"
                         />
-                        <span>100 menit standar (130 menit akomodasi netra)</span>
+                        <span>
+                          {isGuest
+                            ? "15 menit pratinjau (20 menit akomodasi netra)"
+                            : "100 menit standar (130 menit akomodasi netra)"}
+                        </span>
                       </span>
 
                       <span className="inline-flex items-center gap-1.5">
@@ -182,7 +198,11 @@ export default function PackageListPage() {
                           className="h-4 w-4 text-[var(--brand-primary)]"
                           aria-hidden="true"
                         />
-                        <span>Pembahasan lengkap & ringkasan PDF</span>
+                        <span>
+                          {isGuest
+                            ? "Pembahasan & PDF langsung (tanpa simpan riwayat)"
+                            : "Pembahasan lengkap & ringkasan PDF"}
+                        </span>
                       </span>
                     </div>
 

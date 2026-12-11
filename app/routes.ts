@@ -30,6 +30,7 @@ export default [
   ),
   route("api/results/:attemptId/pdf", "routes/api.results.$attemptId.pdf.ts"),
   route("api/assets/:assetId", "routes/api.assets.$assetId.ts"),
+  route("tryout/tamu", "routes/tryout.tamu.tsx"),
   route("tryout/:attemptId", "routes/tryout.$attemptId.tsx"),
   route(
     "riwayat/:attemptId/pembahasan",

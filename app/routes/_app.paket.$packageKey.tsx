@@ -13,7 +13,8 @@ import {
 } from "lucide-react";
 import type { Route } from "./+types/_app.paket.$packageKey";
 import { getDb } from "~/db";
-import { requirePageUser } from "~/lib/session.server";
+import { listPublishedPackagesForGuest } from "~/lib/guest.server";
+import { requirePageViewer } from "~/lib/session.server";
 import { listPublishedPackages } from "~/services/attempts.server";
 
 export function meta() {
@@ -21,13 +22,19 @@ export function meta() {
 }
 
 export async function loader({ request, params }: Route.LoaderArgs) {
-  const { user } = await requirePageUser(request);
-  const catalog = await listPublishedPackages(getDb(), user.id);
+  const viewer = await requirePageViewer(request);
+  const db = getDb();
+  const catalog =
+    viewer.kind === "guest"
+      ? await listPublishedPackagesForGuest(db)
+      : await listPublishedPackages(db, viewer.user.id);
+
   const pkg = catalog.packages.find((p) => p.packageKey === params.packageKey);
   if (!pkg) {
     throw new Response("Paket tryout tidak ditemukan.", { status: 404 });
   }
   return {
+    isGuest: viewer.kind === "guest",
     pkg,
     ruleProfiles: catalog.ruleProfiles,
     activeAttempt: catalog.activeAttempt,
@@ -46,7 +53,8 @@ const startConfigSchema = z.object({
 type StartConfigForm = z.infer<typeof startConfigSchema>;
 
 export default function PackageInstructionsPage() {
-  const { pkg, ruleProfiles, activeAttempt } = useLoaderData<typeof loader>();
+  const { isGuest, pkg, ruleProfiles, activeAttempt } =
+    useLoaderData<typeof loader>();
   const navigate = useNavigate();
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [isStarting, setIsStarting] = useState(false);
@@ -102,6 +110,33 @@ export default function PackageInstructionsPage() {
     }
 
     try {
+      if (isGuest) {
+        const res = await fetch("/api/guest/start", {
+          method: "POST",
+          credentials: "same-origin",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            packageKey: pkg.packageKey,
+            ruleProfileCode: values.ruleProfileCode,
+            extendedTime: values.extendedTime,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          setSubmitError(
+            data?.error?.message ?? "Gagal memulai pratinjau tamu. Silakan coba lagi."
+          );
+          setIsStarting(false);
+          return;
+        }
+        sessionStorage.setItem(
+          "tryoutcpns:guest:session",
+          JSON.stringify(data)
+        );
+        navigate("/tryout/tamu");
+        return;
+      }
+
       const res = await fetch("/api/attempts", {
         method: "POST",
         credentials: "same-origin",
@@ -204,7 +239,7 @@ export default function PackageInstructionsPage() {
             <div className="flex justify-between border-b border-[var(--border-default)]/60 pb-2">
               <dt className="text-[var(--ink-secondary)]">Total Soal & Skor Maks</dt>
               <dd className="tabular-nums font-semibold text-[var(--ink-primary)]">
-                {pkg.totalItems} soal · Maks 550
+                {pkg.totalItems} soal · Maks {pkg.totalItems * 5}
               </dd>
             </div>
             <div className="flex justify-between pt-1">
@@ -418,7 +453,8 @@ export default function PackageInstructionsPage() {
                     />
                     <span className="text-sm">
                       <span className="font-medium text-[var(--ink-primary)]">
-                        Aktifkan durasi 130 menit (Akomodasi Disabilitas Netra)
+                        Aktifkan durasi {isGuest ? "20" : "130"} menit (Akomodasi
+                        Disabilitas Netra)
                       </span>
                       <span className="mt-0.5 block text-xs text-[var(--ink-secondary)]">
                         Sesuai PermenPANRB 18/2026 Pasal 17 & KepmenPANRB 674/2026,
