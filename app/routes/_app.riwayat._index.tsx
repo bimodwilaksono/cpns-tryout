@@ -15,6 +15,10 @@ import { requirePageUser } from "~/lib/session.server";
 import { getActiveAttempt } from "~/services/attempts.server";
 import { listUserResults, type HistoryListItem } from "~/services/results.server";
 
+export function meta() {
+  return [{ title: "Riwayat Tryout · TryoutCPNS" }];
+}
+
 export async function loader({ request }: Route.LoaderArgs) {
   const { user } = await requirePageUser(request);
   const db = getDb();

@@ -7,6 +7,10 @@ import { requirePageUser } from "~/lib/session.server";
 import { listPublishedPackages } from "~/services/attempts.server";
 import { listUserResults } from "~/services/results.server";
 
+export function meta() {
+  return [{ title: "Daftar Paket · TryoutCPNS" }];
+}
+
 export async function loader({ request }: Route.LoaderArgs) {
   const { user } = await requirePageUser(request);
   const db = getDb();

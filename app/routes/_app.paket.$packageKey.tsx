@@ -16,6 +16,10 @@ import { getDb } from "~/db";
 import { requirePageUser } from "~/lib/session.server";
 import { listPublishedPackages } from "~/services/attempts.server";
 
+export function meta() {
+  return [{ title: "Petunjuk & Mulai Tryout · TryoutCPNS" }];
+}
+
 export async function loader({ request, params }: Route.LoaderArgs) {
   const { user } = await requirePageUser(request);
   const catalog = await listPublishedPackages(getDb(), user.id);

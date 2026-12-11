@@ -16,6 +16,10 @@ import { requirePageUser } from "~/lib/session.server";
 import { getAttemptById } from "~/services/attempts.server";
 import { getResultSummary } from "~/services/results.server";
 
+export function meta() {
+  return [{ title: "Hasil Tryout · TryoutCPNS" }];
+}
+
 export async function loader({ request, params }: Route.LoaderArgs) {
   const { user } = await requirePageUser(request);
   const attemptId = params.attemptId;
