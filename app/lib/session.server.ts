@@ -1,10 +1,40 @@
 import { redirect } from "react-router";
 import { auth } from "~/lib/auth.server";
+import { isGuestRequest } from "~/lib/guest.server";
 import { errorJson, sanitizeReturnTo } from "~/lib/http.server";
 
 export type AuthSession = NonNullable<
   Awaited<ReturnType<typeof auth.api.getSession>>
 >;
+
+export type ViewerSession =
+  | { kind: "user"; user: AuthSession["user"]; session: AuthSession["session"] }
+  | { kind: "guest" };
+
+export async function getOptionalViewer(
+  request: Request
+): Promise<ViewerSession | null> {
+  const session = await getOptionalSession(request);
+  if (session) {
+    return { kind: "user", user: session.user, session: session.session };
+  }
+  if (isGuestRequest(request)) {
+    return { kind: "guest" };
+  }
+  return null;
+}
+
+export async function requirePageViewer(
+  request: Request
+): Promise<ViewerSession> {
+  const viewer = await getOptionalViewer(request);
+  if (!viewer) {
+    const url = new URL(request.url);
+    const safePath = sanitizeReturnTo(`${url.pathname}${url.search}`);
+    throw redirect(`/masuk?next=${encodeURIComponent(safePath)}`);
+  }
+  return viewer;
+}
 
 /**
  * Reads the current Better Auth session from the incoming request headers, if present.

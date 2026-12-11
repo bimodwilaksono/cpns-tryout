@@ -5,8 +5,9 @@ import type { Route } from "./+types/api.assets.$assetId";
 import { getDb } from "~/db";
 import { asset } from "~/db/schema";
 import { handleApiError } from "~/lib/api-errors.server";
+import { isGuestRequest } from "~/lib/guest.server";
 import { errorJson } from "~/lib/http.server";
-import { requireApiUser } from "~/lib/session.server";
+import { getOptionalSession } from "~/lib/session.server";
 
 const UUID_REGEX =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -48,7 +49,14 @@ function resolveAllowedAssetFile(storageKey: string): string | null {
 
 export async function loader({ request, params }: Route.LoaderArgs) {
   try {
-    await requireApiUser(request);
+    const session = await getOptionalSession(request);
+    if (!session && !isGuestRequest(request)) {
+      return errorJson(
+        401,
+        "SIGN_IN_REQUIRED",
+        "Silakan masuk terlebih dahulu."
+      );
+    }
 
     const rawAssetId = params.assetId?.trim();
     if (!rawAssetId || rawAssetId.includes("..") || rawAssetId.includes("\\")) {

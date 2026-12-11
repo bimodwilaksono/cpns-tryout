@@ -7,7 +7,8 @@ export type ServiceErrorCode =
   | "ATTEMPT_REVISION_CONFLICT"
   | "ATTEMPT_COMPLETED"
   | "INVALID_SELECTION"
-  | "IDEMPOTENCY_KEY_REUSED";
+  | "IDEMPOTENCY_KEY_REUSED"
+  | "INVALID_GUEST_TOKEN";
 
 export class ServiceError extends Error {
   readonly status: number;
