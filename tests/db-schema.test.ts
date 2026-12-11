@@ -7,6 +7,9 @@ import { createDb, type AppDatabase } from "../app/db";
 import {
   attempt,
   attemptAnswer,
+  attemptItemResult,
+  attemptSectionResult,
+  idempotencyReceipt,
   packageItem,
   packageVersion,
   questionOption,
@@ -48,6 +51,9 @@ describe("Slice 1 — PostgreSQL Schema, Rules Seed & Package Publisher", () => 
 
   beforeEach(async () => {
     // Clean tables in FK-safe order
+    await db.delete(attemptItemResult);
+    await db.delete(attemptSectionResult);
+    await db.delete(idempotencyReceipt);
     await db.delete(attemptAnswer);
     await db.delete(attempt);
     await db.delete(packageItem);
