@@ -25,5 +25,10 @@ export default [
   ),
   route("api/results/:attemptId/pdf", "routes/api.results.$attemptId.pdf.ts"),
   route("api/assets/:assetId", "routes/api.assets.$assetId.ts"),
-  layout("routes/_app.tsx", []),
+  layout("routes/_app.tsx", [
+    route("paket", "routes/_app.paket._index.tsx"),
+    route("paket/:packageKey", "routes/_app.paket.$packageKey.tsx"),
+    route("riwayat", "routes/_app.riwayat._index.tsx"),
+    route("riwayat/:attemptId/hasil", "routes/_app.riwayat.$attemptId.hasil.tsx"),
+  ]),
 ] satisfies RouteConfig;
