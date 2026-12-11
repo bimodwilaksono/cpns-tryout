@@ -39,6 +39,8 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
 
   const [isOnline, setIsOnline] = useState(true);
   const [googlePending, setGooglePending] = useState(false);
+  const [devMode, setDevMode] = useState<"signin" | "signup">("signin");
+  const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
@@ -91,23 +93,44 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
       return;
     }
 
+    if (devMode === "signup" && password.length < 8) {
+      setErrorMessage("Kata sandi minimal 8 karakter.");
+      return;
+    }
+
     setDevPending(true);
     try {
-      const result = await authClient.signIn.email({
-        email: email.trim(),
-        password,
-        callbackURL: nextUrl,
-      });
+      const trimmedEmail = email.trim();
+      const result =
+        devMode === "signup"
+          ? await authClient.signUp.email({
+              name: name.trim() || trimmedEmail.split("@")[0] || "Peserta Uji",
+              email: trimmedEmail,
+              password,
+              callbackURL: nextUrl,
+            })
+          : await authClient.signIn.email({
+              email: trimmedEmail,
+              password,
+              callbackURL: nextUrl,
+            });
       if (result?.error) {
         setErrorMessage(
-          result.error.message || "Email atau kata sandi tidak valid."
+          result.error.message ||
+            (devMode === "signup"
+              ? "Gagal mendaftar akun baru."
+              : "Email atau kata sandi tidak valid.")
         );
         setDevPending(false);
         return;
       }
       navigate(nextUrl, { replace: true });
     } catch {
-      setErrorMessage("Gagal masuk. Silakan coba beberapa saat lagi.");
+      setErrorMessage(
+        devMode === "signup"
+          ? "Gagal mendaftar. Silakan coba beberapa saat lagi."
+          : "Gagal masuk. Silakan coba beberapa saat lagi."
+      );
       setDevPending(false);
     }
   }
@@ -219,6 +242,28 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
               </p>
 
               <form onSubmit={handleDevSubmit} className="mt-3 space-y-3.5">
+                {devMode === "signup" && (
+                  <div>
+                    <label
+                      htmlFor="dev-name"
+                      className="block text-sm font-medium text-[var(--ink-primary)]"
+                    >
+                      Nama lengkap
+                    </label>
+                    <input
+                      id="dev-name"
+                      name="name"
+                      type="text"
+                      autoComplete="name"
+                      value={name}
+                      onChange={(e) => setName(e.target.value)}
+                      placeholder="Budi Santoso"
+                      disabled={!isOnline || isBusy}
+                      className="mt-1 block min-h-[42px] w-full rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-3 py-2 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-secondary)]/60 focus:border-[var(--brand-primary)]"
+                    />
+                  </div>
+                )}
+
                 <div>
                   <label
                     htmlFor="dev-email"
@@ -251,11 +296,16 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
                       id="dev-password"
                       name="password"
                       type={showPassword ? "text" : "password"}
-                      autoComplete="current-password"
+                      autoComplete={
+                        devMode === "signup" ? "new-password" : "current-password"
+                      }
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
+                      placeholder={
+                        devMode === "signup" ? "Minimal 8 karakter" : undefined
+                      }
                       disabled={!isOnline || isBusy}
-                      className="block min-h-[42px] w-full rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] py-2 pl-3 pr-10 text-sm text-[var(--ink-primary)] focus:border-[var(--brand-primary)]"
+                      className="block min-h-[42px] w-full rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] py-2 pl-3 pr-10 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-secondary)]/60 focus:border-[var(--brand-primary)]"
                     />
                     <button
                       type="button"
@@ -289,10 +339,30 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
                       />
                       <span>Memproses…</span>
                     </span>
+                  ) : devMode === "signup" ? (
+                    "Daftar Akun dengan Email"
                   ) : (
                     "Masuk dengan Email"
                   )}
                 </button>
+
+                <div className="text-center">
+                  <button
+                    type="button"
+                    disabled={isBusy}
+                    onClick={() => {
+                      setErrorMessage(null);
+                      setDevMode((prev) =>
+                        prev === "signin" ? "signup" : "signin"
+                      );
+                    }}
+                    className="text-xs font-medium text-[var(--brand-primary)] underline-offset-2 hover:underline"
+                  >
+                    {devMode === "signin"
+                      ? "Belum punya akun lokal? Daftar akun"
+                      : "Sudah punya akun lokal? Masuk dengan Email"}
+                  </button>
+                </div>
               </form>
             </div>
           )}
