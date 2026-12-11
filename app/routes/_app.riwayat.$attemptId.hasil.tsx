@@ -4,10 +4,8 @@ import {
   AlertCircle,
   AlertTriangle,
   ArrowLeft,
-  BookOpen,
   CheckCircle2,
   Clock,
-  Download,
   Info,
 } from "lucide-react";
 import type { Route } from "./+types/_app.riwayat.$attemptId.hasil";
@@ -104,63 +102,63 @@ export default function ResultSummaryPage() {
   };
 
   const durationMinutes = Math.round(summary.durationSeconds / 60);
+  const answeredTotal = summary.sections.reduce(
+    (sum, sec) => sum + sec.answeredCount,
+    0
+  );
+  const blankTotal = summary.sections.reduce(
+    (sum, sec) => sum + sec.blankCount,
+    0
+  );
 
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <Link
           to="/riwayat"
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--ink-secondary)] transition hover:text-[var(--brand-primary)]"
+          className="inline-flex items-center gap-1.5 py-1 text-sm font-medium text-[var(--ink-secondary)] transition hover:text-[var(--brand-primary)]"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           <span>Kembali ke Riwayat</span>
         </Link>
         <span className="text-xs text-[var(--ink-secondary)]">
-          ID Percobaan: <span className="tabular-nums font-medium">{summary.shortId}</span>
+          ID Percobaan:{" "}
+          <span className="tabular-nums font-medium">{summary.shortId}</span>
         </span>
       </div>
 
       <header className="space-y-2">
-        <h1 className="text-2xl font-semibold tracking-tight text-[var(--ink-primary)]">
-          Hasil Tryout — {summary.packageTitle}
+        <div
+          className="h-[3px] w-7 bg-[var(--accent-terracotta)]"
+          aria-hidden="true"
+        />
+        <h1 className="font-editorial text-3xl font-bold text-[var(--brand-navy)]">
+          Hasil Tryout
         </h1>
-        <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--ink-secondary)]">
-          <span>Selesai {formatWibDateTime(summary.completedAt)} WIB</span>
-          <span>·</span>
-          <span>Jalur: {summary.ruleProfileLabel}</span>
-          <span>·</span>
-          <span>Aturan: {summary.regulationCode}</span>
-          {summary.finishReason === "TIME_EXPIRED" && (
-            <span className="inline-flex items-center gap-1 rounded-full bg-[var(--warn-tint)] px-2.5 py-0.5 font-medium text-[var(--warn-accent)]">
-              <Clock className="h-3 w-3" aria-hidden="true" />
-              <span>Dikumpulkan otomatis saat waktu habis</span>
-            </span>
-          )}
-        </div>
       </header>
 
-      {/* Hero verdict card */}
+      {/* Score sheet */}
       <section className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 sm:p-6">
-        <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
-          <div className="space-y-3">
-            <p className="text-xs font-semibold uppercase tracking-wide text-[var(--ink-secondary)]">
+        <div className="lg:flex lg:items-start lg:justify-between lg:gap-8">
+          <div className="min-w-0 space-y-4">
+            <p className="text-xs font-semibold text-[var(--ink-secondary)]">
               Status Ambang Batas Latihan
             </p>
 
             {summary.assessment === "MET" && (
-              <div className="inline-flex items-center gap-2 rounded-lg bg-[var(--success-tint)] px-3.5 py-2 text-sm font-semibold text-[var(--success-accent)]">
+              <p className="flex items-center gap-2 text-base font-semibold text-[var(--success-accent)]">
                 <CheckCircle2 className="h-5 w-5 shrink-0" aria-hidden="true" />
-                <span>Memenuhi Seluruh Ambang Batas Latihan</span>
-              </div>
+                Memenuhi Seluruh Ambang Batas Latihan
+              </p>
             )}
             {summary.assessment === "NOT_MET" && (
-              <div className="inline-flex items-center gap-2 rounded-lg bg-[var(--danger-tint)] px-3.5 py-2 text-sm font-semibold text-[var(--danger-accent)]">
+              <p className="flex items-center gap-2 text-base font-semibold text-[var(--danger-accent)]">
                 <AlertTriangle className="h-5 w-5 shrink-0" aria-hidden="true" />
-                <span>Belum Memenuhi Ambang Batas Latihan</span>
-              </div>
+                Belum Memenuhi Ambang Batas Latihan
+              </p>
             )}
             {summary.assessment === "NOT_APPLICABLE" && (
-              <div className="inline-flex items-start gap-2 rounded-lg bg-[var(--bg-subtle)] px-3.5 py-2 text-sm font-medium text-[var(--ink-primary)]">
+              <div className="flex items-start gap-2 rounded-md bg-[var(--bg-subtle)] px-3.5 py-2 text-sm font-medium text-[var(--ink-primary)]">
                 <Info className="mt-0.5 h-5 w-5 shrink-0 text-[var(--brand-primary)]" aria-hidden="true" />
                 <span>
                   {summary.ruleNote ??
@@ -169,76 +167,50 @@ export default function ResultSummaryPage() {
               </div>
             )}
 
-            <div className="flex flex-wrap items-baseline gap-x-6 gap-y-1 pt-1">
-              <div>
-                <span className="text-xs text-[var(--ink-secondary)]">Skor Total</span>
-                <p className="tabular-nums text-3xl font-bold text-[var(--ink-primary)]">
-                  {summary.totalScore}{" "}
-                  <span className="text-base font-normal text-[var(--ink-secondary)]">
-                    / {summary.maxTotalScore}
-                  </span>
-                </p>
-              </div>
-
-              {summary.totalThreshold !== null && (
-                <div>
-                  <span className="text-xs text-[var(--ink-secondary)]">
-                    Ambang Batas Kumulatif
-                  </span>
-                  <p className="tabular-nums text-lg font-semibold text-[var(--ink-primary)]">
-                    ≥ {summary.totalThreshold}{" "}
-                    <span
-                      className={`text-xs font-medium ${
-                        summary.totalThresholdMet
-                          ? "text-[var(--success-accent)]"
-                          : "text-[var(--danger-accent)]"
-                      }`}
-                    >
-                      ({summary.totalThresholdMet ? "Memenuhi" : "Belum memenuhi"})
-                    </span>
-                  </p>
-                </div>
-              )}
-
-              <div>
-                <span className="text-xs text-[var(--ink-secondary)]">
-                  Durasi Digunakan
+            <div>
+              <p className="text-xs text-[var(--ink-secondary)]">Skor Total</p>
+              <p className="font-editorial tabular-nums text-5xl font-bold leading-none text-[var(--brand-navy)]">
+                {summary.totalScore}{" "}
+                <span className="text-2xl font-normal text-[var(--ink-secondary)]">
+                  / {summary.maxTotalScore}
                 </span>
-                <p className="tabular-nums text-lg font-medium text-[var(--ink-primary)]">
-                  {formatDurationUsed(summary.startedAt, summary.completedAt)}{" "}
-                  <span className="text-xs font-normal text-[var(--ink-secondary)]">
-                    dari {durationMinutes} menit
-                  </span>
-                </p>
-              </div>
+              </p>
             </div>
 
-            <p className="max-w-2xl text-xs text-[var(--ink-secondary)]">
-              Catatan: Hasil ini merupakan evaluasi simulasi latihan, bukan jaminan
-              kelulusan resmi CPNS. Pada seleksi resmi (PermenPANRB 18/2026),
-              kelulusan ke tahap SKB juga bergantung pada pemeringkatan maksimal 3×
-              kebutuhan formasi (urutan prioritas seri: TKP → TIU → TWK).
-            </p>
+            <div className="space-y-1 text-sm text-[var(--ink-secondary)]">
+              <p className="tabular-nums">
+                {summary.packageTitle}, Jalur {summary.ruleProfileLabel},{" "}
+                {formatWibDateTime(summary.completedAt)} WIB,{" "}
+                {formatDurationUsed(summary.startedAt, summary.completedAt)} dari{" "}
+                {durationMinutes} menit
+              </p>
+              <p className="tabular-nums">
+                {answeredTotal} terjawab, {blankTotal} kosong
+              </p>
+            </div>
+
+            {summary.finishReason === "TIME_EXPIRED" && (
+              <span className="inline-flex items-center gap-1 rounded-[4px] border border-[var(--flag-accent)]/40 bg-[var(--flag-tint)] px-2.5 py-1 text-xs font-medium text-[var(--flag-accent)]">
+                <Clock className="h-3 w-3" aria-hidden="true" />
+                Dikumpulkan otomatis saat waktu habis
+              </span>
+            )}
           </div>
 
-          <div className="flex flex-col gap-2.5 sm:flex-row lg:flex-col">
+          <div className="mt-6 flex flex-col gap-2.5 sm:flex-row lg:mt-0 lg:w-[240px] lg:shrink-0 lg:flex-col">
             <Link
               to={`/riwayat/${summary.attemptId}/pembahasan`}
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-[var(--brand-primary)] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--brand-hover)]"
             >
-              <BookOpen className="h-4 w-4" aria-hidden="true" />
-              <span>Lihat Pembahasan Soal</span>
+              Lihat Pembahasan Soal
             </Link>
             <button
               type="button"
               onClick={handleDownloadPdf}
               disabled={pdfDownloading}
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-5 py-2.5 text-sm font-semibold text-[var(--ink-primary)] transition hover:border-[var(--brand-primary)] hover:text-[var(--brand-primary)] disabled:opacity-60"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] px-5 py-2.5 text-sm font-semibold text-[var(--ink-primary)] transition hover:border-[var(--brand-primary)] hover:text-[var(--brand-primary)] disabled:opacity-60"
             >
-              <Download className="h-4 w-4" aria-hidden="true" />
-              <span>
-                {pdfDownloading ? "Menyiapkan PDF…" : "Unduh Ringkasan PDF"}
-              </span>
+              {pdfDownloading ? "Menyiapkan PDF…" : "Unduh Ringkasan PDF"}
             </button>
           </div>
         </div>
@@ -246,7 +218,7 @@ export default function ResultSummaryPage() {
         {pdfError && (
           <div
             role="alert"
-            className="mt-4 flex items-center justify-between gap-3 rounded-lg border border-[var(--danger-accent)]/30 bg-[var(--danger-tint)] px-3.5 py-2.5 text-sm text-[var(--danger-accent)]"
+            className="mt-4 flex items-center justify-between gap-3 rounded-md border border-[var(--danger-accent)]/30 bg-[var(--danger-tint)] px-3.5 py-2.5 text-sm text-[var(--danger-accent)]"
           >
             <span className="flex items-center gap-2">
               <AlertCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -255,7 +227,7 @@ export default function ResultSummaryPage() {
             <button
               type="button"
               onClick={handleDownloadPdf}
-              className="shrink-0 font-semibold underline"
+              className="shrink-0 px-1 py-1 font-semibold underline"
             >
               Coba Lagi
             </button>
@@ -263,15 +235,15 @@ export default function ResultSummaryPage() {
         )}
       </section>
 
-      {/* Section breakdown */}
+      {/* Section ledger */}
       <section aria-labelledby="section-breakdown-heading" className="space-y-3">
         <h2
           id="section-breakdown-heading"
-          className="text-lg font-semibold text-[var(--ink-primary)]"
+          className="font-editorial text-2xl font-bold text-[var(--brand-navy)]"
         >
-          Rincian per Bagian
+          Rincian per bagian
         </h2>
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="divide-y divide-[var(--border-default)] border-y border-[var(--border-default)]">
           {summary.sections.map((sec) => {
             const pct =
               sec.maxScore > 0
@@ -287,89 +259,104 @@ export default function ResultSummaryPage() {
             return (
               <article
                 key={sec.section}
-                className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5"
+                className="grid gap-4 py-5 md:grid-cols-[220px_minmax(0,1fr)_180px] md:items-start"
               >
-                <div className="flex items-start justify-between gap-2">
-                  <div>
-                    <h3 className="text-base font-semibold text-[var(--ink-primary)]">
+                <div>
+                  <p className="text-sm text-[var(--ink-secondary)]">
+                    <span className="font-medium text-[var(--ink-primary)]">
                       {sec.section}
-                    </h3>
-                    <p className="text-xs text-[var(--ink-secondary)]">
-                      {SECTION_LABELS[sec.section]}
-                    </p>
+                    </span>
+                    , {SECTION_LABELS[sec.section]}
+                  </p>
+                  <p className="mt-1 font-editorial tabular-nums text-3xl font-bold leading-none text-[var(--brand-navy)]">
+                    {sec.score}{" "}
+                    <span className="text-base font-normal text-[var(--ink-secondary)]">
+                      / {sec.maxScore}
+                    </span>
+                  </p>
+                </div>
+
+                <div className="min-w-0">
+                  <div className="flex flex-wrap justify-between gap-2 text-xs text-[var(--ink-secondary)]">
+                    <span className="tabular-nums">
+                      Skor {sec.score} dari {sec.maxScore}
+                    </span>
+                    <span className="tabular-nums">
+                      Ambang batas {sec.threshold ?? "tidak berlaku"}
+                    </span>
                   </div>
+                  <div className="relative mt-2 h-2 w-full rounded-sm bg-[var(--bg-subtle)]">
+                    <div
+                      className="h-full rounded-sm bg-[var(--brand-primary)]"
+                      style={{ width: `${pct}%` }}
+                    />
+                    {thresholdPct !== null && (
+                      <div
+                        title={`Ambang batas: ${sec.threshold}`}
+                        className="absolute -top-1 h-4 w-[2px] bg-[var(--accent-terracotta)]"
+                        style={{ left: `${thresholdPct}%` }}
+                      />
+                    )}
+                  </div>
+                  <div className="relative mt-1 h-4 text-xs tabular-nums text-[var(--ink-secondary)]">
+                    {thresholdPct !== null && (
+                      <span
+                        className="absolute -translate-x-1/2"
+                        style={{ left: `${thresholdPct}%` }}
+                      >
+                        {sec.threshold}
+                      </span>
+                    )}
+                    <span className="absolute right-0">{sec.maxScore}</span>
+                  </div>
+                  <p className="mt-1 text-xs tabular-nums text-[var(--ink-secondary)]">
+                    {sec.section === "TKP" ? (
+                      <>
+                        Terjawab:{" "}
+                        <strong className="text-[var(--ink-primary)]">
+                          {sec.answeredCount}
+                        </strong>{" "}
+                        · Kosong:{" "}
+                        <strong className="text-[var(--ink-primary)]">
+                          {sec.blankCount}
+                        </strong>{" "}
+                        (penilaian berbobot 1–5 per opsi)
+                      </>
+                    ) : (
+                      <>
+                        Benar:{" "}
+                        <strong className="text-[var(--ink-primary)]">
+                          {sec.correctCount ?? 0}
+                        </strong>{" "}
+                        · Salah:{" "}
+                        <strong className="text-[var(--ink-primary)]">
+                          {sec.wrongCount ?? 0}
+                        </strong>{" "}
+                        · Kosong:{" "}
+                        <strong className="text-[var(--ink-primary)]">
+                          {sec.blankCount}
+                        </strong>
+                      </>
+                    )}
+                  </p>
+                </div>
+
+                <div className="md:text-right">
                   {sec.thresholdMet === true && (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-[var(--success-tint)] px-2.5 py-0.5 text-xs font-medium text-[var(--success-accent)]">
-                      <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>Memenuhi</span>
+                    <span className="inline-flex rounded-[4px] border border-[var(--success-accent)]/50 bg-[var(--success-tint)] px-2.5 py-1 text-xs font-medium text-[var(--success-accent)]">
+                      Memenuhi
                     </span>
                   )}
                   {sec.thresholdMet === false && (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-[var(--danger-tint)] px-2.5 py-0.5 text-xs font-medium text-[var(--danger-accent)]">
-                      <AlertTriangle className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>Belum</span>
+                    <span className="inline-flex rounded-[4px] border border-[var(--danger-accent)]/50 bg-[var(--danger-tint)] px-2.5 py-1 text-xs font-medium text-[var(--danger-accent)]">
+                      Belum memenuhi
                     </span>
                   )}
-                </div>
-
-                <p className="mt-3 tabular-nums text-2xl font-bold text-[var(--ink-primary)]">
-                  {sec.score}{" "}
-                  <span className="text-sm font-normal text-[var(--ink-secondary)]">
-                    / {sec.maxScore}
-                  </span>
-                </p>
-
-                {/* Progress bar with threshold tick */}
-                <div className="relative mt-3 h-2.5 w-full rounded-full bg-[var(--bg-subtle)]">
-                  <div
-                    className={`h-full rounded-full ${
-                      sec.thresholdMet === false
-                        ? "bg-[var(--danger-accent)]"
-                        : "bg-[var(--brand-primary)]"
-                    }`}
-                    style={{ width: `${pct}%` }}
-                  />
-                  {thresholdPct !== null && (
-                    <div
-                      title={`Ambang batas: ${sec.threshold}`}
-                      className="absolute -top-1 h-4.5 w-0.5 bg-[var(--ink-primary)]"
-                      style={{ left: `${thresholdPct}%` }}
-                    />
-                  )}
-                </div>
-
-                <div className="mt-2.5 flex items-center justify-between text-xs text-[var(--ink-secondary)]">
-                  <span>
-                    Ambang batas:{" "}
-                    <strong className="tabular-nums font-medium text-[var(--ink-primary)]">
-                      {sec.threshold !== null ? sec.threshold : "Tidak berlaku"}
-                    </strong>
-                  </span>
                   {delta !== null && (
-                    <span
-                      className={`tabular-nums font-medium ${
-                        delta >= 0
-                          ? "text-[var(--success-accent)]"
-                          : "text-[var(--danger-accent)]"
-                      }`}
-                    >
-                      {delta >= 0 ? `+${delta}` : delta} poin
-                    </span>
-                  )}
-                </div>
-
-                <div className="mt-3 border-t border-[var(--border-default)]/60 pt-3 text-xs text-[var(--ink-secondary)]">
-                  {sec.section === "TKP" ? (
-                    <p className="tabular-nums">
-                      Terjawab: <strong className="text-[var(--ink-primary)]">{sec.answeredCount}</strong> ·
-                      Kosong: <strong className="text-[var(--ink-primary)]">{sec.blankCount}</strong>{" "}
-                      <span className="block pt-0.5">(Penilaian berbobot 1–5 per opsi)</span>
-                    </p>
-                  ) : (
-                    <p className="tabular-nums">
-                      Benar: <strong className="text-[var(--ink-primary)]">{sec.correctCount ?? 0}</strong> ·
-                      Salah: <strong className="text-[var(--ink-primary)]">{sec.wrongCount ?? 0}</strong> ·
-                      Kosong: <strong className="text-[var(--ink-primary)]">{sec.blankCount}</strong>
+                    <p className="mt-2 text-xs tabular-nums text-[var(--ink-secondary)]">
+                      {delta >= 0
+                        ? `${delta} poin di atas ambang`
+                        : `${-delta} poin di bawah ambang`}
                     </p>
                   )}
                 </div>
@@ -379,41 +366,18 @@ export default function ResultSummaryPage() {
         </div>
       </section>
 
-      {/* Quick filter jumps into Pembahasan */}
-      <section className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5">
-        <h2 className="text-base font-semibold text-[var(--ink-primary)]">
-          Tinjauan Cepat Pembahasan
+      {/* Honest practice disclaimer */}
+      <section className="rounded-md border border-[var(--flag-accent)]/40 bg-[var(--flag-tint)] p-5">
+        <h2 className="text-sm font-semibold text-[var(--flag-accent)]">
+          Hasil latihan, bukan hasil resmi
         </h2>
-        <p className="mt-1 text-xs text-[var(--ink-secondary)]">
-          Langsung buka daftar soal tertentu untuk mempelajari kunci, bobot opsi
-          TKP, dan penjelasannya.
+        <p className="mt-2 text-sm leading-relaxed text-[var(--flag-accent)]">
+          Skor di halaman ini berasal dari simulasi latihan mandiri dan bukan
+          dokumen resmi BKN. Pada seleksi resmi (PermenPANRB Nomor 18 Tahun
+          2026), kelulusan ke tahap SKB juga bergantung pada pemeringkatan
+          maksimal 3 kali kebutuhan formasi, dengan urutan prioritas seri TKP,
+          lalu TIU, lalu TWK.
         </p>
-        <div className="mt-3 flex flex-wrap gap-2">
-          <Link
-            to={`/riwayat/${summary.attemptId}/pembahasan`}
-            className="inline-flex min-h-[40px] items-center rounded-lg border border-[var(--border-default)] px-3.5 py-2 text-xs font-medium text-[var(--ink-primary)] hover:border-[var(--brand-primary)] hover:text-[var(--brand-primary)]"
-          >
-            Semua Soal
-          </Link>
-          <Link
-            to={`/riwayat/${summary.attemptId}/pembahasan?status=perlu_tinjau`}
-            className="inline-flex min-h-[40px] items-center rounded-lg border border-[var(--border-default)] px-3.5 py-2 text-xs font-medium text-[var(--ink-primary)] hover:border-[var(--brand-primary)] hover:text-[var(--brand-primary)]"
-          >
-            Salah / Belum Maksimal
-          </Link>
-          <Link
-            to={`/riwayat/${summary.attemptId}/pembahasan?status=kosong`}
-            className="inline-flex min-h-[40px] items-center rounded-lg border border-[var(--border-default)] px-3.5 py-2 text-xs font-medium text-[var(--ink-primary)] hover:border-[var(--brand-primary)] hover:text-[var(--brand-primary)]"
-          >
-            Belum Dijawab
-          </Link>
-          <Link
-            to={`/riwayat/${summary.attemptId}/pembahasan?status=ditandai`}
-            className="inline-flex min-h-[40px] items-center rounded-lg border border-[var(--border-default)] px-3.5 py-2 text-xs font-medium text-[var(--ink-primary)] hover:border-[var(--brand-primary)] hover:text-[var(--brand-primary)]"
-          >
-            Ditandai Saat Tryout
-          </Link>
-        </div>
       </section>
     </div>
   );

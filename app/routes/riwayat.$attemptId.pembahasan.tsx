@@ -1,15 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import * as Dialog from "@radix-ui/react-dialog";
-import {
-  ArrowLeft,
-  ChevronLeft,
-  ChevronRight,
-  Download,
-  Flag,
-  LayoutGrid,
-  X,
-} from "lucide-react";
+import { Download, Flag, LayoutGrid, X } from "lucide-react";
 import type { Route } from "./+types/riwayat.$attemptId.pembahasan";
 import { getDb } from "~/db";
 import { requirePageUser } from "~/lib/session.server";
@@ -53,7 +45,7 @@ const SECTION_FILTERS: Array<{ value: SectionCode | "semua"; label: string }> = 
 ];
 const STATUS_FILTERS: Array<{ value: StatusFilter; label: string }> = [
   { value: "semua", label: "Semua" },
-  { value: "perlu_tinjau", label: "Salah / Belum Maksimal" },
+  { value: "perlu_tinjau", label: "Perlu ditinjau" },
   { value: "benar", label: "Benar" },
   { value: "kosong", label: "Kosong" },
   { value: "ditandai", label: "Ditandai" },
@@ -67,12 +59,6 @@ function getReviewState(item: ReviewItem): ReviewState {
   return "salah";
 }
 
-const STATE_GLYPH: Record<ReviewState, string> = {
-  benar: "✓",
-  parsial: "•",
-  salah: "✗",
-  kosong: "–",
-};
 const STATE_LABEL: Record<ReviewState, string> = {
   benar: "benar / skor maksimal",
   parsial: "skor parsial",
@@ -145,27 +131,6 @@ function renderReference(ref: unknown, index: number) {
   return null;
 }
 
-function Pill({
-  tone,
-  children,
-}: {
-  tone: "success" | "danger" | "neutral" | "info" | "warn";
-  children: React.ReactNode;
-}) {
-  const cls = {
-    success: "border-[var(--success-accent)] bg-[var(--success-tint)] text-[var(--success-accent)]",
-    danger: "border-[var(--danger-accent)] bg-[var(--danger-tint)] text-[var(--danger-accent)]",
-    warn: "border-[var(--warn-accent)] bg-[var(--warn-tint)] text-[var(--warn-accent)]",
-    info: "border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-primary)]",
-    neutral: "border-[var(--border-strong)] bg-[var(--bg-subtle)] text-[var(--ink-secondary)]",
-  }[tone];
-  return (
-    <span className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-xs font-semibold ${cls}`}>
-      {children}
-    </span>
-  );
-}
-
 function ReviewOptionRow({ item, opt }: { item: ReviewItem; opt: ReviewOption }) {
   const isTkp = item.section === "TKP";
   const selected = item.selectedOptionKey === opt.key;
@@ -173,96 +138,127 @@ function ReviewOptionRow({ item, opt }: { item: ReviewItem; opt: ReviewOption })
   const selectedCorrect = selected && isBest;
 
   let rowCls = "border-[var(--border-default)] bg-[var(--bg-surface)]";
-  if (isBest) rowCls = "border-[var(--success-accent)] bg-[var(--success-tint)]";
-  else if (selected && !isTkp) rowCls = "border-[var(--danger-accent)] bg-[var(--danger-tint)]";
-  else if (selected) rowCls = "border-[var(--warn-accent)] bg-[var(--warn-tint)]";
+  let scoreCls = "text-[var(--ink-secondary)]";
+  if (isBest) {
+    rowCls = "border-[var(--success-accent)] bg-[var(--success-tint)]";
+    scoreCls = "text-[var(--success-accent)]";
+  } else if (selected && isTkp) {
+    rowCls = "border-[var(--brand-primary)] bg-[var(--brand-tint)]";
+    scoreCls = "text-[var(--brand-primary)]";
+  } else if (selected) {
+    rowCls = "border-[var(--danger-accent)] bg-[var(--danger-tint)]";
+    scoreCls = "text-[var(--danger-accent)]";
+  }
 
   return (
-    <li className={`flex items-start gap-3 rounded-lg border-2 px-3 py-3 ${rowCls}`}>
-      <span
-        aria-hidden="true"
-        className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[var(--border-strong)] bg-white text-sm font-semibold"
-      >
-        {opt.key}
-      </span>
-      <div className="min-w-0 flex-1 space-y-2">
-        <p className="text-base leading-relaxed">
-          <span className="sr-only">Opsi {opt.key}: </span>
-          <RichMathText text={opt.text} mathFormat={item.mathFormat} />
-        </p>
-        {opt.imageAssetId && (
-          <img
-            src={`/api/assets/${encodeURIComponent(opt.imageAssetId)}`}
-            alt={opt.imageAltText ?? `Gambar opsi ${opt.key}`}
-            loading="lazy"
-            className="block h-auto max-h-48 max-w-full rounded border border-[var(--border-default)] bg-white"
-          />
-        )}
-        <div className="flex flex-wrap gap-1.5">
-          {selected && (
-            <Pill tone={isTkp ? "warn" : selectedCorrect ? "success" : "danger"}>
-              {isTkp ? "" : selectedCorrect ? "✓ " : "✗ "}
-              Jawaban Anda{isTkp ? ` · +${opt.points} poin` : ""}
-            </Pill>
+    <li
+      className={`flex flex-wrap items-start justify-between gap-3 rounded-lg border-2 px-3.5 py-3 ${rowCls}`}
+    >
+      <div className="flex min-w-0 flex-1 items-start gap-3">
+        <span
+          aria-hidden="true"
+          className={`mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md border text-sm font-semibold ${
+            selected && (isTkp || isBest || selectedCorrect)
+              ? "border-[var(--brand-primary)] bg-[var(--brand-primary)] text-white"
+              : "border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--ink-primary)]"
+          }`}
+        >
+          {opt.key}
+        </span>
+        <div className="min-w-0 flex-1 space-y-1.5">
+          <p className="text-base leading-relaxed text-[var(--ink-primary)]">
+            <span className="sr-only">Opsi {opt.key}: </span>
+            <RichMathText text={opt.text} mathFormat={item.mathFormat} />
+          </p>
+          {opt.imageAssetId && (
+            <img
+              src={`/api/assets/${encodeURIComponent(opt.imageAssetId)}`}
+              alt={opt.imageAltText ?? `Gambar opsi ${opt.key}`}
+              loading="lazy"
+              className="block h-auto max-h-48 max-w-full rounded border border-[var(--border-default)] bg-white"
+            />
           )}
-          {isBest && (
-            <Pill tone="success">✓ {isTkp ? `Poin tertinggi · +${opt.points} poin` : "Kunci Jawaban"}</Pill>
-          )}
-          {isTkp && !selected && !isBest && <Pill tone="neutral">+{opt.points} poin</Pill>}
+          <span className="flex flex-wrap items-center gap-2 text-xs font-medium">
+            {isBest && (
+              <span className="text-[var(--success-accent)]">
+                ✓ {isTkp ? "Skor Tertinggi" : "Kunci Jawaban"}
+              </span>
+            )}
+            {selected &&
+              (isTkp ? (
+                <span className="text-[var(--brand-primary)]">✓ Pilihan Anda</span>
+              ) : selectedCorrect ? (
+                <span className="text-[var(--success-accent)]">
+                  ✓ Jawaban Anda · kunci
+                </span>
+              ) : (
+                <span className="text-[var(--danger-accent)]">✗ Jawaban Anda</span>
+              ))}
+          </span>
         </div>
       </div>
+      {isTkp && (
+        <span
+          className={`shrink-0 text-sm font-semibold tabular-nums ${scoreCls}`}
+        >
+          +{opt.points} poin
+        </span>
+      )}
     </li>
   );
 }
 
-function ReviewCard({ item, number }: { item: ReviewItem; number: number }) {
+function ReviewCard({
+  item,
+  number,
+  total,
+}: {
+  item: ReviewItem;
+  number: number;
+  total: number;
+}) {
   const state = getReviewState(item);
   const isTkp = item.section === "TKP";
   const images = toStemImages(item.stemImages);
   const { explanation } = item;
   const rationales = explanation.optionRationales;
 
-  let scorePill: React.ReactNode;
-  if (isTkp) {
-    scorePill = (
-      <Pill tone={state === "benar" ? "success" : state === "kosong" ? "neutral" : "warn"}>
-        {state === "kosong" ? "– Tidak dijawab" : `${STATE_GLYPH[state]} `}
-        Skor Anda: +{item.awardedPoints} dari +{item.maxPoints} · Opsi terbaik: {item.bestOptionKey}
-      </Pill>
-    );
-  } else if (state === "kosong") {
-    scorePill = <Pill tone="neutral">– Tidak dijawab · Skor +0 · Kunci: {item.bestOptionKey}</Pill>;
-  } else {
-    scorePill = (
-      <Pill tone={state === "benar" ? "success" : "danger"}>
-        {state === "benar" ? "✓" : "✗"} Jawaban Anda: {item.selectedOptionKey} · Skor +{item.awardedPoints}
-      </Pill>
-    );
-  }
-
   return (
     <article className="space-y-5 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-4 sm:p-6">
-      <header className="space-y-2">
-        <div className="flex flex-wrap items-center gap-2">
-          <h2 className="text-lg font-semibold">
-            Soal {number} · {item.section}
-          </h2>
-          {item.subtopicLabel && (
-            <span className="rounded-full bg-[var(--bg-subtle)] px-2.5 py-0.5 text-xs font-medium text-[var(--ink-secondary)]">
-              {item.subtopicLabel}
+      <header className="space-y-1.5">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-[var(--border-default)] pb-2">
+          <h2 className="text-sm font-semibold text-[var(--ink-primary)]">
+            Soal {number}
+            <span
+              aria-hidden="true"
+              className="font-normal text-[var(--ink-secondary)]"
+            >
+              {" "}
+              dari {total}
             </span>
-          )}
-          {item.isFlagged && (
-            <Pill tone="warn">
-              <Flag className="h-3 w-3" aria-hidden="true" /> Ditandai
-            </Pill>
-          )}
+          </h2>
+          <p className="text-xs text-[var(--ink-secondary)]">
+            {item.section} · {item.subtopicLabel ?? SECTION_LABELS[item.section]}
+            {item.isFlagged && (
+              <span className="ml-2 inline-flex items-center gap-1 font-medium text-[var(--flag-accent)]">
+                <Flag className="h-3.5 w-3.5" aria-hidden="true" />
+                Ditandai
+              </span>
+            )}
+          </p>
         </div>
-        <div>{scorePill}</div>
+        <p className="text-xs text-[var(--ink-secondary)]">
+          {state === "kosong"
+            ? "Tidak dijawab"
+            : `Skor Anda: +${item.awardedPoints} dari +${item.maxPoints}`}
+          {isTkp && item.bestOptionKey ? ` · Opsi terbaik: ${item.bestOptionKey}` : ""}
+        </p>
       </header>
 
-      <div className="max-w-full overflow-x-auto text-base leading-relaxed">
-        <RichMathText text={item.stem} mathFormat={item.mathFormat} />
+      <div className="max-w-full overflow-x-auto">
+        <div className="max-w-[68ch] text-base leading-relaxed text-[var(--ink-primary)]">
+          <RichMathText text={item.stem} mathFormat={item.mathFormat} />
+        </div>
       </div>
       {images.length > 0 && (
         <div className="space-y-3">
@@ -272,7 +268,7 @@ function ReviewCard({ item, number }: { item: ReviewItem; number: number }) {
         </div>
       )}
 
-      <ul aria-label={`Pilihan jawaban soal ${number}`} className="space-y-2">
+      <ul aria-label={`Pilihan jawaban soal ${number}`} className="space-y-2.5">
         {item.options.map((opt) => (
           <ReviewOptionRow key={opt.key} item={item} opt={opt} />
         ))}
@@ -280,11 +276,13 @@ function ReviewCard({ item, number }: { item: ReviewItem; number: number }) {
 
       <section
         aria-label="Pembahasan"
-        className="space-y-3 rounded-lg border border-[var(--border-default)] bg-[var(--bg-subtle)] p-4"
+        className="space-y-3 rounded-lg border-l-[3px] border-l-[var(--brand-primary)] bg-[var(--bg-subtle)] p-4"
       >
-        <h3 className="text-sm font-semibold text-[var(--brand-primary)]">Pembahasan</h3>
+        <h3 className="font-editorial text-base font-bold text-[var(--brand-navy)]">
+          Pembahasan
+        </h3>
         {explanation.summary && (
-          <p className="text-base font-medium leading-relaxed">
+          <p className="text-base font-medium leading-relaxed text-[var(--ink-primary)]">
             <RichMathText text={explanation.summary} mathFormat={item.mathFormat} />
           </p>
         )}
@@ -295,17 +293,17 @@ function ReviewCard({ item, number }: { item: ReviewItem; number: number }) {
         )}
         {rationales && Object.keys(rationales).length > 0 && (
           <div>
-            <h4 className="mb-1 text-xs font-semibold uppercase tracking-wide text-[var(--ink-secondary)]">
-              Rincian tiap opsi
+            <h4 className="mb-1 text-xs font-semibold text-[var(--ink-secondary)]">
+              Analisis opsi
             </h4>
-            <dl className="divide-y divide-[var(--border-default)] rounded-md border border-[var(--border-default)] bg-white">
+            <dl className="divide-y divide-[var(--border-default)] rounded-md border border-[var(--border-default)] bg-[var(--bg-surface)]">
               {item.options.map((opt) =>
                 rationales[opt.key] ? (
                   <div key={opt.key} className="flex gap-3 px-3 py-2 text-sm">
                     <dt className="w-16 shrink-0 font-semibold">
                       {opt.key}
                       {isTkp && (
-                        <span className="block text-xs font-normal text-[var(--ink-secondary)]">
+                        <span className="block text-xs font-normal tabular-nums text-[var(--ink-secondary)]">
                           +{opt.points} poin
                         </span>
                       )}
@@ -321,7 +319,7 @@ function ReviewCard({ item, number }: { item: ReviewItem; number: number }) {
         )}
         {explanation.references.length > 0 && (
           <div>
-            <h4 className="mb-1 text-xs font-semibold uppercase tracking-wide text-[var(--ink-secondary)]">
+            <h4 className="mb-1 text-xs font-semibold text-[var(--ink-secondary)]">
               Referensi
             </h4>
             <ul className="list-disc space-y-0.5 pl-5 text-sm text-[var(--ink-secondary)]">
@@ -351,14 +349,13 @@ function ReviewNavigatorList({
         {entries.map(({ item, number }) => {
           const state = getReviewState(item);
           const active = item.questionId === activeId;
-          const tone =
-            state === "benar"
-              ? "border-[var(--success-accent)] bg-[var(--success-tint)] text-[var(--success-accent)]"
-              : state === "salah"
-                ? "border-[var(--danger-accent)] bg-[var(--danger-tint)] text-[var(--danger-accent)]"
-                : state === "parsial"
-                  ? "border-[var(--warn-accent)] bg-[var(--warn-tint)] text-[var(--warn-accent)]"
-                  : "border-[var(--border-default)] bg-[var(--bg-subtle)] text-[var(--ink-secondary)]";
+          const tone = active
+            ? "border-2 border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-navy)] font-semibold"
+            : state === "kosong"
+              ? "border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]"
+              : item.isFlagged
+                ? "border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[var(--flag-accent)]"
+                : "border-[var(--success-accent)] bg-[var(--success-tint)] text-[var(--ink-primary)]";
           return (
             <li key={item.questionId}>
               <button
@@ -366,14 +363,22 @@ function ReviewNavigatorList({
                 onClick={() => onSelect(item.questionId)}
                 aria-current={active ? "step" : undefined}
                 aria-label={`Soal ${number}, ${item.section}, ${STATE_LABEL[state]}${item.isFlagged ? ", ditandai" : ""}`}
-                className={`relative flex w-full items-center justify-center rounded-md border text-sm font-semibold tabular-nums ${touch ? "h-11" : "h-10"} ${tone} ${active ? "ring-2 ring-[var(--brand-primary)] ring-offset-2" : ""}`}
+                className={`relative flex w-full items-center justify-center rounded-md text-sm tabular-nums ${touch ? "h-11" : "h-10"} ${tone}`}
               >
                 <span aria-hidden="true">{number}</span>
-                <span aria-hidden="true" className="absolute bottom-0 left-0.5 text-[10px] leading-none">
-                  {STATE_GLYPH[state]}
-                </span>
+                {state !== "kosong" && !active && (
+                  <span
+                    aria-hidden="true"
+                    className="absolute bottom-0 left-0.5 text-[10px] leading-none"
+                  >
+                    ✓
+                  </span>
+                )}
                 {item.isFlagged && (
-                  <span aria-hidden="true" className="absolute right-0.5 top-0 text-[10px] leading-none">
+                  <span
+                    aria-hidden="true"
+                    className="absolute right-0.5 top-0 text-[10px] leading-none"
+                  >
                     ⚑
                   </span>
                 )}
@@ -382,12 +387,42 @@ function ReviewNavigatorList({
           );
         })}
       </ul>
-      <ul aria-label="Keterangan" className="space-y-0.5 text-xs text-[var(--ink-secondary)]">
-        <li>✓ Benar / skor maksimal</li>
-        <li>• Skor parsial TKP</li>
-        <li>✗ Salah</li>
-        <li>– Kosong</li>
-        <li>⚑ Ditandai</li>
+      <ul
+        aria-label="Keterangan"
+        className="grid grid-cols-2 gap-1 text-xs text-[var(--ink-secondary)]"
+      >
+        <li className="flex items-center gap-1.5">
+          <span
+            aria-hidden="true"
+            className="inline-flex h-3.5 w-3.5 items-center justify-center rounded-[3px] border border-[var(--success-accent)] bg-[var(--success-tint)] text-[8px] text-[var(--success-accent)]"
+          >
+            ✓
+          </span>
+          Sudah dijawab
+        </li>
+        <li className="flex items-center gap-1.5">
+          <span
+            aria-hidden="true"
+            className="inline-flex h-3.5 w-3.5 items-center justify-center rounded-[3px] border border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[8px] text-[var(--flag-accent)]"
+          >
+            ⚑
+          </span>
+          Ditandai
+        </li>
+        <li className="flex items-center gap-1.5">
+          <span
+            aria-hidden="true"
+            className="inline-flex h-3.5 w-3.5 rounded-[3px] border-2 border-[var(--brand-primary)] bg-[var(--brand-tint)]"
+          />
+          Sedang dibuka
+        </li>
+        <li className="flex items-center gap-1.5">
+          <span
+            aria-hidden="true"
+            className="inline-flex h-3.5 w-3.5 rounded-[3px] border border-[var(--border-default)] bg-[var(--bg-surface)]"
+          />
+          Belum dijawab
+        </li>
       </ul>
     </div>
   );
@@ -475,89 +510,115 @@ export default function ReviewPage({ loaderData }: Route.ComponentProps) {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const chip = (selected: boolean) =>
-    `min-h-9 rounded-full border px-3 text-xs font-medium ${
-      selected
-        ? "border-[var(--brand-primary)] bg-[var(--brand-primary)] text-white"
-        : "border-[var(--border-default)] bg-white text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)]"
-    }`;
   const navBtn =
-    "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 text-sm font-medium hover:bg-[var(--bg-subtle)] disabled:cursor-not-allowed disabled:opacity-50";
+    "inline-flex min-h-11 items-center justify-center rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 text-sm font-medium text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] disabled:cursor-not-allowed disabled:opacity-50";
 
   return (
     <div className="min-h-screen bg-[var(--bg-canvas)] text-[var(--ink-primary)]">
-      <header className="sticky top-0 z-30 border-b border-[var(--border-default)] bg-[var(--bg-surface)]">
-        <div className="mx-auto flex min-h-14 max-w-6xl flex-wrap items-center justify-between gap-2 px-3 py-2 sm:px-6">
-          <div className="flex min-w-0 items-center gap-3">
+      <header className="sticky top-0 z-30 bg-[var(--brand-navy)] text-white">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-3 py-3 sm:px-6">
+          <div className="flex min-w-0 flex-wrap items-center gap-5">
+            <h1 className="sr-only">
+              Pembahasan · {review.packageTitle}
+            </h1>
+            <span className="font-editorial text-lg font-bold">TryoutCPNS</span>
+            <Link
+              to="/paket"
+              className="text-sm font-medium text-[var(--brand-navy-ink)] hover:text-white"
+            >
+              Daftar Paket
+            </Link>
+            <Link
+              to="/riwayat"
+              aria-current="page"
+              className="border-b-2 border-[var(--accent-coral)] pb-0.5 text-sm font-semibold text-white"
+            >
+              Riwayat
+            </Link>
+          </div>
+          <div className="flex items-center gap-2">
             <Link
               to={`/riwayat/${summary.attemptId}/hasil`}
-              className="inline-flex min-h-10 items-center gap-1.5 text-sm font-medium text-[var(--ink-secondary)] hover:text-[var(--brand-primary)]"
+              className="inline-flex min-h-10 items-center rounded-lg border border-[var(--brand-navy-chip-border)] bg-[var(--brand-navy-chip)] px-3 text-sm font-medium text-[var(--brand-navy-ink)] hover:text-white"
             >
-              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               Kembali ke Hasil
             </Link>
-            <div className="min-w-0">
-              <h1 className="truncate text-sm font-semibold">
-                Pembahasan · {review.packageTitle}
-              </h1>
-              <p className="text-xs text-[var(--ink-secondary)]">
-                {formatWibDate(review.completedAt)}
-              </p>
-            </div>
+            <a
+              href={`/api/results/${encodeURIComponent(summary.attemptId)}/pdf`}
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-[var(--brand-navy-chip-border)] bg-[var(--brand-navy-chip)] px-3 text-sm font-medium text-[var(--brand-navy-ink)] hover:text-white"
+            >
+              <Download className="h-4 w-4" aria-hidden="true" />
+              Unduh PDF
+            </a>
           </div>
-          <a
-            href={`/api/results/${encodeURIComponent(summary.attemptId)}/pdf`}
-            className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-white px-3 text-sm font-medium hover:bg-[var(--bg-subtle)]"
-          >
-            <Download className="h-4 w-4" aria-hidden="true" />
-            Unduh PDF
-          </a>
         </div>
       </header>
 
-      <div className="mx-auto max-w-6xl space-y-4 px-3 py-4 sm:px-6">
-        <section aria-label="Filter pembahasan" className="space-y-2">
-          <div role="group" aria-label="Filter status" className="flex flex-wrap items-center gap-1.5">
-            <span className="mr-1 text-xs font-medium text-[var(--ink-secondary)]">Status:</span>
-            {STATUS_FILTERS.map((f) => (
-              <button
-                key={f.value}
-                type="button"
-                aria-pressed={status === f.value}
-                onClick={() => setFilter("status", f.value)}
-                className={chip(status === f.value)}
-              >
-                {f.label}
-              </button>
-            ))}
-          </div>
-          <div role="group" aria-label="Filter bagian" className="flex flex-wrap items-center gap-1.5">
-            <span className="mr-1 text-xs font-medium text-[var(--ink-secondary)]">Bagian:</span>
+      <div className="border-b border-[var(--border-default)] bg-[var(--bg-surface)]">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-3 py-2 sm:px-6">
+          <div
+            role="group"
+            aria-label="Filter bagian"
+            className="flex gap-5"
+          >
             {SECTION_FILTERS.map((f) => (
               <button
                 key={f.value}
                 type="button"
                 aria-pressed={bagian === f.value}
                 onClick={() => setFilter("bagian", f.value)}
-                className={chip(bagian === f.value)}
                 title={f.value === "semua" ? undefined : SECTION_LABELS[f.value]}
+                className={`-mb-px border-b-2 pb-2 text-sm font-semibold ${
+                  bagian === f.value
+                    ? "border-[var(--brand-primary)] text-[var(--brand-primary)]"
+                    : "border-transparent text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
+                }`}
+              >
+                {f.label}
+              </button>
+            ))}
+          </div>
+          <div
+            role="group"
+            aria-label="Filter status"
+            className="flex flex-wrap items-center gap-1.5"
+          >
+            {STATUS_FILTERS.map((f) => (
+              <button
+                key={f.value}
+                type="button"
+                aria-pressed={status === f.value}
+                onClick={() => setFilter("status", f.value)}
+                className={`min-h-9 rounded-md border px-2.5 text-xs font-medium ${
+                  status === f.value
+                    ? "border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-primary)]"
+                    : "border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)]"
+                }`}
               >
                 {f.label}
               </button>
             ))}
           </div>
           <p role="status" className="text-xs text-[var(--ink-secondary)]">
-            Menampilkan {filtered.length} dari {review.items.length} soal.
+            Menampilkan {filtered.length} dari {review.items.length} soal ·{" "}
+            {formatWibDate(review.completedAt)}
           </p>
-        </section>
+        </div>
+      </div>
 
+      <div className="mx-auto max-w-6xl px-3 py-4 sm:px-6">
         <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-6">
           <main className="min-w-0 space-y-4">
             <div ref={headingRef} tabIndex={-1} className="focus:outline-none" />
             {active ? (
-              <ReviewCard key={active.item.questionId} item={active.item} number={active.number} />
+              <ReviewCard
+                key={active.item.questionId}
+                item={active.item}
+                number={active.number}
+                total={review.items.length}
+              />
             ) : (
-              <p className="rounded-xl border border-[var(--border-default)] bg-white p-6 text-center text-sm text-[var(--ink-secondary)]">
+              <p className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-6 text-center text-sm text-[var(--ink-secondary)]">
                 Tidak ada soal yang cocok dengan filter ini.
               </p>
             )}
@@ -569,26 +630,27 @@ export default function ReviewPage({ loaderData }: Route.ComponentProps) {
                 disabled={activeIndex <= 0}
                 className={navBtn}
               >
-                <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                 Soal sebelumnya
               </button>
               <Dialog.Root open={sheetOpen} onOpenChange={setSheetOpen}>
                 <Dialog.Trigger asChild>
                   <button type="button" className={`${navBtn} lg:hidden`}>
                     <LayoutGrid className="h-4 w-4" aria-hidden="true" />
-                    Daftar
+                    <span className="sr-only">Buka daftar soal</span>
                   </button>
                 </Dialog.Trigger>
                 <Dialog.Portal>
                   <Dialog.Overlay className="fixed inset-0 z-40 bg-black/40" />
                   <Dialog.Content className="fixed inset-x-0 bottom-0 z-50 flex h-[75vh] flex-col rounded-t-2xl border-t border-[var(--border-default)] bg-[var(--bg-surface)] p-4 shadow-xl focus:outline-none">
                     <div className="mb-3 flex items-center justify-between">
-                      <Dialog.Title className="text-base font-semibold">Daftar Soal</Dialog.Title>
+                      <Dialog.Title className="text-base font-semibold">
+                        Navigasi Soal
+                      </Dialog.Title>
                       <Dialog.Close asChild>
                         <button
                           type="button"
-                          aria-label="Tutup daftar soal"
-                          className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[var(--border-default)]"
+                          aria-label="Tutup navigasi soal"
+                          className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[var(--border-strong)]"
                         >
                           <X className="h-4 w-4" aria-hidden="true" />
                         </button>
@@ -615,20 +677,30 @@ export default function ReviewPage({ loaderData }: Route.ComponentProps) {
                 type="button"
                 onClick={() => goTo(activeIndex + 1)}
                 disabled={activeIndex >= filtered.length - 1}
-                className={navBtn}
+                className="inline-flex min-h-11 items-center justify-center rounded-lg bg-[var(--brand-primary)] px-4 text-sm font-semibold text-white hover:bg-[var(--brand-hover)] disabled:cursor-not-allowed disabled:opacity-50"
               >
                 Soal berikutnya
-                <ChevronRight className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
           </main>
 
-          <aside className="hidden lg:sticky lg:top-[88px] lg:block lg:self-start">
+          <aside className="hidden lg:sticky lg:top-4 lg:block lg:self-start">
             <section
               aria-label="Daftar soal"
               className="rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-4"
             >
-              <h2 className="mb-3 text-sm font-semibold">Daftar Soal</h2>
+              <div
+                aria-hidden="true"
+                className="mb-3 h-[3px] w-7 bg-[var(--accent-terracotta)]"
+              />
+              <h2 className="mb-3 font-editorial text-base font-bold text-[var(--brand-navy)]">
+                Navigator pembahasan
+              </h2>
+              <p className="mb-3 text-xs text-[var(--ink-secondary)]">
+                {filtered.length > 0
+                  ? `${filtered[0].item.section}, soal ${filtered[0].number} sampai ${filtered[filtered.length - 1].number}`
+                  : "Tidak ada soal pada filter ini."}
+              </p>
               <ReviewNavigatorList
                 entries={filtered}
                 activeId={activeKey}
