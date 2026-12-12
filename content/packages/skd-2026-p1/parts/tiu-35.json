@@ -1,7 +1,7 @@
 [
   {
     "id": "skd-2026-p1-q031",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 31,
     "section": "TIU",
     "topicCode": "tiu_verbal_silogisme",
@@ -32,20 +32,20 @@
       },
       {
         "key": "D",
-        "text": "Sebagian peserta pelatihan etika pelayanan publik bukan pegawai Kantor Kecamatan Sukamaju.",
+        "text": "Tidak ada pegawai Kantor Kecamatan Sukamaju yang mengikuti pelatihan etika pelayanan publik.",
         "image": null,
         "points": 0
       },
       {
         "key": "E",
-        "text": "Tidak ada pegawai Kantor Kecamatan Sukamaju yang mengikuti pelatihan etika pelayanan publik.",
+        "text": "Sebagian peserta pelatihan etika pelayanan publik bukan pegawai Kantor Kecamatan Sukamaju.",
         "image": null,
         "points": 0
       }
     ],
     "explanation": {
       "summary": "Sebagian pegawai di Kantor Kecamatan Sukamaju wajib mengikuti pelatihan etika pelayanan publik.",
-      "rationale": "Premis 1: Semua A (ASN unit layanan terpadu) → B (wajib pelatihan). Premis 2: Sebagian P (pegawai Sukamaju) → A. Berdasarkan silogisme kategoris (Darii), sebagian P termasuk dalam A sehingga pasti memenuhi B: sebagian pegawai Kantor Kecamatan Sukamaju wajib mengikuti pelatihan etika pelayanan publik.",
+      "rationale": "Premis 1: semua ASN yang bertugas di unit layanan terpadu (A) wajib mengikuti pelatihan etika pelayanan publik (B). Premis 2 menyatakan keberadaan: ada pegawai Kantor Kecamatan Sukamaju yang termasuk A, sehingga irisan keduanya tidak kosong dan setiap anggotanya memenuhi B. Jadi sebagian pegawai di Kantor Kecamatan Sukamaju wajib mengikuti pelatihan etika pelayanan publik.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -70,15 +70,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "e9a14c193a9be260e6a713e7e79c56de8cd5a0291f0fb7aa67ff021f0c00f3a5",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q032",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 32,
     "section": "TIU",
     "topicCode": "tiu_verbal_silogisme",
@@ -91,31 +91,31 @@
     "options": [
       {
         "key": "A",
-        "text": "Sistem pengadaan elektronik mengalami gangguan jaringan, tetapi verifikasi tetap berjalan.",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "B",
-        "text": "Proses verifikasi dokumen penawaran ditunda karena faktor selain jaringan.",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "C",
         "text": "Hari ini pengumuman pemenang lelang dipercepat dari jadwal semula.",
         "image": null,
         "points": 0
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Sistem pengadaan elektronik mengalami gangguan jaringan, tetapi verifikasi tetap berjalan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
         "text": "Sistem pengadaan elektronik tidak mengalami gangguan jaringan.",
         "image": null,
         "points": 5
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Jika jaringan lancar, maka pemenang lelang pasti langsung diumumkan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Proses verifikasi dokumen penawaran ditunda karena faktor selain jaringan.",
         "image": null,
         "points": 0
       }
@@ -147,15 +147,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "013f0530770617a5236bd7e4180ca3e799f02f847f41a23c3e8a071fe7c2fc87",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q033",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 33,
     "section": "TIU",
     "topicCode": "tiu_verbal_silogisme",
@@ -163,43 +163,43 @@
     "difficulty": "sedang",
     "mathFormat": "plain",
     "stimulusGroupId": null,
-    "stem": "Semua laporan keuangan instansi daerah yang mendapat opini Wajar Tanpa Pengecualian telah diaudit secara independen dan disusun sesuai standar akuntansi pemerintahan. Laporan Keuangan Dinas Perhubungan Kabupaten X belum disusun sesuai standar akuntansi pemerintahan. Simpulan yang tepat adalah ...",
+    "stem": "Semua laporan keuangan instansi daerah yang mendapat opini Wajar Tanpa Pengecualian telah diaudit secara independen dan disusun sesuai standar akuntansi pemerintahan. Laporan Keuangan Pemerintah Kabupaten X belum disusun sesuai standar akuntansi pemerintahan. Simpulan yang tepat adalah ...",
     "stemImages": [],
     "options": [
       {
         "key": "A",
-        "text": "Laporan Keuangan Dinas Perhubungan Kabupaten X belum diaudit secara independen.",
+        "text": "Jika telah diaudit secara independen, Laporan Keuangan Pemerintah Kabupaten X pasti mendapat opini Wajar Tanpa Pengecualian.",
         "image": null,
         "points": 0
       },
       {
         "key": "B",
-        "text": "Laporan Keuangan Dinas Perhubungan Kabupaten X tidak mendapat opini Wajar Tanpa Pengecualian.",
+        "text": "Laporan Keuangan Pemerintah Kabupaten X tidak mendapat opini Wajar Tanpa Pengecualian.",
         "image": null,
         "points": 5
       },
       {
         "key": "C",
-        "text": "Sebagian laporan keuangan Dinas Perhubungan Kabupaten X mendapat opini Wajar Tanpa Pengecualian.",
+        "text": "Sebagian laporan keuangan Pemerintah Kabupaten X mendapat opini Wajar Tanpa Pengecualian.",
         "image": null,
         "points": 0
       },
       {
         "key": "D",
-        "text": "Jika telah diaudit secara independen, Laporan Keuangan Dinas Perhubungan Kabupaten X pasti mendapat opini Wajar Tanpa Pengecualian.",
+        "text": "Tidak dapat ditarik simpulan mengenai opini audit Laporan Keuangan Pemerintah Kabupaten X.",
         "image": null,
         "points": 0
       },
       {
         "key": "E",
-        "text": "Tidak dapat ditarik simpulan mengenai opini audit Laporan Keuangan Dinas Perhubungan Kabupaten X.",
+        "text": "Laporan Keuangan Pemerintah Kabupaten X belum diaudit secara independen.",
         "image": null,
         "points": 0
       }
     ],
     "explanation": {
-      "summary": "Laporan Keuangan Dinas Perhubungan Kabupaten X tidak mendapat opini Wajar Tanpa Pengecualian.",
-      "rationale": "Premis 1 berbentuk implikasi: WTP → (Diaudit independen ∧ Sesuai SAP). Karena komponen kedua (Sesuai SAP) bernilai salah untuk Dinas Perhubungan Kabupaten X, maka konjungsi (Diaudit independen ∧ Sesuai SAP) bernilai salah. Dengan modus tollens, Laporan Keuangan Dinas Perhubungan Kabupaten X tidak mendapat opini Wajar Tanpa Pengecualian.",
+      "summary": "Laporan Keuangan Pemerintah Kabupaten X tidak mendapat opini Wajar Tanpa Pengecualian.",
+      "rationale": "Premis 1 berbentuk implikasi: WTP → (Diaudit independen ∧ Sesuai SAP). Karena komponen kedua (Sesuai SAP) bernilai salah untuk Pemerintah Kabupaten X, maka konjungsi (Diaudit independen ∧ Sesuai SAP) bernilai salah. Dengan modus tollens, Laporan Keuangan Pemerintah Kabupaten X tidak mendapat opini Wajar Tanpa Pengecualian.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -224,15 +224,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "186277cb25d8dc8dae18b875c9d7a5f4cd3a1f64a4fe699c5923855ebac86a58",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "6d9d4247f70cf16ba97394a7f96f7a388c3035d0df629b0d99c9205b87677f0a",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q034",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 34,
     "section": "TIU",
     "topicCode": "tiu_verbal_silogisme",
@@ -240,24 +240,24 @@
     "difficulty": "sulit",
     "mathFormat": "plain",
     "stimulusGroupId": null,
-    "stem": "Setiap pegawai yang lulus uji kompetensi teknis berhak mengikuti seleksi lanjutan atau menerima sertifikat keahlian. Raka adalah pegawai yang lulus uji kompetensi teknis, tetapi ia tidak menerima sertifikat keahlian. Simpulan yang paling tepat adalah ...",
+    "stem": "Bagi setiap pegawai yang lulus uji kompetensi teknis, sedikitnya satu pernyataan berikut benar. Pegawai itu berhak mengikuti seleksi lanjutan atau pegawai itu sudah menerima sertifikat keahlian. Raka lulus uji kompetensi teknis dan belum menerima sertifikat tersebut. Simpulan yang paling tepat adalah ...",
     "stemImages": [],
     "options": [
       {
         "key": "A",
-        "text": "Raka tidak memenuhi syarat untuk mengikuti seleksi lanjutan.",
+        "text": "Sebagian pegawai yang tidak menerima sertifikat keahlian tidak lulus uji kompetensi teknis.",
         "image": null,
         "points": 0
       },
       {
         "key": "B",
-        "text": "Raka menerima sertifikat keahlian setelah mengikuti seleksi lanjutan.",
+        "text": "Raka berhak mengikuti seleksi lanjutan.",
         "image": null,
-        "points": 0
+        "points": 5
       },
       {
         "key": "C",
-        "text": "Sebagian pegawai yang tidak menerima sertifikat keahlian tidak lulus uji kompetensi teknis.",
+        "text": "Raka menerima sertifikat keahlian setelah mengikuti seleksi lanjutan.",
         "image": null,
         "points": 0
       },
@@ -269,14 +269,14 @@
       },
       {
         "key": "E",
-        "text": "Raka berhak mengikuti seleksi lanjutan.",
+        "text": "Raka tidak memenuhi syarat untuk mengikuti seleksi lanjutan.",
         "image": null,
-        "points": 5
+        "points": 0
       }
     ],
     "explanation": {
       "summary": "Raka berhak mengikuti seleksi lanjutan.",
-      "rationale": "Karena Raka lulus uji kompetensi teknis, berlaku disjungsi: (Raka berhak mengikuti seleksi lanjutan) ∨ (Raka menerima sertifikat keahlian). Diketahui Raka tidak menerima sertifikat keahlian (negasi dari disjung pertama/kedua). Dengan silogisme disjungtif, Raka pasti berhak mengikuti seleksi lanjutan.",
+      "rationale": "Premis pertama berbentuk disjungsi inklusif: bagi setiap pegawai yang lulus uji kompetensi teknis, sedikitnya satu dari dua pernyataan benar, yaitu ia berhak mengikuti seleksi lanjutan atau ia sudah menerima sertifikat keahlian. Diketahui Raka lulus uji kompetensi teknis dan belum menerima sertifikat keahlian, yaitu negasi alternatif kedua, sehingga alternatif itu bernilai salah. Karena sedikitnya satu alternatif harus benar, alternatif pertama pasti benar: Raka berhak mengikuti seleksi lanjutan.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -301,15 +301,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "d20c3c39c0c598b5a3e9d513979ec8be3a0c3d28fd9f0b4ba1c97edd68881eeb",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "19c1979c24b509a782f40b9f4a8c5b576efc7b750c3c540b0502b2b7f9e82a51",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q035",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 35,
     "section": "TIU",
     "topicCode": "tiu_verbal_induktif",
@@ -317,14 +317,14 @@
     "difficulty": "mudah",
     "mathFormat": "plain",
     "stimulusGroupId": null,
-    "stem": "Selama enam bulan terakhir, Dinas Kependudukan mencatat bahwa penerapan antrean daring di Kecamatan A memangkas waktu tunggu rata-rata dari 52 menit menjadi 18 menit. Di Kecamatan B, waktu tunggu turun dari 47 menit menjadi 16 menit, dan di Kecamatan C turun dari 60 menit menjadi 21 menit setelah sistem yang sama diterapkan. Simpulan induktif yang paling didukung oleh data tersebut adalah ...",
+    "stem": "Selama enam bulan terakhir, Dinas Kependudukan mencatat bahwa setelah penerapan antrean daring di Kecamatan A, waktu tunggu rata-rata turun dari 52 menit menjadi 18 menit. Di Kecamatan B, waktu tunggu turun dari 47 menit menjadi 16 menit, dan di Kecamatan C turun dari 60 menit menjadi 21 menit setelah sistem yang sama diterapkan. Simpulan induktif yang paling didukung oleh data tersebut adalah ...",
     "stemImages": [],
     "options": [
       {
         "key": "A",
-        "text": "Antrean daring menghapus seluruh keluhan warga terkait layanan kependudukan.",
+        "text": "Di kecamatan serupa, antrean daring cenderung diikuti waktu tunggu yang lebih singkat.",
         "image": null,
-        "points": 0
+        "points": 5
       },
       {
         "key": "B",
@@ -334,9 +334,9 @@
       },
       {
         "key": "C",
-        "text": "Penerapan sistem antrean daring cenderung efektif menurunkan waktu tunggu layanan kependudukan di tingkat kecamatan.",
+        "text": "Penurunan waktu tunggu di ketiga kecamatan disebabkan oleh penambahan jumlah petugas loket.",
         "image": null,
-        "points": 5
+        "points": 0
       },
       {
         "key": "D",
@@ -346,14 +346,14 @@
       },
       {
         "key": "E",
-        "text": "Setiap dinas di seluruh Indonesia wajib mengganti loket fisik dengan aplikasi daring.",
+        "text": "Setiap dinas di Indonesia perlu mengganti loket fisik dengan aplikasi daring.",
         "image": null,
         "points": 0
       }
     ],
     "explanation": {
-      "summary": "Penerapan sistem antrean daring cenderung efektif menurunkan waktu tunggu layanan kependudukan di tingkat kecamatan.",
-      "rationale": "Penalaran induktif menarik generalisasi yang paling kuat didukung pola data empiris. Pada ketiga kecamatan (A, B, C), penerapan antrean daring secara konsisten menurunkan waktu tunggu lebih dari setengahnya. Pilihan A, D, dan E terlalu ekstrem (overgeneralization), sedangkan B tidak didukung informasi jaringan.",
+      "summary": "Di kecamatan serupa, antrean daring cenderung diikuti waktu tunggu yang lebih singkat.",
+      "rationale": "Data menunjukkan pola yang konsisten: pada tiga kecamatan, waktu tunggu tercatat turun setelah antrean daring diterapkan, yaitu 52 menjadi 18 menit, 47 menjadi 16 menit, dan 60 menjadi 21 menit. Karena pengamatan hanya mencakup tiga kecamatan dan tidak ada data awal pada variabel lain, simpulan yang paling mungkin bersifat terbatas: di kecamatan serupa, antrean daring cenderung diikuti waktu tunggu yang lebih singkat. Batasnya jelas, yaitu data hanya berlaku pada kecamatan dengan layanan kependudukan serupa, dan penurunan itu belum dapat dipisahkan dari faktor lain. Pengecoh C mengaitkan penurunan dengan variabel yang tidak diukur (jumlah petugas loket), B menyimpulkan mutu jaringan yang tidak pernah dilaporkan, D memperluas simpulan ke kebutuhan loket tatap muka, dan E menggeneralisasi ke lingkup nasional tanpa dasar.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -378,15 +378,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "d6033055253a4811c9969521526e3511a5d53f999a54ad0c9b7302509168ab68",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "41ea9ee8d625e697c78e9a6f77fec0a12f4e549e6a7863655487cac7be280369",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q036",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 36,
     "section": "TIU",
     "topicCode": "tiu_verbal_induktif",
@@ -399,13 +399,13 @@
     "options": [
       {
         "key": "A",
-        "text": "Keandalan waktu tempuh melalui jalur khusus lebih berpengaruh menarik minat penumpang dibandingkan sekadar subsidi tarif.",
+        "text": "Jumlah penumpang pada koridor tanpa jalur khusus akan turun menjadi nol dalam setahun.",
         "image": null,
-        "points": 5
+        "points": 0
       },
       {
         "key": "B",
-        "text": "Subsidi tarif selalu menyebabkan ketepatan waktu bus kota menurun drastis.",
+        "text": "Subsidi tarif menyebabkan ketepatan waktu bus kota menurun.",
         "image": null,
         "points": 0
       },
@@ -417,20 +417,20 @@
       },
       {
         "key": "D",
-        "text": "Penghapusan seluruh subsidi tarif akan otomatis meningkatkan ketepatan waktu menjadi 91%.",
+        "text": "Pada koridor serupa, kedatangan yang lebih tepat waktu cenderung disertai pertumbuhan penumpang lebih tinggi.",
         "image": null,
-        "points": 0
+        "points": 5
       },
       {
         "key": "E",
-        "text": "Jumlah penumpang pada koridor tanpa jalur khusus pasti akan turun menjadi nol dalam setahun.",
+        "text": "Penghapusan subsidi tarif akan meningkatkan ketepatan waktu menjadi 91%.",
         "image": null,
         "points": 0
       }
     ],
     "explanation": {
-      "summary": "Keandalan waktu tempuh melalui jalur khusus lebih berpengaruh menarik minat penumpang dibandingkan sekadar subsidi tarif.",
-      "rationale": "Perbandingan dua kondisi menunjukkan bahwa koridor dengan jalur khusus (ketepatan waktu 91%) mengalami kenaikan penumpang 24%, sedangkan koridor bersubsidi penuh tanpa jalur khusus (ketepatan waktu 58%) stagnan. Secara induktif, hal ini mendukung bahwa keandalan waktu tempuh lebih mendorong peningkatan penumpang daripada subsidi tarif semata.",
+      "summary": "Pada koridor serupa, kedatangan yang lebih tepat waktu cenderung disertai pertumbuhan penumpang lebih tinggi.",
+      "rationale": "Pengamatan membandingkan dua kelompok koridor. Koridor dengan jalur khusus dan halte terintegrasi mencatat ketepatan waktu 91% dan jumlah penumpang naik 24%, sedangkan koridor tanpa jalur khusus meskipun tarifnya disubsidi penuh hanya mencatat ketepatan waktu 58% dan jumlah penumpang stagnan. Pola ini mendukung simpulan terbatas bahwa pada koridor serupa, kedatangan yang lebih tepat waktu cenderung disertai pertumbuhan penumpang lebih tinggi. Batasnya, kedua kelompok berbeda pada beberapa faktor sekaligus karena jalur khusus dan halte terintegrasi berubah bersama, dan besaran subsidi pada kelompok pertama tidak diketahui, sehingga pengaruh relatif tiap faktor tidak dapat diurutkan dan hubungan sebab-akibat tidak dapat dipastikan. Pengecoh B dan E keliru membaca variabel karena memperlakukan subsidi sebagai penyebab ketepatan waktu, sedangkan C dan A memperluas simpulan ke populasi dan selang waktu yang tidak diamati.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -455,15 +455,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "647c23441909c61e82804033b2a32f20972d9536b3e269876fb85b2dba452647",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q037",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 37,
     "section": "TIU",
     "topicCode": "tiu_verbal_induktif",
@@ -476,38 +476,38 @@
     "options": [
       {
         "key": "A",
-        "text": "Modul PDF sama sekali tidak memiliki manfaat dalam literasi digital aparatur.",
+        "text": "Modul PDF tidak memiliki manfaat dalam literasi digital aparatur.",
         "image": null,
         "points": 0
       },
       {
         "key": "B",
-        "text": "Seminar satu kali pasti gagal apabila diselenggarakan secara daring.",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "C",
         "text": "Pelatihan keamanan siber tidak perlu diberikan kepada pegawai yang sudah memahami modul PDF.",
         "image": null,
         "points": 0
       },
       {
-        "key": "D",
-        "text": "Metode pelatihan berbasis praktik berkala dengan umpan balik langsung paling efektif menekan kerentanan terhadap phishing.",
+        "key": "C",
+        "text": "Dalam uji serupa, praktik berkala dengan umpan balik berpotensi berkaitan dengan tingkat klik yang lebih rendah.",
         "image": null,
         "points": 5
       },
       {
+        "key": "D",
+        "text": "Tingkat klik tautan phishing sebesar 6% membuktikan sistem instansi ketiga kebal terhadap serangan siber.",
+        "image": null,
+        "points": 0
+      },
+      {
         "key": "E",
-        "text": "Tingkat klik tautan phishing sebesar 6% membuktikan sistem instansi ketiga kebal dari semua serangan siber.",
+        "text": "Seminar satu kali gagal apabila diselenggarakan secara daring.",
         "image": null,
         "points": 0
       }
     ],
     "explanation": {
-      "summary": "Metode pelatihan berbasis praktik berkala dengan umpan balik langsung paling efektif menekan kerentanan terhadap phishing.",
-      "rationale": "Data menunjukkan penurunan bertahap kerentanan phishing dari metode pasif (modul PDF: 34%), ceramah satu kali (seminar: 27%), hingga praktik berkala dengan umpan balik langsung (6%). Simpulan induktif yang proporsional adalah metode praktik berkala dengan umpan balik paling efektif menurunkan kerentanan tersebut.",
+      "summary": "Dalam uji serupa, praktik berkala dengan umpan balik berpotensi berkaitan dengan tingkat klik yang lebih rendah.",
+      "rationale": "Setiap instansi pada uji coba ini hanya mewakili satu metode dan tidak ada data awal tingkat klik sebelum pelatihan, sehingga angka 34%, 27%, dan 6% merupakan perbandingan antarkelompok, bukan bukti sebab-akibat. Simpulan yang paling tepat karena itu bersifat terbatas: dalam uji serupa, praktik berkala dengan umpan balik berpotensi berkaitan dengan tingkat klik yang lebih rendah. Pengecoh A dan E membaca variabel di luar data (manfaat modul PDF dan penyelenggaraan daring), B menyimpulkan kebutuhan pelatihan bagi populasi yang tidak diuji, dan D memperlakukan satu angka sebagai jaminan keamanan menyeluruh.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -532,15 +532,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "e183457e8a5e779b8ba4e6e45a03fda47b17d5e0385e44efe0774c9875cc75b1",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q038",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 38,
     "section": "TIU",
     "topicCode": "tiu_verbal_induktif",
@@ -553,38 +553,38 @@
     "options": [
       {
         "key": "A",
-        "text": "Hari bebas kendaraan bermotor tidak berpengaruh sama sekali terhadap kualitas udara kota.",
+        "text": "Hari bebas kendaraan bermotor tidak berpengaruh terhadap kualitas udara kota.",
         "image": null,
         "points": 0
       },
       {
         "key": "B",
-        "text": "Sumber pencemaran udara di wilayah pinggiran didominasi oleh aktivitas stasioner seperti pembangkit listrik, sehingga pengendalian emisi transportasi saja belum cukup.",
+        "text": "Kadar PM2,5 di pusat kota lebih tinggi daripada di wilayah pinggiran pada hari kerja.",
         "image": null,
-        "points": 5
+        "points": 0
       },
       {
         "key": "C",
-        "text": "Pembangkit listrik batu bara hanya beroperasi pada hari bebas kendaraan bermotor.",
+        "text": "Pembangkit listrik harus dipindahkan ke kawasan pusat kota agar emisinya mudah dipantau.",
         "image": null,
         "points": 0
       },
       {
         "key": "D",
-        "text": "Kadar PM2,5 di pusat kota selalu lebih tinggi daripada di wilayah pinggiran pada hari kerja.",
+        "text": "Pembangkit listrik batu bara hanya beroperasi pada hari bebas kendaraan bermotor.",
         "image": null,
         "points": 0
       },
       {
         "key": "E",
-        "text": "Seluruh pembangkit listrik harus dipindahkan ke kawasan pusat kota agar emisinya mudah dipantau.",
+        "text": "Di wilayah serupa, pembatasan kendaraan saja mungkin belum cukup untuk mengatasi kadar PM2,5 yang tinggi di pinggiran.",
         "image": null,
-        "points": 0
+        "points": 5
       }
     ],
     "explanation": {
-      "summary": "Sumber pencemaran udara di wilayah pinggiran didominasi oleh aktivitas stasioner seperti pembangkit listrik, sehingga pengendalian emisi transportasi saja belum cukup.",
-      "rationale": "Fakta bahwa pembatasan kendaraan menurunkan PM2,5 di pusat kota tetapi tidak di pinggiran dekat PLTU mengindikasikan bahwa kontributor utama di pinggiran bukan kendaraan bermotor, melainkan sumber stasioner (pembangkit listrik). Oleh karena itu, intervensi transportasi saja tidak memadai untuk menurunkan polusi di semua zona.",
+      "summary": "Di wilayah serupa, pembatasan kendaraan saja mungkin belum cukup untuk mengatasi kadar PM2,5 yang tinggi di pinggiran.",
+      "rationale": "Pada lima kota industri yang diamati, pembatasan kendaraan menurunkan kadar PM2,5 hingga 30% di kawasan pusat kota, tetapi kadar PM2,5 di pinggiran yang berdekatan dengan pembangkit listrik berbahan bakar batu bara tercatat tetap tinggi sepanjang hari. Simpulan yang paling akurat karena itu bersifat terbatas: di wilayah serupa, pembatasan kendaraan saja mungkin belum cukup untuk mengatasi kadar PM2,5 yang tinggi di pinggiran. Batasnya, kedekatan dengan pembangkit listrik belum membuktikan dominasi sumber tertentu, dan kadar yang tetap tinggi juga dapat terjadi meskipun kadarnya menurun, sehingga sumber pencemar lain di wilayah pinggiran masih perlu diteliti. Pengecoh A menolak pengaruh yang justru teramati di pusat kota, D dan B keliru membaca variabel waktu dan lokasi, sedangkan C mengusulkan tindakan yang tidak didukung data.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -609,15 +609,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "7ee846c2553be71845dd0a07468fd6191d9a0a4d2200613d158f2979803cd744",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q039",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 39,
     "section": "TIU",
     "topicCode": "tiu_verbal_analitis",
@@ -630,9 +630,9 @@
     "options": [
       {
         "key": "A",
-        "text": "Ardi",
+        "text": "Eka",
         "image": null,
-        "points": 0
+        "points": 5
       },
       {
         "key": "B",
@@ -654,14 +654,14 @@
       },
       {
         "key": "E",
-        "text": "Eka",
+        "text": "Ardi",
         "image": null,
-        "points": 5
+        "points": 0
       }
     ],
     "explanation": {
       "summary": "Eka duduk di kursi nomor 2.",
-      "rationale": "Bela di kursi 5. Dina tepat di antara Eka dan Bela, sehingga urutan 3–4–5 harus Eka–Dina–Bela (kursi 3=Eka, 4=Dina, 5=Bela) atau Eka di 2? Jika Dina di antara Eka dan Bela, dan Eka tidak bersebelahan dengan Bela serta tidak di kursi 1, cek: kursi 3=Eka, 4=Dina, 5=Bela → tersisa kursi 1 dan 2 untuk Candra–Ardi (Candra tepat di kiri Ardi: 1=Candra, 2=Ardi). Tunggu! Mari periksa kalimat \"tepat di antara\": jika Dina duduk di kursi 4 (antara 3 dan 5), maka Eka=3, Dina=4, Bela=5, dan Candra=1, Ardi=2. Bagaimana jika Dina duduk di antara Eka (2) dan Bela (5) tidak \"tepat di antara\"? Kata \"tepat di antara\" berarti mengapit langsung (Eka-Dina-Bela = 3-4-5). Mari cek soal: jika kunci E (Eka di kursi 2), maka agar Eka=2, syarat (4) harus disesuaikan atau syarat (1) menempatkan Ardi di 1? Tidak mungkin Candra di kiri Ardi jika Ardi=1. Mari perbaiki posisi agar kunci E (Eka di kursi 2) 100% unik: ubah syarat (2) menjadi \"Dina duduk di kursi nomor 4, tepat di sebelah kiri Bela\" atau \"Bela di kursi 4, Dina di kursi 3, Eka di kursi 2\"? Mari hitung ulang: jika urutan 1..5 adalah Candra(1), Eka(2), Ardi(3), Dina(4), Bela(5): cek syarat: (1) Candra di sebelah kiri Ardi (tidak harus tepat di sebelah), (2) Bela=5, (3) Eka≠1 & tidak bersebelahan Bela, (4) Dina di antara Eka dan Bela. Agar 100% unik dengan \"tepat\", mari pakai: (1) Bela duduk di kursi nomor 5; (2) Dina duduk tepat di sebelah kiri Bela; (3) Candra duduk di kursi nomor 1; (4) Ardi tidak duduk di sebelah Dina. Maka 5=Bela, 4=Dina, 1=Candra. Tersisa 2 dan 3 untuk Ardi dan Eka. Karena Ardi tidak di sebelah Dina (4), Ardi harus di 2? Tunggu, kalau Ardi=2 maka Eka=3. Agar Eka=2, ganti (4) menjadi: \"Eka duduk tepat di sebelah kanan Candra\". Maka 1=Candra, 2=Eka, 3=Ardi, 4=Dina, 5=Bela! Sangat bersih dan unik.",
+      "rationale": "Candra menempati kursi 1. Eka tepat di kanannya sehingga menempati kursi 2. Bela di kursi 5 dan Dina di kursi 4. Ardi mendapat kursi 3.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -686,16 +686,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "a8e31f37b682ea1e83494748382a68b6543772afb6d3a0054da23d2ff8cad659",
       "defects": []
-    },
-    "rationale": "Kursi 1 ditempati Candra dan kursi 5 ditempati Bela. Karena Eka duduk tepat di sebelah kanan Candra, maka Eka menempati kursi nomor 2. Selanjutnya Dina di kursi 4 dan Ardi di kursi 3."
+    }
   },
   {
     "id": "skd-2026-p1-q040",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 40,
     "section": "TIU",
     "topicCode": "tiu_verbal_analitis",
@@ -703,26 +702,26 @@
     "difficulty": "sedang",
     "mathFormat": "plain",
     "stimulusGroupId": null,
-    "stem": "Sebuah tim audit menjadwalkan pemeriksaan di lima unit kerja: Keuangan, Kepegawaian, Pengadaan, Layanan Publik, dan TI dari hari Senin hingga Jumat (satu unit per hari). Diketahui: (1) Unit TI diperiksa tepat sehari sebelum Unit Keuangan; (2) Unit Pengadaan diperiksa pada hari Rabu; (3) Unit Layanan Publik tidak diperiksa pada hari Senin maupun hari Jumat; (4) Unit Kepegawaian diperiksa lebih awal daripada Unit Pengadaan. Unit manakah yang diperiksa pada hari Jumat?",
+    "stem": "Sebuah tim audit menjadwalkan pemeriksaan di lima unit kerja: Keuangan, Kepegawaian, Pengadaan, Layanan Publik, dan TI dari hari Senin hingga Jumat (satu unit per hari). Diketahui: (1) Unit Layanan Publik diperiksa tepat dua hari setelah Unit Pengadaan; (2) Unit Kepegawaian diperiksa tepat sehari sebelum Unit Layanan Publik; (3) Unit TI diperiksa sebelum Unit Pengadaan; (4) Unit Keuangan diperiksa setelah Unit Layanan Publik. Unit manakah yang diperiksa pada hari Jumat?",
     "stemImages": [],
     "options": [
       {
         "key": "A",
+        "text": "Unit Keuangan",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
         "text": "Unit TI",
         "image": null,
         "points": 0
       },
       {
-        "key": "B",
+        "key": "C",
         "text": "Unit Kepegawaian",
         "image": null,
         "points": 0
-      },
-      {
-        "key": "C",
-        "text": "Unit Keuangan",
-        "image": null,
-        "points": 5
       },
       {
         "key": "D",
@@ -739,7 +738,7 @@
     ],
     "explanation": {
       "summary": "Unit Keuangan diperiksa pada hari Jumat.",
-      "rationale": "Rabu = Pengadaan. Karena Kepegawaian lebih awal dari Pengadaan, Kepegawaian berada di Senin atau Selasa. Karena Layanan Publik bukan Senin dan bukan Jumat, maka Layanan Publik hanya bisa di Selasa atau Kamis. Karena TI harus tepat sehari sebelum Keuangan (pasangan berurutan TI–Keuangan), pasangan berurutan yang tersedia setelah Rabu terisi hanya Kamis–Jumat! (Senin–Selasa tidak mungkin menampung TI–Keuangan sekaligus karena Senin/Selasa harus menampung Kepegawaian dan Layanan Publik). Jadi Kamis = TI dan Jumat = Keuangan, sedangkan Senin = Kepegawaian dan Selasa = Layanan Publik.",
+      "rationale": "Syarat (1) dan (2) mengikat Pengadaan, Kepegawaian, dan Layanan Publik menjadi satu blok tiga hari berurutan, yaitu Pengadaan, sehari kemudian Kepegawaian, dan dua hari kemudian Layanan Publik. Syarat (3) menempatkan TI sebelum Pengadaan dan syarat (4) menempatkan Keuangan setelah Layanan Publik, sehingga blok tiga hari itu harus diapit TI di hari sebelumnya dan Keuangan di hari sesudahnya. Kelima unit karena itu menempati lima hari kerja berturut-turut, dan blok tiga hari hanya dapat menempati Selasa sampai Kamis. Urutan tunggalnya adalah Senin untuk TI, Selasa untuk Pengadaan, Rabu untuk Kepegawaian, Kamis untuk Layanan Publik, dan Jumat untuk Keuangan. Jadi unit yang diperiksa pada hari Jumat adalah Unit Keuangan.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -764,15 +763,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "99918b68821e99fc7ef701df18549344385db5222bbd6cb09ea94a6b7dc3b7de",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "0567ea5304fd159ef27f837d8dc2fea0e41a38066cf911537d5703b571af204d",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q041",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 41,
     "section": "TIU",
     "topicCode": "tiu_verbal_analitis",
@@ -785,38 +784,38 @@
     "options": [
       {
         "key": "A",
-        "text": "Joko dan Kartika",
-        "image": null,
-        "points": 5
-      },
-      {
-        "key": "B",
-        "text": "Gita dan Hadi",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "C",
         "text": "Fajar dan Gita",
         "image": null,
         "points": 0
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Gita dan Joko",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
         "text": "Hadi dan Kartika",
         "image": null,
         "points": 0
       },
       {
-        "key": "E",
-        "text": "Gita dan Joko",
+        "key": "D",
+        "text": "Indah dan Joko",
         "image": null,
         "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Joko dan Kartika",
+        "image": null,
+        "points": 5
       }
     ],
     "explanation": {
       "summary": "Joko dan Kartika duduk berhadapan satu sama lain.",
-      "rationale": "Pada meja bundar 6 kursi (posisi 1..6 searah jarum jam): misalkan Fajar di posisi 1, maka Indah yang berhadapan dengannya di posisi 4. Sebelah kanan Fajar (berlawanan arah jarum jam, posisi 6) adalah Gita, dan sebelah kiri Indah (menghadap pusat, kiri Indah adalah posisi 3) adalah Hadi? Mari cek ulang agar tidak ada ambiguitas arah kiri/kanan pada meja bundar!",
+      "rationale": "Fajar berhadapan dengan Indah dan Gita berhadapan dengan Hadi. Dua kursi tersisa saling berhadapan sehingga ditempati Joko dan Kartika.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -841,16 +840,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "8eac79cca8b07a7e1737e7e7a44285ebbd43bd82f17a76e7ba445d36f72f688b",
       "defects": []
-    },
-    "rationale": "Pada meja bundar berisi 6 kursi terdapat tepat 3 pasangan yang saling berhadapan. Dari (1), Fajar berhadapan dengan Indah. Dari (3), Gita berhadapan dengan Hadi. Karena tersisa dua peserta yaitu Joko dan Kartika, keduanya pasti menempati sepasang kursi terakhir yang saling berhadapan."
+    }
   },
   {
     "id": "skd-2026-p1-q042",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 42,
     "section": "TIU",
     "topicCode": "tiu_verbal_analitis",
@@ -863,7 +861,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Medan — pesawat",
+        "text": "Makassar — kapal laut",
         "image": null,
         "points": 0
       },
@@ -875,26 +873,26 @@
       },
       {
         "key": "C",
-        "text": "Makassar — kapal laut",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "D",
         "text": "Medan — bus",
         "image": null,
         "points": 5
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Surabaya — kapal laut",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Medan — pesawat",
         "image": null,
         "points": 0
       }
     ],
     "explanation": {
       "summary": "Nando ditugaskan ke Medan dengan naik bus.",
-      "rationale": "Dari (4), Oka ke Surabaya. Dari (2) dan (5), Nando tidak ke Bandung; dari (3), Made naik pesawat sehingga bukan ke Bandung (kereta api). Jadi yang ke Bandung naik kereta api pasti Lina! Tersisa kota Medan dan Makassar untuk Made dan Nando. Dari (3), Made bukan ke Makassar, sehingga Made ke Medan (pesawat)? Tunggu: jika Made ke Medan, maka Nando ke Makassar, tetapi (5) menyatakan Nando tidak naik kapal laut! Mari cek: jika Made ke Medan (pesawat), Oka ke Surabaya (kapal laut), Lina ke Bandung (kereta api), maka Nando ke Makassar (bus)! Agar kunci D (Medan — bus) benar, ubah (3) menjadi \"Made naik pesawat ke Makassar\" atau \"Made bukan ke Medan\" dan (1) \"Oka naik kapal laut ke Surabaya\". Mari kita rapikan: (3) Made naik pesawat dan tidak ke Medan → Made ke Makassar (pesawat). Oka ke Surabaya (kapal laut, karena Lina tidak naik kapal laut dan Nando tidak naik kapal laut!). Lina ke Bandung (kereta api). Maka Nando ke Medan naik bus!",
+      "rationale": "Oka ke Surabaya. Made naik pesawat dan Nando tidak ke Bandung, sehingga Lina ke Bandung dengan kereta api. Made tidak ke Medan, jadi ia ke Makassar. Nando ke Medan dan tidak naik kapal laut, sehingga ia naik bus. Oka naik kapal laut.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -919,16 +917,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "b839b646c5ea89a635edf05fa47f0a46688cdeb0af8c3c6a9c36691df65c3045",
       "defects": []
-    },
-    "rationale": "Dari (3), Oka ke Surabaya. Dari (4) dan (5), baik Lina maupun Nando tidak naik kapal laut, sedangkan Made naik pesawat (2), sehingga yang naik kapal laut pasti Oka (ke Surabaya). Dari (1) dan (5), Nando tidak ke Bandung; Made naik pesawat sehingga juga bukan ke Bandung (kereta api). Maka yang ke Bandung naik kereta api adalah Lina. Tersisa kota Medan dan Makassar untuk Made dan Nando. Dari (2), Made bukan ke Medan, sehingga Made ke Makassar (pesawat). Dengan demikian, Nando bertugas ke Medan menggunakan bus."
+    }
   },
   {
     "id": "skd-2026-p1-q043",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 43,
     "section": "TIU",
     "topicCode": "tiu_numerik_berhitung",
@@ -941,31 +938,31 @@
     "options": [
       {
         "key": "A",
-        "text": "2,0",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "B",
-        "text": "2,5",
-        "image": null,
-        "points": 5
-      },
-      {
-        "key": "C",
-        "text": "3,0",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "D",
         "text": "3,25",
         "image": null,
         "points": 0
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "2,0",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
         "text": "3,7",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "2,5",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "3,0",
         "image": null,
         "points": 0
       }
@@ -997,15 +994,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "2cd88bcd73cd4a31ef2fed0a08e0d735237dccc1f768bb1c4bb90b7782208b75",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q044",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 44,
     "section": "TIU",
     "topicCode": "tiu_numerik_berhitung",
@@ -1018,33 +1015,33 @@
     "options": [
       {
         "key": "A",
+        "text": "51",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
         "text": "39",
         "image": null,
         "points": 0
       },
       {
-        "key": "B",
-        "text": "42",
-        "image": null,
-        "points": 0
-      },
-      {
         "key": "C",
-        "text": "45",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "D",
         "text": "48",
         "image": null,
         "points": 0
       },
       {
-        "key": "E",
-        "text": "51",
+        "key": "D",
+        "text": "42",
         "image": null,
-        "points": 5
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "45",
+        "image": null,
+        "points": 0
       }
     ],
     "explanation": {
@@ -1074,15 +1071,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "e64a9aaf0afc07e750eb54e3c7305547ac475d2eaa16825f6ca99afbf3b17ec1",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q045",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 45,
     "section": "TIU",
     "topicCode": "tiu_numerik_berhitung",
@@ -1095,21 +1092,21 @@
     "options": [
       {
         "key": "A",
-        "text": "16",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "B",
         "text": "18",
         "image": null,
         "points": 0
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "20",
         "image": null,
         "points": 5
+      },
+      {
+        "key": "C",
+        "text": "16",
+        "image": null,
+        "points": 0
       },
       {
         "key": "D",
@@ -1151,15 +1148,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "ac082cf93329007694b577c421d4dccaa7da7e0bf56396a2bac1ffee1c37b980",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q046",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 46,
     "section": "TIU",
     "topicCode": "tiu_numerik_berhitung",
@@ -1172,21 +1169,21 @@
     "options": [
       {
         "key": "A",
-        "text": "6,25",
+        "text": "11,25",
         "image": null,
-        "points": 5
+        "points": 0
       },
       {
         "key": "B",
-        "text": "6,75",
+        "text": "7,25",
         "image": null,
         "points": 0
       },
       {
         "key": "C",
-        "text": "7,25",
+        "text": "6,25",
         "image": null,
-        "points": 0
+        "points": 5
       },
       {
         "key": "D",
@@ -1196,7 +1193,7 @@
       },
       {
         "key": "E",
-        "text": "11,25",
+        "text": "6,75",
         "image": null,
         "points": 0
       }
@@ -1228,15 +1225,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "7c915ac28e4aa873e86434bacea850df2969ec308d6061e8fc9a39bdf4b44c03",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q047",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 47,
     "section": "TIU",
     "topicCode": "tiu_numerik_deret",
@@ -1244,43 +1241,43 @@
     "difficulty": "mudah",
     "mathFormat": "plain",
     "stimulusGroupId": null,
-    "stem": "5, 9, 17, 33, 65, ...",
+    "stem": "2, 5, 14, 41, 122, ... Suku berikutnya menurut pola paling sederhana adalah ...",
     "stemImages": [],
     "options": [
       {
         "key": "A",
-        "text": "97",
+        "text": "367",
         "image": null,
         "points": 0
       },
       {
         "key": "B",
-        "text": "113",
+        "text": "365",
         "image": null,
-        "points": 0
+        "points": 5
       },
       {
         "key": "C",
-        "text": "127",
+        "text": "364",
         "image": null,
         "points": 0
       },
       {
         "key": "D",
-        "text": "129",
+        "text": "243",
         "image": null,
-        "points": 5
+        "points": 0
       },
       {
         "key": "E",
-        "text": "131",
+        "text": "245",
         "image": null,
         "points": 0
       }
     ],
     "explanation": {
-      "summary": "129",
-      "rationale": "Selisih antarsuku berturut-turut adalah +4, +8, +16, +32 (selalu dikali 2). Selisih berikutnya adalah +64, sehingga suku selanjutnya adalah 65 + 64 = 129 (atau pola 2n − 1).",
+      "summary": "365",
+      "rationale": "Setiap suku diperoleh dengan mengalikan suku sebelumnya dengan 3 lalu dikurangi 1: 2 × 3 − 1 = 5, 5 × 3 − 1 = 14, 14 × 3 − 1 = 41, dan 41 × 3 − 1 = 122. Dengan pola paling sederhana yang sama, suku berikutnya adalah 122 × 3 − 1 = 365.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -1305,15 +1302,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "dfded9c03b77f6f26bb5cb3ec9b760e2778761335a719ee19628c8a742229c5d",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "aa817a4af5de82bb4b3a1f7e092cfc562a344ef29311aedb8e58ddc31684181d",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q048",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 48,
     "section": "TIU",
     "topicCode": "tiu_numerik_deret",
@@ -1321,38 +1318,38 @@
     "difficulty": "sedang",
     "mathFormat": "plain",
     "stimulusGroupId": null,
-    "stem": "3, 40, 6, 35, 12, 30, 24, ...",
+    "stem": "3, 40, 6, 35, 12, 30, 24, ... Suku berikutnya menurut pola paling sederhana adalah ...",
     "stemImages": [],
     "options": [
       {
         "key": "A",
-        "text": "20",
+        "text": "48",
         "image": null,
         "points": 0
       },
       {
         "key": "B",
-        "text": "25",
-        "image": null,
-        "points": 5
-      },
-      {
-        "key": "C",
         "text": "28",
         "image": null,
         "points": 0
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "36",
         "image": null,
         "points": 0
       },
       {
-        "key": "E",
-        "text": "48",
+        "key": "D",
+        "text": "20",
         "image": null,
         "points": 0
+      },
+      {
+        "key": "E",
+        "text": "25",
+        "image": null,
+        "points": 5
       }
     ],
     "explanation": {
@@ -1382,15 +1379,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "7436b57a783c0a04d08cca3c09ee08b2269c7fdd201b9f3f3a61a3194e513a3f",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "8a65764ce2b69f8835401588940f6537b72d858063816d9f5a0f65c77edd2a0d",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q049",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 49,
     "section": "TIU",
     "topicCode": "tiu_numerik_deret",
@@ -1398,38 +1395,38 @@
     "difficulty": "sedang",
     "mathFormat": "plain",
     "stimulusGroupId": null,
-    "stem": "4, 7, 13, 22, 34, 49, ...",
+    "stem": "4, 7, 13, 22, 34, 49, ... Suku berikutnya menurut pola paling sederhana adalah ...",
     "stemImages": [],
     "options": [
       {
         "key": "A",
-        "text": "61",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "B",
-        "text": "63",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "C",
-        "text": "64",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "D",
         "text": "65",
         "image": null,
         "points": 0
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "64",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
         "text": "67",
         "image": null,
         "points": 5
+      },
+      {
+        "key": "D",
+        "text": "61",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "63",
+        "image": null,
+        "points": 0
       }
     ],
     "explanation": {
@@ -1459,15 +1456,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "150f755562379431da49a01102c09d43261659f16f3316b9a74cb1da513cd90d",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "ca2c08dff5537126dc06c0df31b96fe0ead09d619d5dd4d61f78851322c08b6e",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q050",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 50,
     "section": "TIU",
     "topicCode": "tiu_numerik_deret",
@@ -1475,38 +1472,38 @@
     "difficulty": "sulit",
     "mathFormat": "plain",
     "stimulusGroupId": null,
-    "stem": "2, 4, 7, 12, 20, 33, ...",
+    "stem": "2, 4, 7, 12, 20, 33, ... Suku berikutnya menurut pola paling sederhana adalah ...",
     "stemImages": [],
     "options": [
       {
         "key": "A",
-        "text": "46",
-        "image": null,
-        "points": 0
-      },
-      {
-        "key": "B",
         "text": "51",
         "image": null,
         "points": 0
       },
       {
-        "key": "C",
-        "text": "54",
-        "image": null,
-        "points": 5
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "55",
         "image": null,
         "points": 0
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "57",
         "image": null,
         "points": 0
+      },
+      {
+        "key": "D",
+        "text": "46",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "54",
+        "image": null,
+        "points": 5
       }
     ],
     "explanation": {
@@ -1536,15 +1533,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "530108c81ff519fcae646b4d04bc7937da3db8b1e591a784815a3a41fa989428",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "9a6eb281fe64a2d541a10eca2e1de80f5b5c96136ab90f9e06050522907116b7",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q051",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 51,
     "section": "TIU",
     "topicCode": "tiu_numerik_perbandingan",
@@ -1557,27 +1554,27 @@
     "options": [
       {
         "key": "A",
-        "text": "$P > Q$",
-        "image": null,
-        "points": 5
-      },
-      {
-        "key": "B",
         "text": "$P < Q$",
         "image": null,
         "points": 0
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "$P = Q$",
         "image": null,
         "points": 0
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "$P = Q + 2$",
         "image": null,
         "points": 0
+      },
+      {
+        "key": "D",
+        "text": "$P > Q$",
+        "image": null,
+        "points": 5
       },
       {
         "key": "E",
@@ -1613,15 +1610,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "d76e97981c9a685bc9cc3bad12de651aa112efdcbb224d1679683f898f9a4860",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q052",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 52,
     "section": "TIU",
     "topicCode": "tiu_numerik_perbandingan",
@@ -1640,9 +1637,9 @@
       },
       {
         "key": "B",
-        "text": "$P < Q$",
+        "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan $P$ dan $Q$",
         "image": null,
-        "points": 5
+        "points": 0
       },
       {
         "key": "C",
@@ -1652,13 +1649,13 @@
       },
       {
         "key": "D",
-        "text": "$2P = Q$",
+        "text": "$P < Q$",
         "image": null,
-        "points": 0
+        "points": 5
       },
       {
         "key": "E",
-        "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan $P$ dan $Q$",
+        "text": "$2P = Q$",
         "image": null,
         "points": 0
       }
@@ -1690,15 +1687,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "0f1096f302eb6322412788db0c6a41c8dc444fa47646e8f0595adf2a0bc8bf5c",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q053",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 53,
     "section": "TIU",
     "topicCode": "tiu_numerik_perbandingan",
@@ -1711,19 +1708,19 @@
     "options": [
       {
         "key": "A",
-        "text": "$P < Q < R$",
+        "text": "$P = Q > R$",
         "image": null,
         "points": 0
       },
       {
         "key": "B",
-        "text": "$R < P < Q$",
+        "text": "$P = R < Q$",
         "image": null,
-        "points": 0
+        "points": 5
       },
       {
         "key": "C",
-        "text": "$P = Q > R$",
+        "text": "$P < Q < R$",
         "image": null,
         "points": 0
       },
@@ -1735,9 +1732,9 @@
       },
       {
         "key": "E",
-        "text": "$P = R < Q$",
+        "text": "$R < P < Q$",
         "image": null,
-        "points": 5
+        "points": 0
       }
     ],
     "explanation": {
@@ -1767,15 +1764,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "f9e7b6182185f9f760c91aabeddc23cb3ebba70aba1f98688c2691809987b854",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q054",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 54,
     "section": "TIU",
     "topicCode": "tiu_numerik_perbandingan",
@@ -1788,13 +1785,13 @@
     "options": [
       {
         "key": "A",
-        "text": "$R < Q < P$",
+        "text": "$Q < P < R$",
         "image": null,
         "points": 0
       },
       {
         "key": "B",
-        "text": "$Q < P < R$",
+        "text": "$R < Q < P$",
         "image": null,
         "points": 0
       },
@@ -1806,20 +1803,20 @@
       },
       {
         "key": "D",
-        "text": "$P < Q < R$",
-        "image": null,
-        "points": 5
-      },
-      {
-        "key": "E",
         "text": "Hubungan antara $P$, $Q$, dan $R$ tidak dapat ditentukan",
         "image": null,
         "points": 0
+      },
+      {
+        "key": "E",
+        "text": "$P < Q < R$",
+        "image": null,
+        "points": 5
       }
     ],
     "explanation": {
       "summary": "P < Q < R",
-      "rationale": "Untuk setiap bilangan $0 < a < 1$ (misalnya $a = 0{,}25$), mengkuadratkan bilangan menghasilkan nilai yang lebih kecil ($a^2 = 0{,}0625 < 0{,}25$), sedangkan menarik akar kuadrat menghasilkan nilai yang lebih besar ($\\sqrt{0{,}25} = 0{,}5 > 0{,}25$). Oleh karena itu, selalu berlaku $P < Q < R$.",
+      "rationale": "Karena 0 < a < 1, berlaku a(1 − a) > 0 sehingga a² < a, dan berlaku √a(1 − √a) > 0 sehingga a < √a. Jadi a² < a < √a untuk setiap a pada selang itu. Kedua batas 0 dan 1 dikecualikan karena pada a = 0 dan a = 1 ketiga besaran bernilai sama (seri). Sebagai contoh, untuk a = 0,25 diperoleh a² = 0,0625 < a = 0,25 < √a = 0,5. Dengan demikian selalu berlaku P < Q < R.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -1844,15 +1841,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "e5d9d9e202c71af0fca4accce067428f6e1546f5c128d33936d20caeaadbb93d",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q055",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 55,
     "section": "TIU",
     "topicCode": "tiu_numerik_soal_cerita",
@@ -1877,19 +1874,19 @@
       },
       {
         "key": "C",
+        "text": "48 orang",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
         "text": "24 orang",
         "image": null,
         "points": 5
       },
       {
-        "key": "D",
-        "text": "36 orang",
-        "image": null,
-        "points": 0
-      },
-      {
         "key": "E",
-        "text": "48 orang",
+        "text": "36 orang",
         "image": null,
         "points": 0
       }
@@ -1921,15 +1918,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "1ecd253e029fc05a01d569a29cf0f94d2d638058f57a1d546447ee61112efb8a",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q056",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 56,
     "section": "TIU",
     "topicCode": "tiu_numerik_soal_cerita",
@@ -1937,7 +1934,7 @@
     "difficulty": "sedang",
     "mathFormat": "latex_inline",
     "stimulusGroupId": null,
-    "stem": "Petugas A dapat mendigitalisasi satu bundel arsip dalam waktu 6 jam, sedangkan Petugas B dapat menyelesaikan pekerjaan yang sama dalam waktu 4 jam. Jika keduanya bekerja bersama selama 1 jam 30 menit, berapa bagian bundel arsip yang belum selesai didigitalisasi?",
+    "stem": "Petugas A dapat mendigitalisasi satu bundel arsip dalam waktu 6 jam, sedangkan Petugas B dapat menyelesaikan pekerjaan yang sama dalam waktu 4 jam. Jika keduanya bekerja bersama selama 1 jam 30 menit dengan laju kerja yang konstan dan pekerjaan dapat dibagi, berapa bagian bundel arsip yang belum selesai didigitalisasi?",
     "stemImages": [],
     "options": [
       {
@@ -1998,15 +1995,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "82b408e4073926ed9b7925f6e4b670adaf3d364e301bef9a4bb77a3ff61156c4",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "d49714165734c6e7142f77e4c13033122a80beb56013976be093f1738baf178c",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q057",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 57,
     "section": "TIU",
     "topicCode": "tiu_numerik_soal_cerita",
@@ -2014,7 +2011,7 @@
     "difficulty": "sulit",
     "mathFormat": "plain",
     "stimulusGroupId": null,
-    "stem": "Koperasi pegawai membeli 20 dus kertas HVS dengan harga Rp45.000 per dus. Saat pengiriman, 2 dus rusak parah sehingga tidak dapat dijual. Jika koperasi menginginkan keuntungan bersih sebesar 20% dari total modal pembelian, berapakah harga jual per dus untuk 18 dus kertas yang tersisa?",
+    "stem": "Koperasi pegawai membeli 20 dus kertas HVS dengan harga Rp45.000 per dus. Saat pengiriman, 2 dus rusak parah sehingga tidak dapat dijual. Jika koperasi menginginkan keuntungan bersih sebesar 20% dari total modal pembelian dan tidak ada biaya lain maupun nilai sisa, berapakah harga jual per dus untuk 18 dus kertas yang tersisa?",
     "stemImages": [],
     "options": [
       {
@@ -2075,15 +2072,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "c7c2da24e73e828f7164652340166d64c948b1f0fca8714a3bb4c2308c24b333",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "246af1ecfcbb41ed2163f9947443fc039abe466301afcd87f42433476279a1b2",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q058",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 58,
     "section": "TIU",
     "topicCode": "tiu_figural_serial",
@@ -2099,7 +2096,7 @@
         "mimeType": "image/svg+xml",
         "width": 640,
         "height": 265,
-        "altText": "Diagram serial figural berisi empat kotak bernomor 1 hingga 4 dan satu kotak tanda tanya di baris atas, serta lima kotak pilihan A hingga E di baris bawah. Setiap kotak menampilkan sebuah panah di tengah dan sebuah titik hitam di salah satu sudut dalam kotak.",
+        "altText": "Diagram serial figural dengan dua baris kotak. Baris atas memuat empat kotak bernomor 1 sampai 4 dan satu kotak bertanda tanya. Kotak 1 memuat panah mengarah ke atas dan satu titik hitam di sudut kiri atas. Kotak 2 memuat panah mengarah ke kanan dan titik hitam di sudut kiri bawah. Kotak 3 memuat panah mengarah ke bawah dan titik hitam di sudut kanan bawah. Kotak 4 memuat panah mengarah ke kiri dan titik hitam di sudut kanan atas. Baris bawah memuat lima kotak pilihan bertanda A sampai E. Pilihan A memuat panah mengarah ke atas dan titik hitam di sudut kanan atas. Pilihan B memuat panah mengarah ke bawah dan titik hitam di sudut kiri atas. Pilihan C memuat panah mengarah ke atas dan titik hitam di sudut kiri atas. Pilihan D memuat panah mengarah ke kanan dan titik hitam di sudut kiri bawah. Pilihan E memuat panah mengarah ke kiri dan titik hitam di sudut kiri atas.",
         "caption": null
       }
     ],
@@ -2162,15 +2159,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "cf61ad74efdee92cb83e7b9cc1c45cf242521b163b12c1f091f98174ce06e948",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q059",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 59,
     "section": "TIU",
     "topicCode": "tiu_figural_serial",
@@ -2186,7 +2183,7 @@
         "mimeType": "image/svg+xml",
         "width": 640,
         "height": 265,
-        "altText": "Diagram serial figural menampilkan empat kotak berurutan dan satu kotak tanda tanya di baris atas, serta lima kotak pilihan A hingga E di baris bawah. Setiap kotak memuat deretan lingkaran kecil di bagian atas dan batang vertikal berwarna gelap atau putih di bagian bawah.",
+        "altText": "Diagram serial figural dengan dua baris kotak. Baris atas memuat empat kotak bernomor 1 sampai 4 dan satu kotak bertanda tanya. Setiap kotak memuat sejumlah lingkaran kecil pada bagian atas dan sejumlah batang tegak pada bagian bawah. Kotak 1 memuat 5 lingkaran dan 1 batang tegak berwarna gelap. Kotak 2 memuat 4 lingkaran dan 2 batang tegak berwarna putih. Kotak 3 memuat 3 lingkaran dan 3 batang tegak berwarna gelap. Kotak 4 memuat 2 lingkaran dan 4 batang tegak berwarna putih. Baris bawah memuat lima kotak pilihan bertanda A sampai E. Pilihan A memuat 1 lingkaran dan 5 batang tegak berwarna gelap. Pilihan B memuat 1 lingkaran dan 5 batang tegak berwarna putih. Pilihan C memuat 1 lingkaran dan 4 batang tegak berwarna gelap. Pilihan D memuat 2 lingkaran dan 5 batang tegak berwarna gelap. Pilihan E memuat 1 lingkaran dan 6 batang tegak berwarna gelap.",
         "caption": null
       }
     ],
@@ -2249,15 +2246,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "1e1f4e76cc7fb89eaf6353bccbdc7dfe7f214f28e3e81637cdeca9dcdb89c8ee",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q060",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 60,
     "section": "TIU",
     "topicCode": "tiu_figural_serial",
@@ -2273,7 +2270,7 @@
         "mimeType": "image/svg+xml",
         "width": 640,
         "height": 265,
-        "altText": "Diagram serial figural berisi empat kotak kisi 3 kali 3 dan satu kotak tanda tanya di baris atas, serta lima kotak pilihan A hingga E di baris bawah. Di dalam setiap kisi 3 kali 3 terdapat satu persegi hijau tua dan satu lingkaran hitam pada petak tepi.",
+        "altText": "Diagram serial figural dengan dua baris kotak. Baris atas memuat empat kotak bernomor 1 sampai 4 dan satu kotak bertanda tanya. Setiap kotak memuat kisi 3 kali 3 bergaris tipis, satu persegi hijau tua, dan satu lingkaran hitam. Kotak 1: persegi di petak kiri atas, lingkaran di petak tengah bawah. Kotak 2: persegi di petak tengah atas, lingkaran di petak kanan tengah. Kotak 3: persegi di petak kanan atas, lingkaran di petak tengah atas. Kotak 4: persegi di petak kanan tengah, lingkaran di petak kiri tengah. Baris bawah memuat lima kotak pilihan bertanda A sampai E. Pilihan A: persegi di petak kanan bawah, lingkaran di petak tengah atas. Pilihan B: persegi di petak tengah bawah, lingkaran di petak kanan bawah. Pilihan C: persegi di petak kiri bawah, lingkaran di petak tengah bawah. Pilihan D: persegi di petak kanan bawah, lingkaran di petak kiri tengah. Pilihan E: persegi di petak kanan bawah, lingkaran di petak tengah bawah.",
         "caption": null
       }
     ],
@@ -2336,15 +2333,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "c27336a7413552e0aee6520fd7c21fba9131b0e4e7585c50c36350cc83662265",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q061",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 61,
     "section": "TIU",
     "topicCode": "tiu_figural_analogi",
@@ -2360,7 +2357,7 @@
         "mimeType": "image/svg+xml",
         "width": 640,
         "height": 265,
-        "altText": "Diagram analogi figural pada baris atas menunjukkan pasangan kotak 1 dan 2, diikuti tanda perbandingan ganda dan kotak 3 serta kotak tanda tanya. Baris bawah menampilkan lima kotak pilihan A hingga E dengan kombinasi bangun datar besar dan kecil di dalamnya.",
+        "altText": "Diagram analogi figural dengan dua baris kotak. Baris atas memuat kotak 1, kotak 2, kotak 3, dan satu kotak bertanda tanya, dipisahkan tanda titik dua dan titik dua ganda. Kotak 1 memuat persegi putih berongga yang di bagian tengahnya terdapat lingkaran hijau. Kotak 2 memuat lingkaran hijau yang di bagian tengahnya terdapat persegi putih. Kotak 3 memuat belah ketupat putih berongga yang di bagian tengahnya terdapat segitiga hijau. Baris bawah memuat lima kotak pilihan bertanda A sampai E. Pilihan A memuat segitiga putih berongga dengan belah ketupat hijau di bagian tengah. Pilihan B memuat segitiga hijau dengan belah ketupat putih di bagian tengah. Pilihan C memuat belah ketupat hijau dengan segitiga putih di bagian tengah. Pilihan D memuat segitiga hijau dengan belah ketupat hijau bergaris tepi putih di bagian tengah. Pilihan E memuat belah ketupat putih berongga dengan segitiga putih berongga di bagian tengah.",
         "caption": null
       }
     ],
@@ -2398,7 +2395,7 @@
     ],
     "explanation": {
       "summary": "Gambar B (segitiga besar terisi penuh dengan belah ketupat kecil berongga di dalamnya).",
-      "rationale": "Dari gambar (1) ke (2), bangun luar (persegi berongga) dan bangun dalam (lingkaran terisi) bertukar posisi/ukuran sekaligus bertukar sifat isiannya menjadi lingkaran besar terisi dengan persegi kecil berongga di tengah. Menerapkan aturan yang sama pada gambar (3) (belah ketupat besar berongga berisi segitiga kecil terisi) menghasilkan segitiga besar terisi dengan belah ketupat kecil berongga di dalamnya, yaitu Gambar B.",
+      "rationale": "Pada pasangan gambar (1) ke gambar (2), bentuk luar menjadi kecil di dalam dan bentuk dalam menjadi besar di luar. Warna setiap bentuk tetap: lingkaran tetap hijau dan persegi tetap putih. Karena itu segitiga besar hijau memuat belah ketupat kecil putih, yaitu Gambar B.",
       "optionRationales": null,
       "references": [],
       "images": []
@@ -2423,15 +2420,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "05e515cc6ef02e336b3deadebbdee74fd5959a2f74beef21c9220fa9e0e178e0",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q062",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 62,
     "section": "TIU",
     "topicCode": "tiu_figural_analogi",
@@ -2447,7 +2444,7 @@
         "mimeType": "image/svg+xml",
         "width": 640,
         "height": 265,
-        "altText": "Diagram analogi figural pada baris atas menampilkan pasangan kotak 1 dan 2 serta kotak 3 dan tanda tanya. Setiap kotak berisi anak panah dengan batang dan kepala berbeda warna disertai penanda lingkaran atau persegi kecil di salah satu sisinya. Baris bawah memuat lima pilihan A hingga E.",
+        "altText": "Diagram analogi figural dengan dua baris kotak. Baris atas memuat kotak 1, kotak 2, kotak 3, dan satu kotak bertanda tanya. Setiap kotak memuat satu anak panah dengan warna batang dan kepala panah yang berbeda, disertai satu penanda kecil di salah satu sisinya. Kotak 1: panah mengarah ke atas, batang putih dan kepala panah gelap, penanda lingkaran gelap di sisi kiri. Kotak 2: panah mengarah ke kanan, batang gelap dan kepala panah putih, penanda lingkaran putih di sisi atas. Kotak 3: panah mengarah ke kiri, batang putih dan kepala panah gelap, penanda persegi gelap di sisi atas. Baris bawah memuat lima kotak pilihan bertanda A sampai E. Pilihan A: panah mengarah ke bawah, batang gelap dan kepala panah putih, penanda persegi putih di sisi kiri. Pilihan B: panah mengarah ke atas, batang putih dan kepala panah gelap, penanda persegi gelap di sisi kanan. Pilihan C: panah mengarah ke atas, batang gelap dan kepala panah putih, penanda persegi putih di sisi kiri. Pilihan D: panah mengarah ke atas, batang gelap dan kepala panah putih, penanda persegi putih di sisi kanan. Pilihan E: panah mengarah ke kanan, batang gelap dan kepala panah putih, penanda persegi putih di sisi bawah.",
         "caption": null
       }
     ],
@@ -2510,15 +2507,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "30d3858c620b7a37c28167829be7a4eec37e48a8ffe6ae06f2d51aef856b46d4",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q063",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 63,
     "section": "TIU",
     "topicCode": "tiu_figural_matriks",
@@ -2534,7 +2531,7 @@
         "mimeType": "image/svg+xml",
         "width": 640,
         "height": 340,
-        "altText": "Diagram penalaran matriks 3 kali 3 di sisi kiri dengan petak kanan bawah bertanda tanya, dan lima kotak pilihan A hingga E di sisi kanan. Setiap petak matriks berisi satu bangun datar (lingkaran, persegi, atau segitiga) dengan tiga variasi warna isian.",
+        "altText": "Diagram penalaran matriks 3 kali 3 di sisi kiri dengan petak kanan bawah bertanda tanya, dan lima kotak pilihan jawaban bertanda A sampai E di sisi kanan. Petak baris 1 kolom 1 memuat lingkaran hijau tua, baris 1 kolom 2 memuat persegi abu kehijauan, dan baris 1 kolom 3 memuat segitiga putih berongga. Petak baris 2 kolom 1 memuat persegi putih berongga, baris 2 kolom 2 memuat segitiga hijau tua, dan baris 2 kolom 3 memuat lingkaran abu kehijauan. Petak baris 3 kolom 1 memuat segitiga abu kehijauan, baris 3 kolom 2 memuat lingkaran putih berongga, dan baris 3 kolom 3 bertanda tanya. Pilihan A memuat persegi hijau tua. Pilihan B memuat persegi putih berongga. Pilihan C memuat persegi abu kehijauan. Pilihan D memuat segitiga hijau tua. Pilihan E memuat lingkaran hijau tua.",
         "caption": null
       }
     ],
@@ -2597,15 +2594,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "265a7f7b21d089b9eca23d591f1b4648d70934f12c150527adc6914ab51326d0",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q064",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 64,
     "section": "TIU",
     "topicCode": "tiu_figural_matriks",
@@ -2621,7 +2618,7 @@
         "mimeType": "image/svg+xml",
         "width": 640,
         "height": 340,
-        "altText": "Diagram penalaran matriks 3 kali 3 di sisi kiri dengan petak kanan bawah bertanda tanya, dan lima kotak pilihan A hingga E di sisi kanan. Setiap petak menampilkan titik pusat dengan kombinasi ruas garis ke arah atas, kanan, bawah, atau kiri.",
+        "altText": "Diagram penalaran matriks 3 kali 3 di sisi kiri dengan petak kanan bawah bertanda tanya, dan lima kotak pilihan jawaban bertanda A sampai E di sisi kanan. Setiap petak memuat satu titik hitam di bagian tengah dengan sejumlah ruas garis yang mengarah ke atas, ke kanan, ke bawah, atau ke kiri. Petak baris 1 kolom 1 memuat ruas garis ke atas dan ke kanan; baris 1 kolom 2 memuat ruas garis ke kanan dan ke bawah; baris 1 kolom 3 memuat ruas garis ke atas dan ke bawah. Petak baris 2 kolom 1 memuat ruas garis ke atas, ke bawah, dan ke kiri; baris 2 kolom 2 memuat ruas garis ke atas dan ke kanan; baris 2 kolom 3 memuat ruas garis ke kanan, ke bawah, dan ke kiri. Petak baris 3 kolom 1 memuat ruas garis ke atas, ke kanan, dan ke bawah; baris 3 kolom 2 memuat ruas garis ke kanan, ke bawah, dan ke kiri; baris 3 kolom 3 bertanda tanya. Pilihan A memuat ruas garis ke atas dan ke kanan. Pilihan B memuat ruas garis ke bawah dan ke kiri. Pilihan C memuat ruas garis ke atas dan ke kiri. Pilihan D memuat ruas garis ke atas, ke kanan, ke bawah, dan ke kiri. Pilihan E memuat ruas garis ke kanan dan ke bawah.",
         "caption": null
       }
     ],
@@ -2684,15 +2681,15 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
       "dedupNormalizedHash": "8648b9f03acbad8bdf07b35b40cde20cd3327d2963c74e03057c7a4aa8e3f65e",
       "defects": []
     }
   },
   {
     "id": "skd-2026-p1-q065",
-    "questionVersion": 1,
+    "questionVersion": 2,
     "displayOrder": 65,
     "section": "TIU",
     "topicCode": "tiu_figural_matriks",
@@ -2700,7 +2697,7 @@
     "difficulty": "sulit",
     "mathFormat": "plain",
     "stimulusGroupId": null,
-    "stem": "Tentukan gambar yang paling sesuai untuk melengkapi petak bertanda tanya (?) pada matriks 3 × 3 di bawah ini.",
+    "stem": "Tentukan gambar yang paling sesuai untuk melengkapi petak bertanda tanya (?) pada matriks 3 × 3 di bawah ini. Pada setiap baris, banyak titik di kotak ketiga diperoleh dengan satu operasi hitung dasar yang sama atas banyak titik di kedua kotak sebelumnya.",
     "stemImages": [
       {
         "assetId": "img-tiu-fig-065",
@@ -2708,7 +2705,7 @@
         "mimeType": "image/svg+xml",
         "width": 640,
         "height": 340,
-        "altText": "Diagram penalaran matriks 3 kali 3 di sisi kiri dengan petak kanan bawah bertanda tanya, dan lima kotak pilihan A hingga E di sisi kanan. Setiap petak berisi sebuah panah berorientasi tertentu dan sejumlah titik hitam di bagian bawahnya.",
+        "altText": "Diagram penalaran matriks 3 kali 3 di sisi kiri dengan petak kanan bawah bertanda tanya, dan lima kotak pilihan jawaban bertanda A sampai E di sisi kanan. Setiap petak memuat satu anak panah pada bagian atas dan sejumlah titik hitam pada bagian bawah. Baris 1 kolom 1: panah mengarah ke atas, 1 titik; baris 1 kolom 2: panah mengarah ke kanan atas, 2 titik; baris 1 kolom 3: panah mengarah ke kanan, 3 titik. Baris 2 kolom 1: panah mengarah ke kanan atas, 2 titik; baris 2 kolom 2: panah mengarah ke kanan, 3 titik; baris 2 kolom 3: panah mengarah ke kanan bawah, 5 titik. Baris 3 kolom 1: panah mengarah ke kanan, 1 titik; baris 3 kolom 2: panah mengarah ke kanan bawah, 3 titik; baris 3 kolom 3 bertanda tanya. Pilihan A: panah mengarah ke bawah, 3 titik. Pilihan B: panah mengarah ke atas, 4 titik. Pilihan C: panah mengarah ke kiri bawah, 4 titik. Pilihan D: panah mengarah ke bawah, 4 titik. Pilihan E: panah mengarah ke kanan, 4 titik.",
         "caption": null
       }
     ],
@@ -2771,9 +2768,9 @@
     "qualityReview": {
       "status": "approved",
       "kisiKisi2026Aligned": true,
-      "factCheckedBy": "audit-slice-7d",
-      "factCheckedAt": "2026-12-11T14:25:00Z",
-      "dedupNormalizedHash": "783ff0d584283933edc57e5171a7ae74fc0b05965a7ecb13f8cb99b44b785721",
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T05:00:00Z",
+      "dedupNormalizedHash": "5e82b93c7e1b6d236a9766b496ce9de9cd05aaf03c736b2f577e68a28d779990",
       "defects": []
     }
   }

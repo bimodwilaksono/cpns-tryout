@@ -6,7 +6,7 @@
       <g transform="translate(37,37) rotate(0)">
       <rect x="-4.5" y="-2" width="9" height="22" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
       <polygon points="0,-22 13,-2 -13,-2" fill="#174C40" stroke="#1C2B26" stroke-width="1.6" stroke-linejoin="round"/>
-      <circle cx="-19" cy="0" r="5.5" fill="#1C2B26" stroke="#1C2B26" stroke-width="1.6"/>
+      <circle cx="-23" cy="0" r="5.5" fill="#1C2B26" stroke="#1C2B26" stroke-width="1.6"/>
     </g>
       <text x="37" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">1</text>
     </g>
@@ -16,7 +16,7 @@
       <g transform="translate(37,37) rotate(90)">
       <rect x="-4.5" y="-2" width="9" height="22" fill="#174C40" stroke="#1C2B26" stroke-width="1.6"/>
       <polygon points="0,-22 13,-2 -13,-2" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6" stroke-linejoin="round"/>
-      <circle cx="-19" cy="0" r="5.5" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
+      <circle cx="-23" cy="0" r="5.5" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
     </g>
       <text x="37" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">2</text>
     </g>
@@ -26,7 +26,7 @@
       <g transform="translate(37,37) rotate(270)">
       <rect x="-4.5" y="-2" width="9" height="22" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
       <polygon points="0,-22 13,-2 -13,-2" fill="#174C40" stroke="#1C2B26" stroke-width="1.6" stroke-linejoin="round"/>
-      <rect x="13.5" y="-5.5" width="11" height="11" rx="1" fill="#1C2B26" stroke="#1C2B26" stroke-width="1.6"/>
+      <rect x="17.5" y="-5.5" width="11" height="11" rx="1" fill="#1C2B26" stroke="#1C2B26" stroke-width="1.6"/>
     </g>
       <text x="37" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">3</text>
     </g>
@@ -42,7 +42,7 @@
       <g transform="translate(37,37) rotate(180)">
       <rect x="-4.5" y="-2" width="9" height="22" fill="#174C40" stroke="#1C2B26" stroke-width="1.6"/>
       <polygon points="0,-22 13,-2 -13,-2" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6" stroke-linejoin="round"/>
-      <rect x="13.5" y="-5.5" width="11" height="11" rx="1" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
+      <rect x="17.5" y="-5.5" width="11" height="11" rx="1" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
     </g>
       <text x="37" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">A</text>
     </g>
@@ -51,7 +51,7 @@
       <g transform="translate(37,37) rotate(0)">
       <rect x="-4.5" y="-2" width="9" height="22" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
       <polygon points="0,-22 13,-2 -13,-2" fill="#174C40" stroke="#1C2B26" stroke-width="1.6" stroke-linejoin="round"/>
-      <rect x="13.5" y="-5.5" width="11" height="11" rx="1" fill="#1C2B26" stroke="#1C2B26" stroke-width="1.6"/>
+      <rect x="17.5" y="-5.5" width="11" height="11" rx="1" fill="#1C2B26" stroke="#1C2B26" stroke-width="1.6"/>
     </g>
       <text x="37" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">B</text>
     </g>
@@ -60,7 +60,7 @@
       <g transform="translate(37,37) rotate(0)">
       <rect x="-4.5" y="-2" width="9" height="22" fill="#174C40" stroke="#1C2B26" stroke-width="1.6"/>
       <polygon points="0,-22 13,-2 -13,-2" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6" stroke-linejoin="round"/>
-      <rect x="-24.5" y="-5.5" width="11" height="11" rx="1" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
+      <rect x="-28.5" y="-5.5" width="11" height="11" rx="1" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
     </g>
       <text x="37" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">C</text>
     </g>
@@ -69,7 +69,7 @@
       <g transform="translate(37,37) rotate(0)">
       <rect x="-4.5" y="-2" width="9" height="22" fill="#174C40" stroke="#1C2B26" stroke-width="1.6"/>
       <polygon points="0,-22 13,-2 -13,-2" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6" stroke-linejoin="round"/>
-      <rect x="13.5" y="-5.5" width="11" height="11" rx="1" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
+      <rect x="17.5" y="-5.5" width="11" height="11" rx="1" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
     </g>
       <text x="37" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">D</text>
     </g>
@@ -78,7 +78,7 @@
       <g transform="translate(37,37) rotate(90)">
       <rect x="-4.5" y="-2" width="9" height="22" fill="#174C40" stroke="#1C2B26" stroke-width="1.6"/>
       <polygon points="0,-22 13,-2 -13,-2" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6" stroke-linejoin="round"/>
-      <rect x="13.5" y="-5.5" width="11" height="11" rx="1" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
+      <rect x="17.5" y="-5.5" width="11" height="11" rx="1" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.6"/>
     </g>
       <text x="37" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">E</text>
     </g>
