@@ -7,13 +7,29 @@ import { publishPackage } from "./publish-package";
 
 const PACKAGES_ROOT = path.resolve("content/packages");
 
+function parseSemver(fileName: string): [number, number, number] {
+  const m = fileName.match(/^package\.v(\d+)\.(\d+)\.(\d+)\.json$/);
+  return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : [-1, -1, -1];
+}
+
 function listPackageFiles(): string[] {
   if (!fs.existsSync(PACKAGES_ROOT)) return [];
   return fs
     .readdirSync(PACKAGES_ROOT, { withFileTypes: true })
     .filter((d) => d.isDirectory())
-    .map((d) => path.join(PACKAGES_ROOT, d.name, "package.v1.0.0.json"))
-    .filter((p) => fs.existsSync(p))
+    .map((d) => {
+      const dir = path.join(PACKAGES_ROOT, d.name);
+      const versions = fs
+        .readdirSync(dir)
+        .filter((f) => /^package\.v\d+\.\d+\.\d+\.json$/.test(f))
+        .sort((a, b) => {
+          const va = parseSemver(a);
+          const vb = parseSemver(b);
+          return va[0] - vb[0] || va[1] - vb[1] || va[2] - vb[2];
+        });
+      return versions.length > 0 ? path.join(dir, versions[versions.length - 1]) : null;
+    })
+    .filter((p): p is string => p !== null)
     .sort();
 }
 

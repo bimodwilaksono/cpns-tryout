@@ -9,6 +9,7 @@ const DEFAULT_PACKAGE_DIR = path.resolve(
 
 function buildPackageMetadata(opts: {
   packageId: string;
+  version: string;
   title: string;
   description: string;
 }) {
@@ -17,7 +18,7 @@ function buildPackageMetadata(opts: {
     schemaVersion: "1.0.0",
     package: {
       packageId: opts.packageId,
-      version: "1.0.0",
+      version: opts.version,
       title: opts.title,
       description: opts.description,
       language: "id" as const,
@@ -126,6 +127,7 @@ function main(): void {
   const args = process.argv.slice(2);
   let pkgDir = DEFAULT_PACKAGE_DIR;
   let packageId: string | undefined;
+  let version = "1.0.0";
   let title: string | undefined;
   let description: string | undefined;
 
@@ -134,6 +136,8 @@ function main(): void {
       pkgDir = path.resolve(args[++i]);
     } else if (args[i] === "--package-id" && args[i + 1]) {
       packageId = args[++i];
+    } else if (args[i] === "--version" && args[i + 1]) {
+      version = args[++i];
     } else if (args[i] === "--title" && args[i + 1]) {
       title = args[++i];
     } else if (args[i] === "--description" && args[i + 1]) {
@@ -165,6 +169,7 @@ function main(): void {
   const assembled = {
     ...buildPackageMetadata({
       packageId: resolvedPackageId,
+      version,
       title: resolvedTitle,
       description: resolvedDescription,
     }),
@@ -186,7 +191,7 @@ function main(): void {
     process.exit(1);
   }
 
-  const outPath = path.join(pkgDir, "package.v1.0.0.json");
+  const outPath = path.join(pkgDir, `package.v${version}.json`);
   fs.writeFileSync(outPath, JSON.stringify(assembled, null, 2) + "\n", "utf-8");
   console.log(`Assembled ${combined.length} questions to ${outPath}`);
 }
