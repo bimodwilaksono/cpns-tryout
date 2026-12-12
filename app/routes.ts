@@ -3,6 +3,7 @@ import { type RouteConfig, index, layout, route } from "@react-router/dev/routes
 export default [
   index("routes/_index.tsx"),
   route("masuk", "routes/masuk.tsx"),
+  route("privasi", "routes/privasi.tsx"),
   route("api/auth/*", "routes/api.auth.$.ts"),
   route("api/guest/enter", "routes/api.guest.enter.ts"),
   route("api/guest/exit", "routes/api.guest.exit.ts"),

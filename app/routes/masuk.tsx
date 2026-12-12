@@ -464,6 +464,16 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
               </form>
             </div>
           )}
+          <p className="mt-4 text-center text-xs text-[var(--ink-secondary)]">
+            Dengan masuk, Anda menyetujui{" "}
+            <a
+              href="/privasi"
+              className="font-medium text-[var(--brand-primary)] underline-offset-2 hover:underline"
+            >
+              Kebijakan Privasi
+            </a>{" "}
+            TryoutCPNS.
+          </p>
         </section>
       </main>
     </div>
