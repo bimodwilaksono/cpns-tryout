@@ -7,9 +7,10 @@ import path from "node:path";
 import { eq, inArray } from "drizzle-orm";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
 import type { Pool } from "pg";
-import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
 // Type-only imports are erased at runtime, so they are safe before the env vars
 // below are applied to the dynamically imported application modules.
+import type { LogEntry } from "../app/lib/logger.server";
 import type { SkdPackage } from "../app/lib/package-schema";
 import type { S3Config } from "../app/lib/s3.server";
 
@@ -46,6 +47,7 @@ const {
   signAwsV4Request,
 } = await import("../app/lib/s3.server");
 const { createGuestCookieHeader } = await import("../app/lib/guest.server");
+const { setLogSink } = await import("../app/lib/logger.server");
 const { publishPackage } = await import("../scripts/publish-package");
 const { seedRules2026 } = await import("../scripts/seed-rules-2026");
 
@@ -1158,16 +1160,34 @@ describe("Slice RustFS — S3 client, publisher & bundle admin service", () => {
     it("never exports a published label without publishable evidence (falls back to draft)", async () => {
       // The version above was published through the ledger toggle while its
       // questions stayed `internal_dev_only`: exporting must stay re-importable.
-      const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+      // The fallback is observable through the logger sink (the module default
+      // level is `silent` under the test runner).
+      const entries: LogEntry[] = [];
+      const previousLogLevel = process.env.LOG_LEVEL;
+      process.env.LOG_LEVEL = "warn";
+      setLogSink((entry) => {
+        entries.push(entry);
+      });
       try {
         const exported = await exportPackageBundle(db, packageVersionId);
         expect(exported.package.status).toBe("draft");
         expect(
           validatePackageData(exported, { allowSyntheticQuotas: true }).errors
         ).toEqual([]);
-        expect(warn).toHaveBeenCalled();
+
+        const fallback = entries.find(
+          (entry) => entry.event === "package.export_draft_fallback"
+        );
+        expect(fallback).toBeDefined();
+        expect(fallback!.level).toBe("warn");
+        expect(fallback!.packageVersionId).toBe(packageVersionId);
       } finally {
-        warn.mockRestore();
+        setLogSink(null);
+        if (previousLogLevel === undefined) {
+          delete process.env.LOG_LEVEL;
+        } else {
+          process.env.LOG_LEVEL = previousLogLevel;
+        }
       }
     });
 
