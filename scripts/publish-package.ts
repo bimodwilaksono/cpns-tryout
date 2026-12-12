@@ -459,7 +459,6 @@ export async function publishPackage(
               title: existingPkg.title,
               description: existingPkg.description,
               regulationCode: existingPkg.regulationCode,
-              status: existingPkg.status,
             },
             questions: existingCanonicalQuestions,
           })
@@ -477,7 +476,6 @@ export async function publishPackage(
               title: pkg.package.title,
               description: pkg.package.description,
               regulationCode: pkg.package.regulationRef.code,
-              status: pkg.package.status,
             },
             questions: [...pkg.questions]
               .sort((a, b) => a.displayOrder - b.displayOrder)

@@ -2,10 +2,21 @@ import fs from "node:fs";
 import path from "node:path";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
 import { createDb } from "../app/db";
+import {
+  getS3Object,
+  isS3Configured,
+  loadDotEnvIfNeeded,
+} from "../app/lib/s3.server";
 import { seedRules2026 } from "./seed-rules-2026";
 import { publishPackage } from "./publish-package";
 
 const PACKAGES_ROOT = path.resolve("content/packages");
+const BUNDLES_MANIFEST_KEY = "bundles/index.json";
+
+interface BundlesManifest {
+  updatedAt?: string;
+  packages?: Array<{ key?: string }>;
+}
 
 function parseSemver(fileName: string): [number, number, number] {
   const m = fileName.match(/^package\.v(\d+)\.(\d+)\.(\d+)\.json$/);
@@ -33,7 +44,54 @@ function listPackageFiles(): string[] {
     .sort();
 }
 
+/**
+ * Fallback publish path for environments without the repository `content/`
+ * tree: pulls the bundle manifest from RustFS and publishes every listed
+ * package. Bundles are self-contained (inline `svgContent`), so no
+ * `assetsBaseDir` is needed.
+ */
+async function publishPackagesFromS3(
+  db: ReturnType<typeof createDb>["db"]
+): Promise<void> {
+  const manifestObject = await getS3Object({ key: BUNDLES_MANIFEST_KEY });
+  if (!manifestObject) {
+    console.log(
+      `[bootstrap] no local packages and no ${BUNDLES_MANIFEST_KEY} in RustFS; skipping package publish`
+    );
+    return;
+  }
+
+  const manifest = JSON.parse(
+    Buffer.from(manifestObject.bytes).toString("utf8")
+  ) as BundlesManifest;
+  const entries = (manifest.packages ?? []).filter(
+    (entry): entry is { key: string } => typeof entry?.key === "string"
+  );
+
+  if (entries.length === 0) {
+    console.log(`[bootstrap] ${BUNDLES_MANIFEST_KEY} lists no packages`);
+    return;
+  }
+
+  for (const entry of entries) {
+    const object = await getS3Object({ key: entry.key });
+    if (!object) {
+      console.warn(`[bootstrap] bundle missing in RustFS: ${entry.key}`);
+      continue;
+    }
+    const pkg = JSON.parse(Buffer.from(object.bytes).toString("utf8"));
+    const res = await publishPackage(db, pkg);
+    console.log(
+      `[bootstrap] ${pkg.package.packageId} ${res.status} (${res.packageVersionId}) [from ${entry.key}]`
+    );
+  }
+}
+
 async function main() {
+  // No-op under NODE_ENV=test / VITEST so Playwright and Vitest stay isolated
+  // from the developer `.env`.
+  loadDotEnvIfNeeded();
+
   const { db, pool } = createDb();
   try {
     await migrate(db, { migrationsFolder: path.resolve("drizzle") });
@@ -43,11 +101,19 @@ async function main() {
     console.log("[bootstrap] rules seeded");
 
     const packageFiles = listPackageFiles();
-    for (const filePath of packageFiles) {
-      const pkg = JSON.parse(fs.readFileSync(filePath, "utf-8"));
-      const res = await publishPackage(db, pkg, { assetsBaseDir: process.cwd() });
+    if (packageFiles.length > 0) {
+      for (const filePath of packageFiles) {
+        const pkg = JSON.parse(fs.readFileSync(filePath, "utf-8"));
+        const res = await publishPackage(db, pkg, { assetsBaseDir: process.cwd() });
+        console.log(
+          `[bootstrap] ${pkg.package.packageId} ${res.status} (${res.packageVersionId})`
+        );
+      }
+    } else if (isS3Configured()) {
+      await publishPackagesFromS3(db);
+    } else {
       console.log(
-        `[bootstrap] ${pkg.package.packageId} ${res.status} (${res.packageVersionId})`
+        "[bootstrap] no local packages and RustFS is not configured; skipping package publish"
       );
     }
   } finally {

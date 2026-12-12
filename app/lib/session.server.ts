@@ -2,6 +2,7 @@ import { redirect } from "react-router";
 import { auth } from "~/lib/auth.server";
 import { isGuestRequest } from "~/lib/guest.server";
 import { errorJson, sanitizeReturnTo } from "~/lib/http.server";
+import { loadDotEnvIfNeeded } from "~/lib/s3.server";
 import { ServiceError } from "~/services/errors.server";
 
 export type AuthSession = NonNullable<
@@ -87,6 +88,7 @@ export async function requireApiUser(
  * environments grant admin to every signed-in user, and production denies.
  */
 export function isAdminUser(email: string): boolean {
+  loadDotEnvIfNeeded();
   const configured = (process.env.ADMIN_EMAILS ?? "")
     .split(",")
     .map((entry) => entry.trim().toLowerCase())

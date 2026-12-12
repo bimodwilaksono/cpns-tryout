@@ -1,4 +1,51 @@
 import crypto from "node:crypto";
+import fs from "node:fs";
+import path from "node:path";
+
+let dotEnvLoaded = false;
+
+/**
+ * Loads key=value pairs from `.env` outside test runs without overwriting
+ * variables already present in `process.env`.
+ */
+export function loadDotEnvIfNeeded(): void {
+  if (
+    dotEnvLoaded ||
+    process.env.NODE_ENV === "test" ||
+    process.env.VITEST === "true"
+  ) {
+    return;
+  }
+  dotEnvLoaded = true;
+
+  const candidates = [
+    path.resolve(".env"),
+    path.resolve("web-app/.env"),
+  ];
+  const envPath = candidates.find((candidate) => fs.existsSync(candidate));
+  if (!envPath) return;
+
+  const raw = fs.readFileSync(envPath, "utf8");
+  for (const rawLine of raw.split(/\r?\n/)) {
+    const trimmed = rawLine.trim();
+    if (!trimmed || trimmed.startsWith("#")) continue;
+    const line = trimmed.startsWith("export ") ? trimmed.slice(7).trim() : trimmed;
+    const eqIdx = line.indexOf("=");
+    if (eqIdx <= 0) continue;
+    const key = line.slice(0, eqIdx).trim();
+    if (!/^[A-Za-z_][A-Za-z0-9_]*$/.test(key)) continue;
+    if (key in process.env) continue;
+
+    let val = line.slice(eqIdx + 1).trim();
+    if (
+      (val.startsWith('"') && val.endsWith('"') && val.length >= 2) ||
+      (val.startsWith("'") && val.endsWith("'") && val.length >= 2)
+    ) {
+      val = val.slice(1, -1);
+    }
+    process.env[key] = val;
+  }
+}
 
 export interface S3Config {
   endpoint: string;
@@ -12,6 +59,9 @@ export interface S3Config {
 export function getS3Config(
   env: Record<string, string | undefined> = process.env
 ): S3Config | null {
+  if (env === process.env) {
+    loadDotEnvIfNeeded();
+  }
   const endpoint = env.S3_ENDPOINT?.trim().replace(/\/+$/, "");
   const bucket = env.S3_BUCKET?.trim();
   const accessKeyId = env.S3_ACCESS_KEY_ID?.trim();

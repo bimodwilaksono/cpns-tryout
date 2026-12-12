@@ -15,6 +15,7 @@
     "package:validate": "tsx scripts/validate-package.ts",
     "package:publish": "tsx scripts/publish-package.ts",
     "package:assemble": "tsx scripts/assemble-package.ts",
+    "package:migrate-s3": "tsx scripts/migrate-packages-to-s3.ts",
     "worker:expire": "tsx app/worker/expire-attempts.ts"
   },
   "dependencies": {

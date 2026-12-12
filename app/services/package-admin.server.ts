@@ -17,7 +17,12 @@ import {
   type PackageQuestion,
   type SkdPackage,
 } from "~/lib/package-schema";
-import { getS3Config, getS3Object } from "~/lib/s3.server";
+import {
+  getS3Config,
+  getS3Object,
+  isS3Configured,
+  putS3Object,
+} from "~/lib/s3.server";
 import { ServiceError } from "~/services/errors.server";
 import { publishPackage } from "../../scripts/publish-package";
 
@@ -771,11 +776,30 @@ export async function importPackageBundle(
     throw err;
   }
 
-  return {
+  const res = {
     packageVersionId: published.packageVersionId,
     status: published.status,
     packageId: bundle.package.packageId,
     version: bundle.package.version,
     title: bundle.package.title,
   };
+
+  // Mirror the freshly imported version into RustFS as a portable bundle so a
+  // fresh environment can bootstrap packages without the repository `content/`
+  // tree. RustFS is optional infrastructure: an unavailable object store must
+  // never fail an import that already committed to Postgres.
+  if (isS3Configured()) {
+    try {
+      const exported = await exportPackageBundle(db, res.packageVersionId);
+      await putS3Object({
+        key: `bundles/${res.packageId}-v${res.version}.bundle.json`,
+        body: JSON.stringify(exported, null, 2),
+        contentType: "application/json; charset=utf-8",
+      });
+    } catch (err) {
+      console.warn("[package-admin] S3 bundle upload skipped:", err);
+    }
+  }
+
+  return res;
 }
