@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { redirect, useNavigate } from "react-router";
+import { redirect, useNavigate, Link } from "react-router";
 import { AlertCircle, Eye, EyeOff, Loader2, WifiOff } from "lucide-react";
 import type { Route } from "./+types/masuk";
 import { authClient } from "~/lib/auth-client";
@@ -466,12 +466,19 @@ export default function MasukPage({ loaderData }: Route.ComponentProps) {
           )}
           <p className="mt-4 text-center text-xs text-[var(--ink-secondary)]">
             Dengan masuk, Anda menyetujui{" "}
-            <a
-              href="/privasi"
+            <Link
+              to="/privasi"
               className="font-medium text-[var(--brand-primary)] underline-offset-2 hover:underline"
             >
               Kebijakan Privasi
-            </a>{" "}
+            </Link>{" "}
+            dan{" "}
+            <Link
+              to="/ketentuan"
+              className="font-medium text-[var(--brand-primary)] underline-offset-2 hover:underline"
+            >
+              Ketentuan Layanan
+            </Link>{" "}
             TryoutCPNS.
           </p>
         </section>
