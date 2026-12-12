@@ -536,7 +536,12 @@ export async function listPublishedPackages(
       }
     }
 
-    const latestPackages = Array.from(latestByKey.values());
+    const latestPackages = Array.from(latestByKey.values()).sort((a, b) =>
+      a.packageKey.localeCompare(b.packageKey, "en", {
+        numeric: true,
+        sensitivity: "base",
+      })
+    );
     const packageIds = latestPackages.map((p) => p.id);
 
     const countRows =

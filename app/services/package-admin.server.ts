@@ -146,7 +146,22 @@ export async function listAllPackageVersions(
     versions.map((version) => version.id)
   );
 
-  return versions.map((version) =>
+  const sortedVersions = [...versions].sort((a, b) => {
+    const byKey = a.packageKey.localeCompare(b.packageKey, "en", {
+      numeric: true,
+      sensitivity: "base",
+    });
+    if (byKey !== 0) return byKey;
+    // Show newer semver first within the same packageKey
+    const bySemver = b.semver.localeCompare(a.semver, "en", {
+      numeric: true,
+      sensitivity: "base",
+    });
+    if (bySemver !== 0) return bySemver;
+    return b.createdAt.getTime() - a.createdAt.getTime();
+  });
+
+  return sortedVersions.map((version) =>
     toAdminRow(version, countsByVersion.get(version.id) ?? emptySectionCounts())
   );
 }

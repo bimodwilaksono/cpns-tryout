@@ -229,7 +229,12 @@ export async function listPublishedPackagesForGuest(
     }
   }
 
-  const latestPackages = Array.from(latestByKey.values());
+  const latestPackages = Array.from(latestByKey.values()).sort((a, b) =>
+    a.packageKey.localeCompare(b.packageKey, "en", {
+      numeric: true,
+      sensitivity: "base",
+    })
+  );
   const pkgIds = latestPackages.map((p) => p.id);
 
   const sectionCountsByPkg = new Map<string, Record<SectionCode, number>>();
