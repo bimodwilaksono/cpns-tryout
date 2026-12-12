@@ -1,6 +1,6 @@
 import crypto from "node:crypto";
 import { createDb } from "../app/db";
-import { asset, packageVersion } from "../app/db/schema/content";
+import { asset } from "../app/db/schema/content";
 import {
   loadDotEnvIfNeeded,
   getS3Config,
@@ -20,18 +20,8 @@ const BUNDLE_CONTENT_TYPE = "application/json; charset=utf-8";
 /** Legacy row that must no longer be `published` once v1.0.1 takes over. */
 const LEGACY_VERSION = { packageId: "skd-2026-p1", version: "1.0.0" } as const;
 
-/** The canonical published set after the migration. */
-const CANONICAL_VERSIONS = [
-  { packageId: "skd-2026-p1", version: "1.0.1" },
-  { packageId: "skd-2026-p2", version: "1.0.0" },
-  { packageId: "skd-2026-p3", version: "1.0.0" },
-  { packageId: "skd-2026-p4", version: "1.0.0" },
-  { packageId: "skd-2026-p5", version: "1.0.0" },
-] as const;
-
-/** SVG assets published before the RustFS cutover should all live on S3. */
-const EXPECTED_SVG_ASSET_COUNT = 40;
 const SVG_STORAGE_KEY_PREFIX = "assets/sha256/";
+const EXPECTED_SVGS_PER_PACKAGE = 8;
 
 interface ManifestPackage {
   packageId: string;
@@ -50,6 +40,21 @@ function sha256Hex(data: string): string {
   return crypto.createHash("sha256").update(data, "utf8").digest("hex");
 }
 
+function parseSemver(semver: string): [number, number, number] {
+  const m = semver.match(/^(\d+)\.(\d+)\.(\d+)/);
+  return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : [0, 0, 0];
+}
+
+function compareSemverDesc(a: string, b: string): number {
+  const [aMaj, aMin, aPat] = parseSemver(a);
+  const [bMaj, bMin, bPat] = parseSemver(b);
+  return bMaj - aMaj || bMin - aMin || bPat - aPat;
+}
+
+function comparePackageKeyAsc(a: string, b: string): number {
+  return a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" });
+}
+
 function findRow(
   rows: AdminPackageVersionRow[],
   packageId: string,
@@ -58,6 +63,31 @@ function findRow(
   return rows.find(
     (row) => row.packageKey === packageId && row.semver === version
   );
+}
+
+/**
+ * Selects the highest semver per `packageKey` (sorted naturally `p1..pN`) so
+ * every SKD package in Postgres has one canonical published bundle on RustFS.
+ */
+function selectCanonicalRows(
+  rows: AdminPackageVersionRow[]
+): AdminPackageVersionRow[] {
+  const byPackage = new Map<string, AdminPackageVersionRow[]>();
+  for (const row of rows) {
+    const list = byPackage.get(row.packageKey) ?? [];
+    list.push(row);
+    byPackage.set(row.packageKey, list);
+  }
+
+  const canonical: AdminPackageVersionRow[] = [];
+  for (const packageKey of [...byPackage.keys()].sort(comparePackageKeyAsc)) {
+    const versions = byPackage.get(packageKey) ?? [];
+    versions.sort((a, b) => compareSemverDesc(a.semver, b.semver));
+    const latestPublished = versions.find((v) => v.status === "published");
+    const chosen = latestPublished ?? versions[0];
+    if (chosen) canonical.push(chosen);
+  }
+  return canonical;
 }
 
 async function main(): Promise<void> {
@@ -82,7 +112,7 @@ async function main(): Promise<void> {
 
   try {
     // (b) Reconcile the published ledger: withdraw the superseded v1.0.0 and
-    // make sure the five canonical versions are the ones marked published.
+    // select the latest canonical version per packageKey (naturally ordered).
     let rows = await listAllPackageVersions(db);
     console.log(`[migrate-s3] found ${rows.length} package version(s) in Postgres`);
 
@@ -106,37 +136,31 @@ async function main(): Promise<void> {
       );
     }
 
-    const canonicalRows: AdminPackageVersionRow[] = [];
-    for (const entry of CANONICAL_VERSIONS) {
-      const row = findRow(rows, entry.packageId, entry.version);
-      if (!row) {
-        throw new Error(
-          `Missing package version ${entry.packageId}@${entry.version} in Postgres; run bootstrap-db.ts (or publish it) before migrating to RustFS.`
-        );
-      }
+    const canonicalRows = selectCanonicalRows(rows);
+    if (canonicalRows.length === 0) {
+      throw new Error(
+        "No package versions found in Postgres; run bootstrap-db.ts before migrating to RustFS."
+      );
+    }
 
+    for (const row of canonicalRows) {
       if (row.status !== "published") {
         await setPackageVersionStatus(db, {
           packageVersionId: row.id,
           status: "published",
         });
         console.log(
-          `[migrate-s3] published ${entry.packageId} v${entry.version} (was '${row.status}')`
+          `[migrate-s3] published ${row.packageKey} v${row.semver} (was '${row.status}')`
         );
       } else {
-        console.log(`[migrate-s3] ${entry.packageId} v${entry.version} already published`);
+        console.log(`[migrate-s3] ${row.packageKey} v${row.semver} already published`);
       }
-
-      canonicalRows.push(row);
     }
 
     rows = await listAllPackageVersions(db);
+    const canonicalIds = new Set(canonicalRows.map((row) => row.id));
     const strayPublished = rows.filter(
-      (row) =>
-        row.status === "published" &&
-        !CANONICAL_VERSIONS.some(
-          (entry) => entry.packageId === row.packageKey && entry.version === row.semver
-        )
+      (row) => row.status === "published" && !canonicalIds.has(row.id)
     );
     if (strayPublished.length > 0) {
       console.warn(
@@ -185,6 +209,7 @@ async function main(): Promise<void> {
     );
 
     // (e) Every SVG asset must now be content-addressed on RustFS.
+    const expectedSvgCount = canonicalRows.length * EXPECTED_SVGS_PER_PACKAGE;
     const assetRows = await db.select().from(asset);
     const svgRows = assetRows.filter(
       (row) =>
@@ -201,7 +226,7 @@ async function main(): Promise<void> {
     console.log(
       `[migrate-s3] assets: ${assetRows.length} total, ${svgRows.length} SVG, ${
         svgRows.length - offS3.length
-      } on RustFS (expected ${EXPECTED_SVG_ASSET_COUNT})`
+      } on RustFS (expected ${expectedSvgCount})`
     );
 
     if (offS3.length > 0) {
@@ -212,9 +237,9 @@ async function main(): Promise<void> {
       );
     }
 
-    if (svgRows.length !== EXPECTED_SVG_ASSET_COUNT) {
+    if (svgRows.length < expectedSvgCount) {
       console.warn(
-        `[migrate-s3] warning: expected ${EXPECTED_SVG_ASSET_COUNT} SVG assets, found ${svgRows.length}.`
+        `[migrate-s3] warning: expected at least ${expectedSvgCount} SVG assets, found ${svgRows.length}.`
       );
     }
 

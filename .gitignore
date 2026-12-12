@@ -9,3 +9,5 @@ source/
 playwright-report/
 test-results/
 coverage/
+content/packages/*
+!content/packages/.gitkeep

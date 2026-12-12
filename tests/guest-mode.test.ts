@@ -55,12 +55,79 @@ describe("Guest Mode (Mode Tamu) — Limited Preview & Zero Persistence", () => 
     });
     await seedRules2026(db);
 
-    const pkgPath = path.resolve(
+    const fixturePath = path.resolve(
       process.cwd(),
-      "content/packages/skd-2026-p1/package.v1.0.0.json"
+      "tests/fixtures/synthetic-package.json"
     );
-    const pkgJson = JSON.parse(fs.readFileSync(pkgPath, "utf-8"));
-    await publishPackage(db, pkgJson, { assetsBaseDir: process.cwd() });
+    const baseFixture = JSON.parse(fs.readFileSync(fixturePath, "utf-8"));
+    const [baseTwk, baseTiu, baseTkp] = baseFixture.questions;
+    const inlineSvg =
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280"><rect width="640" height="280" fill="#FFFFFF"/><rect x="280" y="100" width="80" height="80" fill="#1F2937"/></svg>';
+    const questions = [
+      ...Array.from({ length: 5 }, (_, i) => ({
+        ...baseTwk,
+        id: `guest-fixture-twk-${i + 1}`,
+        displayOrder: i + 1,
+        stem: `${baseTwk.stem} (Sampel TWK ${i + 1})`,
+        qualityReview: {
+          ...baseTwk.qualityReview,
+          dedupNormalizedHash: `guest-fixture-twk-hash-${i + 1}`,
+        },
+      })),
+      ...Array.from({ length: 6 }, (_, i) => ({
+        ...baseTiu,
+        id: `guest-fixture-tiu-${i + 1}`,
+        displayOrder: 5 + i + 1,
+        stem: `${baseTiu.stem} (Sampel TIU ${i + 1})`,
+        qualityReview: {
+          ...baseTiu.qualityReview,
+          dedupNormalizedHash: `guest-fixture-tiu-hash-${i + 1}`,
+        },
+        stemImages:
+          i < 2
+            ? [
+                {
+                  assetId: `guest-fixture-fig-${i + 1}`,
+                  path: `tests/fixtures/guest-fig-${i + 1}.svg`,
+                  mimeType: "image/svg+xml",
+                  width: 640,
+                  height: 280,
+                  altText: `Diagram figural sampel ${i + 1}`,
+                  svgContent: inlineSvg,
+                },
+              ]
+            : [],
+      })),
+      ...Array.from({ length: 7 }, (_, i) => ({
+        ...baseTkp,
+        id: `guest-fixture-tkp-${i + 1}`,
+        displayOrder: 11 + i + 1,
+        stem: `${baseTkp.stem} (Sampel TKP ${i + 1})`,
+        qualityReview: {
+          ...baseTkp.qualityReview,
+          dedupNormalizedHash: `guest-fixture-tkp-hash-${i + 1}`,
+        },
+      })),
+    ];
+    const pkgJson = {
+      ...baseFixture,
+      package: {
+        ...baseFixture.package,
+        packageId: "skd-2026-p1",
+        version: "1.0.99",
+        title: "Simulasi SKD CPNS 2026 — Guest Fixture",
+        sectionQuotas: { TWK: 5, TIU: 6, TKP: 7 },
+        scoringRules: {
+          ...baseFixture.package.scoringRules,
+          TWK: { ...baseFixture.package.scoringRules.TWK, maxScore: 25 },
+          TIU: { ...baseFixture.package.scoringRules.TIU, maxScore: 30 },
+          TKP: { ...baseFixture.package.scoringRules.TKP, maxScore: 35 },
+          maxTotal: 90,
+        },
+      },
+      questions,
+    };
+    await publishPackage(db, pkgJson, { allowSyntheticQuotas: true });
   });
 
   afterAll(async () => {

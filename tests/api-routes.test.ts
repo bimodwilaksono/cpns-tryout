@@ -127,17 +127,13 @@ describe("Slice 3B+4B — Candidate Resource API Routes & Private Assets", () =>
     });
     createdPackageVersionId = published.packageVersionId;
 
-    // Seed one display_cleared SVG asset referencing an actual Package 1 SVG on disk.
-    // The content hash is computed BEFORE querying: when bootstrap-db /
-    // publishPackage ran with S3 enabled, the row already exists under the
-    // content-addressed key `assets/sha256/<sha256>.svg` instead of the source
-    // path, so the lookup must match either key — otherwise the insert below
-    // violates `asset_sha256_unique`.
-    const svgPath = "content/packages/skd-2026-p1/assets/tiu-fig-058.svg";
-    const sha256 = crypto
-      .createHash("sha256")
-      .update(fs.readFileSync(path.resolve(process.cwd(), svgPath)))
-      .digest("hex");
+    // Seed one display_cleared SVG asset using inlineContent so the test is
+    // decoupled from local `content/packages/` files while still exercising
+    // authenticated SVG delivery via `/api/assets/:assetId`.
+    const svgXml =
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280"><rect width="640" height="280" fill="#FFFFFF"/><circle cx="320" cy="140" r="40" fill="#1F2937"/></svg>';
+    const svgPath = "tests/fixtures/api-routes-fig.svg";
+    const sha256 = crypto.createHash("sha256").update(svgXml, "utf8").digest("hex");
     const [existingAsset] = await db
       .select()
       .from(asset)
@@ -151,6 +147,7 @@ describe("Slice 3B+4B — Candidate Resource API Routes & Private Assets", () =>
         .values({
           sha256,
           storageKey: svgPath,
+          inlineContent: svgXml,
           mediaType: "image/svg+xml",
           width: 640,
           height: 280,
