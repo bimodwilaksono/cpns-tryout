@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+  <rect width="640" height="280" fill="#FFFFFF"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <g transform="translate(24, 28)">
+      <rect x="0" y="0" width="80" height="80" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <line x1="20" y1="14" x2="20" y2="66" stroke="#1C2B26" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="20,14 56,26 20,38" fill="#174C40"/>
+      <rect x="28" y="6" width="8" height="8" fill="#174C40"/>
+      <text x="40" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">1</text>
+    </g>
+    <text x="136" y="76" text-anchor="middle" font-size="22" font-weight="700" fill="#4E5E57">:</text>
+    <g transform="translate(168, 28)">
+      <rect x="0" y="0" width="80" height="80" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <line x1="66" y1="60" x2="14" y2="60" stroke="#1C2B26" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="66,60 54,24 42,60" fill="#174C40"/>
+      <rect x="66" y="44" width="8" height="8" fill="#174C40"/>
+      <text x="40" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">2</text>
+    </g>
+    <text x="280" y="76" text-anchor="middle" font-size="20" font-weight="700" fill="#174C40">::</text>
+    <g transform="translate(312, 28)">
+      <rect x="0" y="0" width="80" height="80" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <line x1="20" y1="14" x2="20" y2="66" stroke="#1C2B26" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="20,66 50,56 20,46" fill="#174C40"/>
+      <rect x="48" y="8" width="8" height="8" fill="#174C40"/>
+      <text x="40" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">3</text>
+    </g>
+    <text x="424" y="76" text-anchor="middle" font-size="22" font-weight="700" fill="#4E5E57">:</text>
+    <g transform="translate(456, 28)">
+      <rect x="0" y="0" width="80" height="80" rx="6" fill="#E6EFEA" stroke="#174C40" stroke-width="2.2" stroke-dasharray="5 3"/>
+      <text x="40" y="51" text-anchor="middle" font-size="30" font-weight="700" fill="#174C40">?</text>
+      <text x="40" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">?</text>
+    </g>
+    <line x1="24" y1="146" x2="616" y2="146" stroke="#CBD5E1" stroke-width="1"/>
+    <g transform="translate(24, 166)">
+      <rect x="0" y="0" width="80" height="80" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <line x1="60" y1="14" x2="60" y2="66" stroke="#1C2B26" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="60,66 30,56 60,46" fill="#174C40"/>
+      <rect x="24" y="8" width="8" height="8" fill="#174C40"/>
+      <text x="40" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">A</text>
+    </g>
+    <g transform="translate(148, 166)">
+      <rect x="0" y="0" width="80" height="80" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <line x1="66" y1="20" x2="14" y2="20" stroke="#1C2B26" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="14,20 24,50 34,20" fill="#174C40"/>
+      <rect x="64" y="48" width="8" height="8" fill="#174C40"/>
+      <text x="40" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">B</text>
+    </g>
+    <g transform="translate(272, 166)">
+      <rect x="0" y="0" width="80" height="80" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <line x1="14" y1="60" x2="66" y2="60" stroke="#1C2B26" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="66,60 56,30 46,60" fill="#174C40"/>
+      <rect x="8" y="24" width="8" height="8" fill="#174C40"/>
+      <text x="40" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">C</text>
+    </g>
+    <g transform="translate(396, 166)">
+      <rect x="0" y="0" width="80" height="80" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <line x1="20" y1="66" x2="20" y2="14" stroke="#1C2B26" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="20,14 50,24 20,34" fill="#174C40"/>
+      <rect x="48" y="64" width="8" height="8" fill="#174C40"/>
+      <text x="40" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">D</text>
+    </g>
+    <g transform="translate(520, 166)">
+      <rect x="0" y="0" width="80" height="80" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <line x1="66" y1="60" x2="14" y2="60" stroke="#1C2B26" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="14,60 24,30 34,60" fill="#174C40"/>
+      <rect x="64" y="24" width="8" height="8" fill="#174C40"/>
+      <text x="40" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">E</text>
+    </g>
+  </g>
+</svg>

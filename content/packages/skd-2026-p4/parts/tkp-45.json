@@ -1,0 +1,3838 @@
+[
+  {
+    "id": "skd-2026-p4-q066",
+    "questionVersion": 1,
+    "displayOrder": 66,
+    "section": "TKP",
+    "topicCode": "tkp_pelayanan_publik",
+    "subtopicLabel": "Pelayanan Publik",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang nelayan pesisir datang ke kantor pelayanan kabupaten untuk mengurus dokumen lingkungan bagi usaha budi daya tambak kecilnya, yang pengurusannya disesuaikan dengan skala dan risiko usaha. Ia belum pernah mengurus dokumen semacam itu dan tampak bingung memahami persyaratan yang tercantum di papan layanan. Dokumen dasar seperti KTP dan surat keterangan usaha sudah ia bawa, dan loket pendampingan tersedia pada hari itu. Tindakan Anda sebagai petugas loket adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Membantu memeriksa kelengkapan berkas pemohon, mencatat kekurangan dokumen pada lembar kendali, lalu meminta pemohon melengkapi seluruhnya pada kunjungan berikutnya.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "B",
+        "text": "Menyambut pemohon dengan ramah, menjelaskan persyaratan dokumen lingkungan sesuai skala dan risiko usaha, dan mendampingi pengisian berkasnya.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Menyerahkan brosur persyaratan kepada pemohon dan meminta ia kembali setelah seluruh berkas dinyatakan lengkap oleh petugas verifikasi.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Mengarahkan pemohon bertanya kepada kader kelompok nelayan yang dianggap lebih memahami prosedur pengurusan dokumen lingkungan.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Mengarahkan pemohon mendaftar sendiri secara daring dan menyiapkan akun serta perangkat yang memadai sebelum kembali ke loket untuk verifikasi berkas.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Menyambut pemohon dengan ramah, menjelaskan persyaratan dokumen lingkungan sesuai skala dan risiko usaha, dan mendampingi pengisian berkasnya hingga tuntas.",
+      "rationale": "Pelayanan publik menuntut petugas menuntaskan hambatan pemohon, bukan sekadar menyampaikan informasi; opsi 4 sudah memeriksa berkas, tetapi penyelesaiannya masih ditunda ke kunjungan berikutnya. Pilihan bernilai 5 dinilai paling tepat karena menyambut pemohon dengan ramah, menjelaskan persyaratan dokumen lingkungan sesuai skala dan risiko usaha, dan mendampingi pengisian berkasnya hingga tuntas.",
+      "optionRationales": {
+        "A": "Poin 4: Memeriksa dan mencatat kekurangan berkas membantu, tetapi penyelesaiannya masih ditunda ke kunjungan berikutnya.",
+        "B": "Poin 5: Mendampingi pemohon sejak penjelasan hingga berkas terisi sehingga hambatannya selesai pada kunjungan itu.",
+        "C": "Poin 3: Memberi bahan informasi tanpa pendampingan membebani pemohon yang belum memahami persyaratan.",
+        "D": "Poin 1: Mengalihkan layanan ke pihak di luar petugas loket tanpa kepastian pendampingan resmi.",
+        "E": "Poin 2: Mengalihkan pengurusan ke kanal daring tanpa menilai kesiapan pemohon yang belum terbiasa."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Pelayanan Publik)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "e3f0812c84ca351fb2d9844c3329391bbebba2bc0bc06d283499ebd785218188",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q067",
+    "questionVersion": 1,
+    "displayOrder": 67,
+    "section": "TKP",
+    "topicCode": "tkp_pelayanan_publik",
+    "subtopicLabel": "Pelayanan Publik",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Instansi Anda menjadi tuan rumah konsultasi publik dokumen lingkungan hidup untuk rencana pembangunan fasilitas pengolahan sampah. Sebagian warga mendukung, sebagian lain menolak keras karena khawatir bau dan penurunan nilai tanah. Suasana mulai memanas dan Anda bertugas sebagai petugas pendamping layanan. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Meredakan ketegangan, memastikan setiap suara didengar dalam sesi yang tertib, dan mencatat seluruh aspirasi warga.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Meminta warga yang menolak meninggalkan ruangan agar konsultasi dapat dilanjutkan dengan pihak yang setuju.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "C",
+        "text": "Menutup sesi konsultasi karena dianggap tidak produktif dan melanjutkan agenda berikutnya.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "D",
+        "text": "Mendengarkan pihak yang paling vokal berbicara lalu menyampaikan ringkasannya kepada pimpinan setelah sesi selesai.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Menjeda sesi konsultasi untuk menerima masukan tertulis dari semua pihak, membacakannya secara berurutan, dan meminta tanggapan tertulis pula atas setiap masukan itu.",
+        "image": null,
+        "points": 4
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Meredakan ketegangan, memastikan setiap suara didengar dalam sesi yang tertib, dan mencatat seluruh aspirasi warga.",
+      "rationale": "Konsultasi publik menuntut semua pihak didengar dan tercatat; opsi 4 menampung masukan tertulis, tetapi menutup diskusi yang menjadi inti forum. Pilihan bernilai 5 dinilai paling tepat karena meredakan ketegangan, memastikan setiap suara didengar dalam sesi yang tertib, dan mencatat seluruh aspirasi warga.",
+      "optionRationales": {
+        "A": "Poin 5: Menjaga ketertiban sesi sekaligus menjamin semua aspirasi tercatat sehingga konsultasi berjalan partisipatif.",
+        "B": "Poin 1: Mengeluarkan warga yang kritis bertentangan dengan prinsip konsultasi publik yang inklusif.",
+        "C": "Poin 2: Menghentikan forum dan mematikan hak partisipasi warga dalam konsultasi dokumen lingkungan.",
+        "D": "Poin 3: Memberi ruang pada satu pihak saja sehingga tidak mewakili seluruh kepentingan warga.",
+        "E": "Poin 4: Menampung semua masukan secara tertulis, tetapi menutup ruang diskusi yang justru menjadi inti konsultasi publik."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Pelayanan Publik)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "3141507e37364e331b512033e4b2ffc5983c5fa7595b6123cfd8732d82027aed",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q068",
+    "questionVersion": 1,
+    "displayOrder": 68,
+    "section": "TKP",
+    "topicCode": "tkp_pelayanan_publik",
+    "subtopicLabel": "Pelayanan Publik",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang pelaku usaha kecil yang mengurus dokumen lingkungan sesuai skala dan risiko usaha diberi tahu rekannya bahwa proses bisa dipercepat dengan membayar 'biaya pelicin' kepada 'orang dalam'. Pelaku usaha itu mulai mempertimbangkan tawaran tersebut dan bertanya kepada Anda sebagai petugas layanan. Jawaban Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menuturkan bahwa mempercepat proses dengan membayar adalah kewenangan pemilik usaha.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "B",
+        "text": "Menjawab bahwa hal semacam itu lazim terjadi dan sebaiknya tidak dibesar-besarkan.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "C",
+        "text": "Menganjurkan pemohon melaporkan tawaran tersebut melalui saluran pengaduan resmi instansi, mencatat nama dan waktu kejadiannya, serta memastikan laporan itu diterima petugas yang berwenang.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan agar tawaran itu diabaikan saja tanpa penjelasan lebih lanjut kepada pemohon.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan bahwa pengurusan dokumen lingkungan tidak dipungut biaya di luar tarif resmi, menunjukkan standar layanan, dan mengenalkan kanal pengaduan resmi.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Menjelaskan bahwa pengurusan dokumen lingkungan tidak dipungut biaya di luar tarif resmi, menunjukkan standar layanan, dan mengenalkan kanal pengaduan resmi.",
+      "rationale": "Petugas layanan harus memutus rantai pungutan gelap dengan edukasi; opsi 4 sudah menyalurkan laporan, tetapi belum menjelaskan biaya resmi dan jalur pengaduannya. Pilihan bernilai 5 dinilai paling tepat karena menjelaskan bahwa pengurusan dokumen lingkungan tidak dipungut biaya di luar tarif resmi, menunjukkan standar layanan, dan mengenalkan kanal pengaduan resmi.",
+      "optionRationales": {
+        "A": "Poin 1: Membenarkan praktik mencurigakan dan berpotensi merugikan pemohon.",
+        "B": "Poin 2: Menormalkan pungutan gelap dan mengabaikan perlindungan pelaku usaha kecil.",
+        "C": "Poin 4: Menyalurkan laporan ke kanal resmi itu tepat, tetapi momen kritis pemohon belum terjawab soal biaya dan prosedurnya.",
+        "D": "Poin 3: Menasihati tanpa edukasi membuat pemohon tetap rentan terhadap tawaran serupa.",
+        "E": "Poin 5: Memberi edukasi biaya resmi, standar layanan, dan jalur pengaduan sehingga pemohon terlindungi dari pungutan gelap."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Pelayanan Publik)",
+        "UU No. 20 Tahun 2023 tentang ASN"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "dd50770629f439fcee2636d996ef29451c6940a03c0a1213633cd5063163282d",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q069",
+    "questionVersion": 1,
+    "displayOrder": 69,
+    "section": "TKP",
+    "topicCode": "tkp_pelayanan_publik",
+    "subtopicLabel": "Pelayanan Publik",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang warga meminta salinan dokumen keputusan izin lingkungan untuk kawasan budi daya di desanya karena ingin memantau kesesuaian kegiatan perusahaan. Salinan dokumen itu memuat lampiran berisi NIK dan alamat pribadi warga lain. Anda bertugas di bagian pelayanan informasi dan data. Tindakan Anda yang paling tepat adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak permintaan karena dokumen perizinan perusahaan dianggap rahasia seluruhnya.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "B",
+        "text": "Memberikan seluruh dokumen apa adanya kepada pemohon, termasuk lampiran yang memuat NIK dan alamat pribadi warga lain, tanpa penyaringan atau pemeriksaan hak akses.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "C",
+        "text": "Mencatat permintaan lalu memberi tanda terima tanpa menjelaskan batas waktu penyelesaiannya.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "D",
+        "text": "Mengarahkan warga mengakses situs resmi perusahaan untuk mencari sendiri dokumen yang diminta.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Memverifikasi hak akses pemohon, menyediakan dokumen sesuai ketentuan keterbukaan informasi, dan menutup bagian yang dikecualikan.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Memverifikasi hak akses pemohon, menyediakan dokumen sesuai ketentuan keterbukaan informasi, dan menutup bagian yang dikecualikan.",
+      "rationale": "Permintaan informasi publik harus dipenuhi sejauh tidak menyinggung pengecualian; opsi 4 mencatat permintaan, tetapi tidak menjelaskan alur dan tenggatnya. Pilihan bernilai 5 dinilai paling tepat karena memverifikasi hak akses pemohon, menyediakan dokumen sesuai ketentuan keterbukaan informasi, dan menutup bagian yang dikecualikan.",
+      "optionRationales": {
+        "A": "Poin 2: Menutup akses informasi publik yang sebenarnya dapat diberikan sebagian.",
+        "B": "Poin 1: Membuka data pribadi warga lain tanpa dasar dan tanpa pemeriksaan hak akses.",
+        "C": "Poin 4: Formal secara administrasi, tetapi pemohon tidak memperoleh kejelasan alur dan tenggat layanan.",
+        "D": "Poin 3: Mengalihkan pencarian dokumen tanpa memastikan pemohon benar-benar memperoleh salinannya.",
+        "E": "Poin 5: Menyeimbangkan keterbukaan informasi dengan kewajiban melindungi data pribadi pihak lain dalam dokumen."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Pelayanan Publik)",
+        "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik Pasal 22",
+        "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "3177b7c06386560c3b0bc957875f9a7dc6e13fd615e7eb1e0e7759d0bcacdd0e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q070",
+    "questionVersion": 1,
+    "displayOrder": 70,
+    "section": "TKP",
+    "topicCode": "tkp_pelayanan_publik",
+    "subtopicLabel": "Pelayanan Publik",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Protes warga menentang rencana lokasi fasilitas pengolahan sampah semakin tajam, dan kantor pelayanan Anda dibanjiri telepon dari kedua pihak yang saling menyalahkan. Sebagian rekan kerja mulai terbuka membela salah satu sisi. Sebagai koordinator layanan, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendengarkan keluhan masing-masing pihak secara bergantian, mencatat pokok keluhannya, dan menyampaikan ringkasan lengkapnya kepada koordinator layanan pada hari yang sama.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa keputusan lokasi sudah final dan warga cukup menerima hasilnya.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "C",
+        "text": "Menjaga netralitas layanan, melayani semua pihak tanpa diskriminasi, dan meneruskan aspirasi warga kepada pemegang keputusan melalui jalur resmi.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Menghindari isu tersebut dan hanya melayani administrasi yang tidak berkaitan dengan perizinan.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Memihak salah satu kelompok warga agar hubungan dengan kelompok tersebut tetap baik.",
+        "image": null,
+        "points": 1
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Menjaga netralitas layanan, melayani semua pihak tanpa diskriminasi, dan meneruskan aspirasi warga kepada pemegang keputusan melalui jalur resmi.",
+      "rationale": "Koordinator layanan harus netral sekaligus menyalurkan aspirasi; opsi 4 mencatat keluhan, tetapi belum meneruskannya ke pemegang keputusan. Pilihan bernilai 5 dinilai paling tepat karena menjaga netralitas layanan, melayani semua pihak tanpa diskriminasi, dan meneruskan aspirasi warga kepada pemegang keputusan melalui jalur resmi.",
+      "optionRationales": {
+        "A": "Poin 4: Mendengar dan mencatat itu baik, tetapi aspirasi belum diteruskan kepada pemegang keputusan.",
+        "B": "Poin 2: Menutup dialog dan mengabaikan hak warga untuk didengar.",
+        "C": "Poin 5: Netral, inklusif, dan menyalurkan aspirasi lewat jalur yang benar tanpa memihak.",
+        "D": "Poin 3: Menghindari persoalan di tengah kebutuhan warga akan kejelasan layanan.",
+        "E": "Poin 1: Memihak satu kelompok merusak netralitas dan keadilan layanan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Pelayanan Publik)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "e29ee5cadcba5670f74843c73ccb6f1c4a27002de97143c209ab1c223822bfc6",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q071",
+    "questionVersion": 1,
+    "displayOrder": 71,
+    "section": "TKP",
+    "topicCode": "tkp_pelayanan_publik",
+    "subtopicLabel": "Pelayanan Publik",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang nelayan dari pulau kecil harus segera berangkat melaut esok pagi, tetapi berkas pengurusan dokumen lingkungan budi dayanya masih menunggu tanda tangan atasan yang sedang dinas luar. Pemohon sudah berada di kantor dan tidak bisa pulang-pergi karena jadwal kapal hanya dua kali sebulan. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberi jadwal pengajuan ulang yang pasti setelah atasan bertugas, lalu meminta pemohon membawa pulang berkasnya.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "B",
+        "text": "Menghubungi pejabat berwenang agar penandatanganan dilakukan melalui tanda tangan elektronik sesuai prosedur atau pengiriman hasil resmi secara daring.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Menolak melayani karena tanda tangan atasan tidak dapat digantikan siapa pun.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "D",
+        "text": "Menerima berkas pemohon dan berjanji memproses pengurusan dokumen lingkungan itu secepatnya setelah atasan kembali dari dinas luar, tanpa menyebut waktu penyelesaian.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "E",
+        "text": "Menyuruh pemohon menunggu di kantor sampai atasan kembali dari dinas luar.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Menghubungi pejabat berwenang agar penandatanganan dilakukan melalui tanda tangan elektronik sesuai prosedur atau pengiriman hasil resmi secara daring.",
+      "rationale": "Pelayanan harus mencari mekanisme sah agar pemohon tidak dirugikan; opsi 4 menjanjikan percepatan, tetapi tanpa kepastian waktu bagi pemohon yang terikat jadwal kapal. Pilihan bernilai 5 dinilai paling tepat karena menghubungi pejabat berwenang agar penandatanganan dilakukan melalui tanda tangan elektronik sesuai prosedur atau pengiriman hasil resmi secara daring.",
+      "optionRationales": {
+        "A": "Poin 3: Memberi kepastian jadwal, tetapi menambah beban kunjungan yang seharusnya bisa dihindari.",
+        "B": "Poin 5: Solutif dan tetap taat pada mekanisme sah sehingga pemohon tidak menanggung biaya menunggu.",
+        "C": "Poin 1: Kaku dan mengabaikan mekanisme sah yang tersedia dalam aturan.",
+        "D": "Poin 4: Menjanjikan percepatan tanpa kepastian waktu bagi pemohon yang jadwal kapalnya terbatas.",
+        "E": "Poin 2: Membebani pemohon menunggu tanpa kepastian penyelesaian."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Pelayanan Publik)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "2925202830b682bc97eb01dbdabfa6c31bcd8755ccf12c1c77af049d3daa4748",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q072",
+    "questionVersion": 1,
+    "displayOrder": 72,
+    "section": "TKP",
+    "topicCode": "tkp_pelayanan_publik",
+    "subtopicLabel": "Pelayanan Publik",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dasbor kualitas lingkungan berbasis data sensor telah dipasang instansi Anda dan dapat diakses publik. Namun warga yang datang ke kantor sering bingung membaca grafik dan angka di layar. Sebagai petugas ruang layanan, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Membantu warga membaca data dengan bahasa sederhana, serta mengusulkan penyediaan infografis dan panduan visual agar dasbor mudah dipahami.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan bahwa warga cukup membaca judul grafik tanpa perlu memahami detail data.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "C",
+        "text": "Menyarankan warga mempelajari sendiri materi pelatihan penggunaan dasbor yang diunggah di situs instansi, lalu menghubungi petugas bila masih bingung.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "D",
+        "text": "Menuturkan bahwa dasbor ditujukan bagi kalangan ahli sehingga kebingungan warga adalah hal wajar.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "E",
+        "text": "Menutup akses dasbor publik karena dianggap kurang bermanfaat bagi warga awam.",
+        "image": null,
+        "points": 1
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Membantu warga membaca data dengan bahasa sederhana, serta mengusulkan penyediaan infografis dan panduan visual agar dasbor mudah dipahami.",
+      "rationale": "Layanan informasi harus menjembatani kesenjangan pemahaman; opsi 4 mengarahkan belajar mandiri, tetapi tidak mendampingi warga pada saat kebingungannya muncul. Pilihan bernilai 5 dinilai paling tepat karena membantu warga membaca data dengan bahasa sederhana, serta mengusulkan penyediaan infografis dan panduan visual agar dasbor mudah dipahami.",
+      "optionRationales": {
+        "A": "Poin 5: Responsif dan edukatif, sekaligus mendorong perbaikan media informasi layanan.",
+        "B": "Poin 3: Menghemat waktu petugas, tetapi kebingungan warga tidak terselesaikan.",
+        "C": "Poin 4: Memberi kanal belajar mandiri, tetapi tidak mendampingi warga saat kebingungannya terjadi.",
+        "D": "Poin 2: Bersikap elitis dan mengabaikan kebutuhan pemohon awam.",
+        "E": "Poin 1: Menutup hak akses informasi publik yang sudah dibangun."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Pelayanan Publik)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "2dd364d2df8005891807974acde402ad5f94fa11869e42473b18c3515627d8b3",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q073",
+    "questionVersion": 1,
+    "displayOrder": 73,
+    "section": "TKP",
+    "topicCode": "tkp_pelayanan_publik",
+    "subtopicLabel": "Pelayanan Publik",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah LSM lingkungan menemukan bahwa standar waktu penyelesaian persetujuan lingkungan yang dijanjikan instansi Anda tidak tercantum di situs resmi maupun papan layanan, padahal komitmen itu tertulis dalam dokumen rencana strategis. LSM itu menyampaikannya secara terbuka. Sebagai pimpinan unit pelayanan, langkah Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan permohonan maaf kepada LSM, menjanjikan perbaikan informasi dalam waktu dekat, dan mencatat temuan tersebut sebagai bahan evaluasi internal unit pada rapat berikutnya.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "B",
+        "text": "Meminta LSM mengirim laporan tertulis resmi terlebih dahulu sebelum unit melakukan tindakan apa pun.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "C",
+        "text": "Memverifikasi temuan terhadap standar pelayanan yang ditetapkan, melengkapi publikasi standar waktu di semua kanal, dan melaporkan hasil perbaikannya kepada LSM.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Menanggapi bahwa ketidaklengkapan informasi tersebut bukan kesalahan unit pelayanan.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikan temuan tersebut karena LSM bukan pihak yang berkepentingan langsung.",
+        "image": null,
+        "points": 1
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Memverifikasi temuan terhadap standar pelayanan yang ditetapkan, melengkapi publikasi standar waktu di semua kanal, dan melaporkan hasil perbaikannya kepada LSM.",
+      "rationale": "Keterbukaan standar layanan harus dipulihkan secara terverifikasi; opsi 4 meminta maaf dan berjanji, tetapi tidak memeriksa penyebabnya. Pilihan bernilai 5 dinilai paling tepat karena memverifikasi temuan terhadap standar pelayanan yang ditetapkan, melengkapi publikasi standar waktu di semua kanal, dan melaporkan hasil perbaikannya kepada LSM.",
+      "optionRationales": {
+        "A": "Poin 4: Menjanjikan perbaikan tanpa verifikasi dan tanpa evaluasi penyebab ketidaksesuaian.",
+        "B": "Poin 3: Memperlambat respons dengan syarat administratif yang tidak diperlukan.",
+        "C": "Poin 5: Akuntabel dan tuntas: temuan diverifikasi terhadap standar, diperbaiki, dan hasilnya dilaporkan kembali.",
+        "D": "Poin 2: Defensif dan menutup peluang perbaikan layanan.",
+        "E": "Poin 1: Mengabaikan pengawasan masyarakat dan merugikan pemohon informasi."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Pelayanan Publik)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "99bc8c91bdfca48a0283db2f13caf194c1e1b2417b1f9e468f30adb1d55c2b08",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q074",
+    "questionVersion": 1,
+    "displayOrder": 74,
+    "section": "TKP",
+    "topicCode": "tkp_jejaring_kerja",
+    "subtopicLabel": "Jejaring Kerja",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Instansi Anda akan menjalankan program rehabilitasi mangrove bersama kelompok nelayan pesisir. Warga sudah dua kali menolak program serupa dari pihak lain karena dianggap tidak jelas manfaatnya. Sebagai penanggung jawab kegiatan, langkah awal Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Membuka sesi konsultasi terbuka bagi warga untuk menyampaikan harapan sebelum kegiatan dimulai, lalu merangkumnya sebagai bahan perbaikan rencana.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "B",
+        "text": "Menyusun jadwal kegiatan sendiri lalu mengundang warga hadir pada hari pelaksanaan.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "C",
+        "text": "Menyerahkan koordinasi program kepada pemuda desa karena dianggap paling memahami kondisi lokal.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Menggalang tokoh nelayan dan pemimpin adat untuk musyawarah awal, menyamakan tujuan program, dan menyusun rencana kerja bersama.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Mengirimkan pemberitahuan rencana program beserta nomor kontak petugas sebelum rencana dikunci agar warga dapat menyampaikan keberatan.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menggalang tokoh nelayan dan pemimpin adat untuk musyawarah awal, menyamakan tujuan program, dan menyusun rencana kerja bersama.",
+      "rationale": "Jejaring kerja dibangun atas kepercayaan pemangku kepentingan; opsi 4 membuka konsultasi, tetapi belum melibatkan tokoh yang dipercaya warga. Pilihan bernilai 5 dinilai paling tepat karena menggalang tokoh nelayan dan pemimpin adat untuk musyawarah awal, menyamakan tujuan program, dan menyusun rencana kerja bersama.",
+      "optionRationales": {
+        "A": "Poin 4: Mendengar harapan warga, tetapi belum melibatkan pemegang pengaruh lokal yang dipercaya.",
+        "B": "Poin 1: Warga hanya dijadikan penonton karena tidak dilibatkan dalam perencanaan.",
+        "C": "Poin 3: Menyerahkan koordinasi sepenuhnya berisiko kehilangan arah program.",
+        "D": "Poin 5: Kolaboratif dan berbasis musyawarah sehingga rasa memiliki warga tumbuh sejak tahap desain.",
+        "E": "Poin 2: Komunikasi satu arah tanpa dialog langsung dengan warga."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Jejaring Kerja)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "fc036643a20be42cada4ae76e0291febc3cd7cd1b6e561f3224f9cf82602c64a",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q075",
+    "questionVersion": 1,
+    "displayOrder": 75,
+    "section": "TKP",
+    "topicCode": "tkp_jejaring_kerja",
+    "subtopicLabel": "Jejaring Kerja",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang mahasiswa dari perguruan tinggi dalam daerah menghubungi Anda karena ingin menggunakan data pemantauan lingkungan instansi untuk skripsinya. Data mentah instansi memuat nama dan nomor kontak responden, sementara laporan agregatnya tersedia terbuka di situs instansi. Mahasiswa itu belum familiar dengan prosedur permintaan data. Tanggapan Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengarahkan mahasiswa memakai laporan agregat yang sudah dipublikasikan di situs web instansi, menjelaskan cakupan datanya, dan menyarankan mengutipnya sebagai sumber utama skripsi.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "B",
+        "text": "Meminta mahasiswa menghubungi kepala bidang terlebih dahulu, menyiapkan surat pengantar kampus, dan menunggu arahan tanpa penjelasan alur permohonan.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan prosedur permintaan data resmi, menyepakati kebutuhan variabel dan keluaran riset bersama mahasiswa, serta membantu melengkapi permohonannya.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Memberikan seluruh data mentah, termasuk nama dan nomor kontak responden, agar skripsi mahasiswa cepat selesai.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Menolak permintaan karena data pemantauan hanya boleh digunakan untuk keperluan internal instansi.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Menjelaskan prosedur permintaan data resmi, menyepakati kebutuhan variabel dan keluaran riset bersama mahasiswa, serta membantu melengkapi permohonannya.",
+      "rationale": "Kolaborasi data harus prosedural dan terlindungi; opsi 4 mengarahkan ke laporan agregat, tetapi tidak memfasilitasi kebutuhan variabel riset mahasiswa. Pilihan bernilai 5 dinilai paling tepat karena menjelaskan prosedur permintaan data resmi, menyepakati kebutuhan variabel dan keluaran riset bersama mahasiswa, serta membantu melengkapi permohonannya.",
+      "optionRationales": {
+        "A": "Poin 4: Memanfaatkan sumber terbuka itu aman, tetapi kebutuhan variabel riset mahasiswa tidak terfasilitasi.",
+        "B": "Poin 3: Mengalihkan permohonan tanpa memberi pemahaman prosedur kepada pemohon.",
+        "C": "Poin 5: Membuka kolaborasi akademik secara prosedural sekaligus menjaga pemanfaatan data tetap bertanggung jawab.",
+        "D": "Poin 1: Membuka data pribadi responden tanpa dasar dan tanpa kendali penggunaan.",
+        "E": "Poin 2: Menutup peluang kolaborasi akademik yang sah dan bermanfaat."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Jejaring Kerja)",
+        "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "b8f61c1458600f58e85b7e8141f697b35629e0e4517de793a885fd71b3b89d1c",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q076",
+    "questionVersion": 1,
+    "displayOrder": 76,
+    "section": "TKP",
+    "topicCode": "tkp_jejaring_kerja",
+    "subtopicLabel": "Jejaring Kerja",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah LSM lingkungan menawarkan kerja sama program pengelolaan sampah pesisir. Tawarannya menarik, namun LSM tersebut belum pernah berkolaborasi resmi dengan instansi mana pun dan belum memiliki laporan keuangan yang dapat diverifikasi. Sebagai penanggung jawab kerja sama, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak tawaran karena LSM tersebut belum pernah diaudit dan belum memiliki rekam jejak kerja sama dengan instansi.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "B",
+        "text": "Merespons positif tawaran itu, lalu mengusulkan formalisasi kerja sama melalui nota kesepahaman, kejelasan sumber dana, dan mekanisme pelaporan.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Menerima kerja sama secara lisan agar cepat dimulai dan hanya menyepakati laporan akhir.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "D",
+        "text": "Meminta proposal lengkap beserta bukti sumber dana untuk telaah awal bersama tim, lalu memutuskan kelanjutan pembicaraan setelah telaah itu selesai.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "E",
+        "text": "Menerima seluruh pendanaan dari LSM tanpa memverifikasi sumber dananya.",
+        "image": null,
+        "points": 1
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Merespons positif tawaran itu, lalu mengusulkan formalisasi kerja sama melalui nota kesepahaman, kejelasan sumber dana, dan mekanisme pelaporan.",
+      "rationale": "Kemitraan perlu dibuka sekaligus diamankan; opsi 4 menelaah kelayakan lebih dahulu, tetapi belum mengikat komitmen apa pun dengan calon mitra. Pilihan bernilai 5 dinilai paling tepat karena merespons positif tawaran itu, lalu mengusulkan formalisasi kerja sama melalui nota kesepahaman, kejelasan sumber dana, dan mekanisme pelaporan.",
+      "optionRationales": {
+        "A": "Poin 3: Menutup peluang kemitraan tanpa upaya pembinaan terhadap calon mitra.",
+        "B": "Poin 5: Kolaboratif sekaligus menjaga akuntabilitas kerja sama sejak tahap kesepakatan.",
+        "C": "Poin 2: Memulai tanpa kesepakatan tertulis berisiko menimbulkan sengketa di kemudian hari.",
+        "D": "Poin 4: Telaah awal itu hati-hati, tetapi kelanjutan kemitraan menjadi bergantung pada kelengkapan dokumen.",
+        "E": "Poin 1: Mengabaikan kehati-hatian dan berpotensi merugikan instansi."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Jejaring Kerja)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "26b6526de6b613bbbed28ee0b6e3e5069ec5a2a7983cf35df8aeabdada819c65",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q077",
+    "questionVersion": 1,
+    "displayOrder": 77,
+    "section": "TKP",
+    "topicCode": "tkp_jejaring_kerja",
+    "subtopicLabel": "Jejaring Kerja",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Instansi Anda akan memetakan kawasan pesisir termasuk wilayah kelola masyarakat hukum adat. Sesepuh adat menolak karena takut tanah leluhur mereka diklaim pihak lain setelah dipetakan. Sebagai penghubung tim dengan masyarakat adat, tindakan Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan tujuan pemetaan, melibatkan sesepuh adat dalam penyusunan metodologi, dan menyepakati perlindungan data wilayah adat.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Menunggu persetujuan sesepuh sebelum memulai pemetaan dan menjanjikan hasilnya akan dibagikan kepada warga adat setelah kegiatan selesai.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan bahwa pemetaan adalah kewajiban regulasi sehingga penolakan sesepuh tidak berpengaruh.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "D",
+        "text": "Menghentikan pemetaan karena menganggap dialog dengan pihak adat mustahil dilakukan.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan penjelasan kepada kepala desa tanpa keterlibatan langsung dari tim pemetaan.",
+        "image": null,
+        "points": 3
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Menjelaskan tujuan pemetaan, melibatkan sesepuh adat dalam penyusunan metodologi, dan menyepakati perlindungan data wilayah adat.",
+      "rationale": "Kepercayaan masyarakat adat dibangun sejak tahap perencanaan; opsi 4 baru menjanjikan keterbukaan hasil, bukan keterlibatan proses. Pilihan bernilai 5 dinilai paling tepat karena menjelaskan tujuan pemetaan, melibatkan sesepuh adat dalam penyusunan metodologi, dan menyepakati perlindungan data wilayah adat.",
+      "optionRationales": {
+        "A": "Poin 5: Menghormati kelembagaan adat, partisipatif, dan menuntaskan kekhawatiran sebelum pemetaan dimulai.",
+        "B": "Poin 4: Transparan pada akhir kegiatan, tetapi kekhawatiran warga adat tidak ditangani sejak awal.",
+        "C": "Poin 1: Bersifat memaksa dan merusak kepercayaan masyarakat adat.",
+        "D": "Poin 2: Menyerah pada kendala sosial dan menghambat program yang bermanfaat.",
+        "E": "Poin 3: Meneruskan koordinasi tanpa membangun dialog langsung dengan pemangku adat."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Jejaring Kerja)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "178d663917e31a8822f87a86aaf4418962d9cffa9acbc651c10f8d6ba5fee62e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q078",
+    "questionVersion": 1,
+    "displayOrder": 78,
+    "section": "TKP",
+    "topicCode": "tkp_jejaring_kerja",
+    "subtopicLabel": "Jejaring Kerja",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Tim akademik dari perguruan tinggi akan melakukan riset lapangan di wilayah kerja instansi Anda. Surat tugas sebagai penghubung logistik telah Anda terima. Tindakan yang paling mencerminkan jejaring kerja profesional adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkan tim riset mengurus sendiri semua kebutuhan tanpa bantuan instansi.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "B",
+        "text": "Menyambut tim riset saat kedatangan, mengenalkan mereka pada petugas lapangan, dan mendampingi hari pertama kegiatan.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "C",
+        "text": "Mengirim daftar kontak petugas lapangan, lalu meminta tim riset mengatur sendiri seluruh kebutuhan kegiatannya.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "D",
+        "text": "Meminta tim riset mengirim surat resmi tambahan, sambil mengonfirmasi jadwal sementara menunggu surat itu diterima.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Mengonfirmasi jadwal kunjungan, memastikan izin masuk kawasan, dan menyediakan data dasar yang dibutuhkan tim riset.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Mengonfirmasi jadwal kunjungan, memastikan izin masuk kawasan, dan menyediakan data dasar yang dibutuhkan tim riset.",
+      "rationale": "Peran penghubung menuntut kesiapan logistik mitra; opsi 4 ramah menyambut, tetapi belum mengantisipasi kebutuhan riset. Pilihan bernilai 5 dinilai paling tepat karena mengonfirmasi jadwal kunjungan, memastikan izin masuk kawasan, dan menyediakan data dasar yang dibutuhkan tim riset.",
+      "optionRationales": {
+        "A": "Poin 1: Tidak kooperatif dan merusak citra instansi di mata mitra.",
+        "B": "Poin 4: Ramah secara personal, tetapi kebutuhan logistik riset belum diantisipasi.",
+        "C": "Poin 2: Melepas tanggung jawab penghubung meski surat tugas sudah diterima.",
+        "D": "Poin 3: Mengonfirmasi jadwal sambil menunggu surat tambahan yang sebenarnya belum diperlukan.",
+        "E": "Poin 5: Proaktif dan terorganisasi memastikan kebutuhan mitra terpenuhi sejak sebelum kedatangan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Jejaring Kerja)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "7de0c837b5bec4de29d9238e30cf5314b19d6ab6479e98f0424887dd54800362",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q079",
+    "questionVersion": 1,
+    "displayOrder": 79,
+    "section": "TKP",
+    "topicCode": "tkp_jejaring_kerja",
+    "subtopicLabel": "Jejaring Kerja",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah LSM lokal mengkritik program pengendalian sampah instansi Anda melalui media sosial karena dinilai tidak tepat sasaran. Kritik itu viral dan sebagian komentar publik justru mendukung LSM tersebut. Sebagai staf yang membidangi program itu, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa LSM tidak memahami kondisi lapangan secara menyeluruh.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "B",
+        "text": "Memberi penjelasan faktual singkat melalui kanal resmi instansi tanpa mengajak evaluasi bersama, lalu memantau tanggapan publik atas penjelasan itu.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "C",
+        "text": "Mengabaikan kritik karena dianggap hanya mencari sensasi belaka.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan akun LSM tersebut agar kontennya dihapus karena dinilai menyesatkan.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Menerima kritik sebagai masukan, mengusulkan kepada koordinator agar LSM diundang dalam rapat evaluasi teknis program.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Menerima kritik sebagai masukan, mengusulkan kepada koordinator agar LSM diundang dalam rapat evaluasi teknis program.",
+      "rationale": "Kritik publik perlu ditanggapi dengan membuka ruang perbaikan; opsi 4 menjawab secara faktual, tetapi tidak mengajak evaluasi bersama. Pilihan bernilai 5 dinilai paling tepat karena menerima kritik sebagai masukan, mengusulkan kepada koordinator agar LSM diundang dalam rapat evaluasi teknis program.",
+      "optionRationales": {
+        "A": "Poin 3: Defensif dan meremehkan masukan masyarakat.",
+        "B": "Poin 4: Menjawab secara faktual, tetapi tidak membuka ruang perbaikan bersama.",
+        "C": "Poin 2: Menolak dialog dan mengabaikan pengawasan masyarakat.",
+        "D": "Poin 1: Menekan kritik yang sah alih-alih menanggapinya secara terbuka.",
+        "E": "Poin 5: Terbuka dan konstruktif dengan mengusulkan pelibatan pengkritik dalam evaluasi teknis."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Jejaring Kerja)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "c980dd5ea809925f6a11e2e1d723f6f92eb1372d423803dada5751dcbe1169d6",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q080",
+    "questionVersion": 1,
+    "displayOrder": 80,
+    "section": "TKP",
+    "topicCode": "tkp_jejaring_kerja",
+    "subtopicLabel": "Jejaring Kerja",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Penyusunan rencana tata ruang pesisir melibatkan kelompok nelayan tradisional dan pelaku pariwisata yang sama-sama mengklaim area pantai yang sama. Ketegangan mulai terbuka dalam rapat-rapat teknis. Sebagai fasilitator tim lintas sektor, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Memfasilitasi dialog terstruktur, memetakan kepentingan kedua pihak, dan menuangkan titik temu pemanfaatan ruang dalam kesepakatan tertulis.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Membagi zona laut menjadi beberapa bagian sama rata tanpa rapat pleno lebih lanjut.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "C",
+        "text": "Memihak kelompok nelayan dengan alasan historis mereka sudah lama berada di lokasi.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "D",
+        "text": "Membiarkan kedua kelompok menyelesaikan perselisihan mereka sendiri.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Menyusun alternatif zonasi dari data teknis untuk dimintakan tanggapan tertulis kepada kedua pihak, lalu menetapkan sendiri pilihan akhirnya tanpa rapat pleno.",
+        "image": null,
+        "points": 4
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Memfasilitasi dialog terstruktur, memetakan kepentingan kedua pihak, dan menuangkan titik temu pemanfaatan ruang dalam kesepakatan tertulis.",
+      "rationale": "Fasilitator lintas sektor harus menutup rapat dengan kesepakatan bersama; opsi 4 menyiapkan alternatif teknis, tetapi menetapkan pilihan secara sepihak. Pilihan bernilai 5 dinilai paling tepat karena memfasilitasi dialog terstruktur, memetakan kepentingan kedua pihak, dan menuangkan titik temu pemanfaatan ruang dalam kesepakatan tertulis.",
+      "optionRationales": {
+        "A": "Poin 5: Fasilitatif dan inklusif sehingga kesepakatan ruang dapat dipertanggungjawabkan bersama.",
+        "B": "Poin 3: Pembagian rata tanpa musyawarah tidak menyelesaikan akar konflik.",
+        "C": "Poin 2: Memihak salah satu pihak merusak kepercayaan pihak lain.",
+        "D": "Poin 1: Menghindari peran fasilitator dan membiarkan konflik membengkak.",
+        "E": "Poin 4: Berbasis data teknis, tetapi keputusan akhir tetap diambil sepihak tanpa dialog."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Jejaring Kerja)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "17976f637067a81ad76660abf9b2fe7b5df119f5af49d427cb6187dc0397e6ea",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q081",
+    "questionVersion": 1,
+    "displayOrder": 81,
+    "section": "TKP",
+    "topicCode": "tkp_sosial_budaya",
+    "subtopicLabel": "Sosial Budaya",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Anda baru dipindahkan ke unit pelayanan di wilayah pesisir yang memiliki tradisi kuat. Saat pertama kali melakukan kunjungan lapangan ke kelompok nelayan, Anda menyadari cara menyapa dan posisi duduk yang biasa Anda gunakan berbeda dari kebiasaan setempat. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta warga mengikuti kebiasaan daerah asal saya saat pertemuan.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "B",
+        "text": "Tetap menggunakan cara komunikasi seperti di daerah asal karena itu yang paling Anda kuasai.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "C",
+        "text": "Menghindari kunjungan lapangan sampai merasa benar-benar familiar dengan adat setempat.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "D",
+        "text": "Meminta pemandu lokal mengenalkan adat setempat, menyesuaikan cara berkomunikasi, dan menunjukkan itikad menghargai budaya warga.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Mengamati perilaku rekan kerja setempat, mencatat kebiasaan yang berlaku di lingkungan itu, dan perlahan meniru cara mereka berinteraksi dengan warga.",
+        "image": null,
+        "points": 4
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Meminta pemandu lokal mengenalkan adat setempat, menyesuaikan cara berkomunikasi, dan menunjukkan itikad menghargai budaya warga.",
+      "rationale": "Adaptasi sosial budaya menuntut pembelajaran yang aktif; opsi 4 belajar dari pengamatan, tetapi belum membangun hubungan langsung dengan warga. Pilihan bernilai 5 dinilai paling tepat karena meminta pemandu lokal mengenalkan adat setempat, menyesuaikan cara berkomunikasi, dan menunjukkan itikad menghargai budaya warga.",
+      "optionRationales": {
+        "A": "Poin 1: Memaksakan kebiasaan daerah asal kepada warga menunjukkan ketidakpekaan sosial budaya.",
+        "B": "Poin 3: Kaku pada kebiasaan lama dan berpotensi menimbulkan jarak sosial.",
+        "C": "Poin 2: Menunda tugas lapangan padahal belajar adat dapat dilakukan bersama warga.",
+        "D": "Poin 5: Rendah hati dan belajar aktif sehingga kepercayaan sosial terbangun sejak awal penugasan.",
+        "E": "Poin 4: Belajar dari pengamatan itu baik, tetapi hubungan dengan warga belum dibangun secara proaktif."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Sosial Budaya)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "e1d1ca3446fc9c4e42fa1bb0867d491e9397ca0d5e22feff5143cc8003e2fcf5",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q082",
+    "questionVersion": 1,
+    "displayOrder": 82,
+    "section": "TKP",
+    "topicCode": "tkp_sosial_budaya",
+    "subtopicLabel": "Sosial Budaya",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Jadwal penyuluhan pertanian yang disiapkan instansi Anda bentrok dengan ritual adat panen rakyat yang dianggap sakral oleh masyarakat desa. Warga menolak hadir pada hari yang sama. Sebagai penanggung jawab kegiatan, tindakan Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Berdiskusi dengan tetua adat untuk menemukan jadwal yang menghormati ritual dan menyesuaikan materi dengan momentum setelah panen.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Membatalkan penyuluhan karena menganggap ritual adat tidak boleh disentuh sama sekali.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "C",
+        "text": "Tetap melaksanakan penyuluhan pada jadwal semula karena sudah diputuskan tim, dan menyediakan sesi susulan bagi warga yang berhalangan.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Membiarkan warga memilih hadir atau tidak tanpa mengubah jadwal kegiatan.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "E",
+        "text": "Memindahkan penyuluhan ke hari lain setelah melihat kalender desa, tanpa berkonsultasi dengan pemangku adat atau menjelaskan alasan perpindahannya kepada warga.",
+        "image": null,
+        "points": 4
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Berdiskusi dengan tetua adat untuk menemukan jadwal yang menghormati ritual dan menyesuaikan materi dengan momentum setelah panen.",
+      "rationale": "Jadwal kegiatan harus disepakati bersama pemangku adat; opsi 4 memindahkan waktu, tetapi tanpa dialog yang menjelaskan alasannya kepada warga. Pilihan bernilai 5 dinilai paling tepat karena berdiskusi dengan tetua adat untuk menemukan jadwal yang menghormati ritual dan menyesuaikan materi dengan momentum setelah panen.",
+      "optionRationales": {
+        "A": "Poin 5: Menghormati kearifan lokal sekaligus menjaga tujuan penyuluhan tetap tercapai.",
+        "B": "Poin 1: Menyerah pada kendala tanpa mencari solusi bersama.",
+        "C": "Poin 3: Kaku pada jadwal meski menyediakan sesi susulan bagi warga.",
+        "D": "Poin 2: Membiarkan pilihan tanpa upaya memastikan partisipasi warga.",
+        "E": "Poin 4: Menyesuaikan waktu, tetapi tanpa pelibatan pemangku adat rawan menimbulkan kesalahpahaman."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Sosial Budaya)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "dfa3b42b560c65f6d6b7f12f00925f839a3feeb758617dfedf826303c9309baf",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q083",
+    "questionVersion": 1,
+    "displayOrder": 83,
+    "section": "TKP",
+    "topicCode": "tkp_sosial_budaya",
+    "subtopicLabel": "Sosial Budaya",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Program bersih pantai yang digagas instansi Anda dianggap warga sebagai kegiatan asing yang tidak dibutuhkan. Anak muda setempat justru aktif menjaga pantai desa mereka secara mandiri. Sebagai penanggung jawab program, langkah Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengundang pemuda desa sebagai peserta kegiatan yang sudah dirancang tanpa memberi ruang menyampaikan ide.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "B",
+        "text": "Merancang ulang kegiatan bersama pemuda pesisir, menyelaraskannya dengan kearifan lokal, dan memberi mereka peran penggerak utama.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Menyerahkan program sepenuhnya kepada pemuda desa tanpa koordinasi dengan instansi.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "D",
+        "text": "Mengadakan survei pendapat warga, mengolah hasilnya bersama pemuda desa, dan memutuskan perubahan rancangan program pada rapat berikutnya.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "E",
+        "text": "Tetap melaksanakan program sesuai desain awal tanpa perubahan.",
+        "image": null,
+        "points": 1
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Merancang ulang kegiatan bersama pemuda pesisir, menyelaraskannya dengan kearifan lokal, dan memberi mereka peran penggerak utama.",
+      "rationale": "Program berbasis komunitas menuntut warga sebagai perancang; opsi 4 menampung pendapat lewat survei, tetapi belum menghasilkan desain bersama. Pilihan bernilai 5 dinilai paling tepat karena merancang ulang kegiatan bersama pemuda pesisir, menyelaraskannya dengan kearifan lokal, dan memberi mereka peran penggerak utama.",
+      "optionRationales": {
+        "A": "Poin 3: Pemuda dilibatkan hanya sebagai peserta tanpa peran dalam perencanaan.",
+        "B": "Poin 5: Kolaboratif dan berkelanjutan karena warga ditempatkan sebagai subjek perancang program.",
+        "C": "Poin 2: Melepaskan tanggung jawab instansi dan berisiko kehilangan arah program.",
+        "D": "Poin 4: Menampung pendapat warga, tetapi desain bersama belum dihasilkan pada tahap itu.",
+        "E": "Poin 1: Kaku pada desain dan mengabaikan sinyal penolakan warga."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Sosial Budaya)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "573d040e306c2ac28a449ee195d5b4e72d0e22c63c36aeec7e741b40d8a985aa",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q084",
+    "questionVersion": 1,
+    "displayOrder": 84,
+    "section": "TKP",
+    "topicCode": "tkp_sosial_budaya",
+    "subtopicLabel": "Sosial Budaya",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Anda diundang oleh warga ke acara ritual adat tradisional di wilayah penugasan Anda. Acara itu terbuka untuk tamu dan warga luar. Anda belum pernah hadir dan tidak sepenuhnya memahami makna setiap prosesi. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak undangan karena tidak memahami aturan adat dan takut melakukan kesalahan.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "B",
+        "text": "Hadir dan mengikuti prosesi umum yang diizinkan penyelenggara, sambil menanyakan bagian yang belum dipahami kepada warga yang duduk di sekitarnya.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "C",
+        "text": "Hadir dengan sopan, mempelajari makna prosesi, bertanya dengan hormat kepada pembimbing acara, dan menghindari perilaku yang menyinggung.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Hadir sambil merekam acara untuk konten pribadi di media sosial.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Hadir sebentar lalu pulang karena merasa tidak bisa membantu apa pun.",
+        "image": null,
+        "points": 3
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Hadir dengan sopan, mempelajari makna prosesi, bertanya dengan hormat kepada pembimbing acara, dan menghindari perilaku yang menyinggung.",
+      "rationale": "Kehadiran di acara adat menuntut pemahaman sebelum bertindak; opsi 4 mengikuti prosesi yang diizinkan, tetapi maknanya belum dipelajari lebih dahulu. Pilihan bernilai 5 dinilai paling tepat karena hadir dengan sopan, mempelajari makna prosesi, bertanya dengan hormat kepada pembimbing acara, dan menghindari perilaku yang menyinggung.",
+      "optionRationales": {
+        "A": "Poin 2: Menolak dialog budaya dan menutup peluang pemahaman.",
+        "B": "Poin 4: Antusias mengikuti prosesi, tetapi pemahaman maknanya belum dipastikan lebih dahulu.",
+        "C": "Poin 5: Menghormati adat dan belajar secara aktif sehingga hubungan baik dengan warga terbangun.",
+        "D": "Poin 1: Merekam tanpa persetujuan warga dan berpotensi menyinggung penyelenggara.",
+        "E": "Poin 3: Hadir setengah hati tanpa kontribusi sosial bagi warga."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Sosial Budaya)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "1268bb1da68a4af9225f787adf9b5199a994377d87e5a786d77f20154dd82437",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q085",
+    "questionVersion": 1,
+    "displayOrder": 85,
+    "section": "TKP",
+    "topicCode": "tkp_sosial_budaya",
+    "subtopicLabel": "Sosial Budaya",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Tim Anda ingin mendokumentasikan pengetahuan tradisional nelayan tentang konservasi laut sebagai bagian dari arsip budaya. Sebagian tetua nelayan bersedia, namun ada yang khawatir pengetahuan leluhur disalahgunakan pihak luar. Sebagai penanggung jawab tim, langkah Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Memanfaatkan seluruh data untuk publikasi akademik secepat mungkin.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "B",
+        "text": "Membangun kesepakatan pemanfaatan pengetahuan berbasis persetujuan setelah penjelasan penuh, menjamin manfaat yang disepakati komunitas, dan menuangkannya dalam kesepakatan tertulis.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Membatalkan program dokumentasi karena khawatir menimbulkan konflik dengan tetua nelayan.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Tetap mendokumentasikan semua pengetahuan yang terekam tanpa terkecuali.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "E",
+        "text": "Mendokumentasikan hanya bagian yang disetujui tetua, menyiapkan mekanisme persetujuan tertulis bagi setiap penggunaan data berikutnya, dan menyerahkan salinan arsipnya kepada komunitas.",
+        "image": null,
+        "points": 4
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Membangun kesepakatan pemanfaatan pengetahuan berbasis persetujuan setelah penjelasan penuh, menjamin manfaat yang disepakati komunitas, dan menuangkannya dalam kesepakatan tertulis.",
+      "rationale": "Pengetahuan tradisional menuntut persetujuan dan pembagian manfaat; opsi 4 menghormati izin tetua, tetapi belum menyepakati pemanfaatan dan manfaatnya secara utuh. Pilihan bernilai 5 dinilai paling tepat karena membangun kesepakatan pemanfaatan pengetahuan berbasis persetujuan setelah penjelasan penuh, menjamin manfaat yang disepakati komunitas, dan menuangkannya dalam kesepakatan tertulis.",
+      "optionRationales": {
+        "A": "Poin 1: Mengeksploitasi pengetahuan adat demi kepentingan sepihak.",
+        "B": "Poin 5: Menghormati hak komunitas atas pengetahuannya secara transparan dan berkelanjutan.",
+        "C": "Poin 3: Menyerah pada kekhawatiran tanpa berdialog mencari solusi yang menghormati hak adat.",
+        "D": "Poin 2: Mengabaikan hak komunitas atas pengetahuannya sendiri.",
+        "E": "Poin 4: Membatasi dokumentasi sesuai izin itu tepat, tetapi kesepakatan pemanfaatan dan manfaatnya belum utuh."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Sosial Budaya)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "432d64a1ac4c8eb502c23d709ae2a16f5cb2a1338d3dd7fe206b48fba9c84470",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q086",
+    "questionVersion": 1,
+    "displayOrder": 86,
+    "section": "TKP",
+    "topicCode": "tkp_sosial_budaya",
+    "subtopicLabel": "Sosial Budaya",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Instansi Anda mendorong partisipasi warga dalam musyawarah pengelolaan sumber daya pesisir. Anda menemukan tradisi setempat membuat perempuan jarang dilibatkan dalam pengambilan keputusan. Beberapa staf menyarankan program dihentikan agar tidak menyinggung pihak adat. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Berbicara dengan tokoh adat tentang manfaat keterlibatan perempuan, mengusulkan forum yang menghormati kebiasaan setempat, dan berkonsultasi langsung dengan perempuan yang terdampak.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan kuota perempuan dalam forum musyawarah desa, menyiapkan daftar calon peserta dari setiap dusun, dan menyerahkannya kepada panitia tanpa berbicara lebih dahulu dengan tokoh adat setempat.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "C",
+        "text": "Melibatkan perempuan hanya pada kegiatan sosial yang tidak sensitif.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Meninggalkan program karena dianggap bentrok dengan adat setempat.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Tetap mengikuti tradisi tanpa perubahan karena dianggap kewenangan adat.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Berbicara dengan tokoh adat tentang manfaat keterlibatan perempuan, mengusulkan forum yang menghormati kebiasaan setempat, dan berkonsultasi langsung dengan perempuan yang terdampak.",
+      "rationale": "Kesetaraan partisipasi diraih melalui dialog dengan pemangku adat; opsi 4 mengusulkan kuota, tetapi tanpa membicarakannya lebih dahulu dengan tokoh adat. Pilihan bernilai 5 dinilai paling tepat karena berbicara dengan tokoh adat tentang manfaat keterlibatan perempuan, mengusulkan forum yang menghormati kebiasaan setempat, dan berkonsultasi langsung dengan perempuan yang terdampak.",
+      "optionRationales": {
+        "A": "Poin 5: Inklusif, menghormati adat, dan memastikan suara perempuan terwakili secara langsung.",
+        "B": "Poin 4: Progresif, tetapi tanpa dialog dengan pemangku adat rawan ditolak.",
+        "C": "Poin 3: Memisahkan peran perempuan dan tidak menyelesaikan ketidaksetaraan.",
+        "D": "Poin 1: Menyerah pada tradisi yang mengecualikan sebagian warga.",
+        "E": "Poin 2: Pasif mempertahankan eksklusi tanpa upaya perbaikan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Sosial Budaya)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "01d7af0d799fbf78414fa6f306a9018303d73be1e1da44e757d513c2c5ac0a60",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q087",
+    "questionVersion": 1,
+    "displayOrder": 87,
+    "section": "TKP",
+    "topicCode": "tkp_sosial_budaya",
+    "subtopicLabel": "Sosial Budaya",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Instansi Anda mendorong pengembangan wisata kuliner pesisir yang menampilkan tradisi lokal. Sesepuh adat khawatir situs sakral dan ritual sensitif terbuka untuk publik dan terkomodifikasi. Sebagai staf yang mengoordinasikan program, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap mempromosikan wisata apa adanya karena akan membuka lapangan kerja.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "B",
+        "text": "Mengikuti pendapat adat sepenuhnya dan membatalkan program wisata kuliner pesisir.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "C",
+        "text": "Menghapus seluruh unsur tradisi dari materi promosi tetapi melanjutkan program wisata kuliner pesisir.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Mengundang sesepuh adat meninjau seluruh bahan promosi, menahan materi yang dipersoalkan, dan menunggu tanggapan tertulis mereka sebelum jadwal pelaksanaan ditetapkan.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "E",
+        "text": "Memfasilitasi musyawarah dengan sesepuh adat, memetakan situs yang boleh dan tidak boleh ditampilkan, dan menyepakati etika dokumentasi bersama komunitas.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Memfasilitasi musyawarah dengan sesepuh adat, memetakan situs yang boleh dan tidak boleh ditampilkan, dan menyepakati etika dokumentasi bersama komunitas.",
+      "rationale": "Promosi budaya harus disepakati bersama pemilik tradisi; opsi 4 menahan materi yang dipersoalkan, tetapi belum sampai pada kesepakatan bersama. Pilihan bernilai 5 dinilai paling tepat karena memfasilitasi musyawarah dengan sesepuh adat, memetakan situs yang boleh dan tidak boleh ditampilkan, dan menyepakati etika dokumentasi bersama komunitas.",
+      "optionRationales": {
+        "A": "Poin 1: Mengedepankan keuntungan ekonomi tanpa menghormati nilai sakral warga.",
+        "B": "Poin 2: Menyerah pada satu sisi tanpa mencari titik temu.",
+        "C": "Poin 3: Menghilangkan peluang budaya yang sebenarnya bisa dikelola bersama komunitas.",
+        "D": "Poin 4: Menahan materi yang dipersoalkan itu tepat, tetapi peninjauan berhenti pada tanggapan, bukan kesepakatan.",
+        "E": "Poin 5: Partisipatif dan menghormati nilai sakral sekaligus menjaga manfaat ekonomi tetap berjalan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Sosial Budaya)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "fdfb737b7e4cc5519edaf08d5e8b62a9aa43e32ad779e019495bf33bb9eeea6e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q088",
+    "questionVersion": 1,
+    "displayOrder": 88,
+    "section": "TKP",
+    "topicCode": "tkp_adaptasi_tik",
+    "subtopicLabel": "Adaptasi terhadap Perkembangan TIK",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Instansi Anda menerapkan jaringan sensor lingkungan di titik-titik rawan bencana. Sebagian pegawai senior menilai sensor hanya beban kerja tambahan dan lebih suka metode manual. Mandat uji coba dari pimpinan sudah diberikan kepada Anda sebagai staf yang dilibatkan dalam implementasi. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Memulai uji coba terbatas di satu lokasi, menunjukkan manfaat data sensor, dan melibatkan pegawai senior dalam desain penerapannya.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Menyerahkan sepenuhnya implementasi kepada penyedia tanpa melibatkan pegawai.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "C",
+        "text": "Memulai penerapan bertahap di semua titik disertai panduan teknis yang lengkap, tanpa melibatkan pegawai senior dalam perancangan kegiatannya.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "D",
+        "text": "Menunggu instruksi tambahan dari pimpinan sebelum memulai penerapan jaringan sensor.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikan keluhan rekan senior karena perubahan digital adalah keniscayaan.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Memulai uji coba terbatas di satu lokasi, menunjukkan manfaat data sensor, dan melibatkan pegawai senior dalam desain penerapannya.",
+      "rationale": "Adopsi teknologi berhasil bila pegawai dilibatkan; opsi 4 menerapkan bertahap, tetapi tanpa melibatkan pegawai senior dalam rancangannya. Pilihan bernilai 5 dinilai paling tepat karena memulai uji coba terbatas di satu lokasi, menunjukkan manfaat data sensor, dan melibatkan pegawai senior dalam desain penerapannya.",
+      "optionRationales": {
+        "A": "Poin 5: Bertahap dan partisipatif sehingga penerimaan pegawai tumbuh dari bukti manfaat.",
+        "B": "Poin 1: Menyerahkan seluruhnya kepada penyedia menghilangkan rasa memiliki pegawai.",
+        "C": "Poin 4: Bergerak cepat dengan panduan teknis, tetapi pegawai senior tidak dilibatkan dalam rancangan.",
+        "D": "Poin 3: Pasif menunggu instruksi tambahan meski mandat uji coba sudah diberikan.",
+        "E": "Poin 2: Mengabaikan resistensi internal dan berpotensi menggagalkan implementasi."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Adaptasi terhadap Perkembangan TIK)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "3a245ce7ce141a47c7aec636a26c816a98c9d8e11bba959405eff79d32b30be2",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q089",
+    "questionVersion": 1,
+    "displayOrder": 89,
+    "section": "TKP",
+    "topicCode": "tkp_adaptasi_tik",
+    "subtopicLabel": "Adaptasi terhadap Perkembangan TIK",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Anda memperhatikan petugas lapangan masih membawa peta kertas meski instansi sudah menyediakan sistem informasi geografis berbasis digital. Saat ditanya, mereka menyatakan sinyal di lapangan sering hilang. Tindakan Anda yang paling tepat adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Melarang penggunaan peta kertas secara tertulis tanpa mendiskusikan kendalanya.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan kendala sinyal di lapangan kepada pimpinan untuk perbaikan jaringan, mendata titik yang paling sering kehilangan sinyal, dan memantau tindak lanjutnya.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "C",
+        "text": "Tetap menggunakan peta kertas karena dianggap lebih praktis di lapangan.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Memahami kendala teknis di lapangan, mengusulkan fitur peta luring pada aplikasi SIG, dan menguji fitur itu bersama petugas.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Menyuruh petugas menggambar peta manual dengan lebih rapi.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Memahami kendala teknis di lapangan, mengusulkan fitur peta luring pada aplikasi SIG, dan menguji fitur itu bersama petugas.",
+      "rationale": "Adaptasi TIK menuntut solusi yang menyentuh kendala nyata; opsi 4 melaporkan kendala jaringan, tetapi belum memberi solusi langsung bagi petugas. Pilihan bernilai 5 dinilai paling tepat karena memahami kendala teknis di lapangan, mengusulkan fitur peta luring pada aplikasi SIG, dan menguji fitur itu bersama petugas.",
+      "optionRationales": {
+        "A": "Poin 1: Menekan tanpa memahami akar masalah di lapangan.",
+        "B": "Poin 4: Melaporkan kendala itu benar, tetapi solusi langsung bagi petugas belum diberikan.",
+        "C": "Poin 3: Bertahan pada status quo tanpa mencari solusi digital.",
+        "D": "Poin 5: Empatik pada kondisi lapangan dan menawarkan solusi teknologi yang tepat guna.",
+        "E": "Poin 2: Tidak relevan dengan kebutuhan digitalisasi layanan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Adaptasi terhadap Perkembangan TIK)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "21b0724bfd356907798c8a0641558db0778e9e1f1ef1aeb1b33cb9b64ff0f569",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q090",
+    "questionVersion": 1,
+    "displayOrder": 90,
+    "section": "TKP",
+    "topicCode": "tkp_adaptasi_tik",
+    "subtopicLabel": "Adaptasi terhadap Perkembangan TIK",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dasbor publik kualitas udara instansi Anda tiba-tiba menunjukkan lonjakan polusi yang tinggi. Warga panik dan mulai menyebarkan tangkapan layar tanpa konteks ke media sosial. Sebagai penanggung jawab pengelolaan data, langkah Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menonaktifkan dasbor sementara hingga situasi dianggap tenang.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "B",
+        "text": "Memverifikasi data sensor dan memperbaikinya bila ditemukan kesalahan, lalu mengunggah versi koreksi ke dasbor tanpa penjelasan kepada publik.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "C",
+        "text": "Mengumumkan bahwa data sedang diperiksa, memverifikasi sensor dan sumber pembanding, lalu menyampaikan hasil serta arahan instansi berwenang.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Menganggap kepanikan warga sebagai hal wajar dan tidak perlu ditanggapi.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Menyuruh warga menunggu pengumuman resmi berikutnya tanpa keterangan apa pun.",
+        "image": null,
+        "points": 3
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Mengumumkan bahwa data sedang diperiksa, memverifikasi sensor dan sumber pembanding, lalu menyampaikan hasil serta arahan instansi berwenang.",
+      "rationale": "Data publik yang mengejutkan harus diverifikasi sekaligus dijelaskan; opsi 4 memverifikasi, tetapi publik tidak menerima penjelasannya. Pilihan bernilai 5 dinilai paling tepat karena mengumumkan bahwa data sedang diperiksa, memverifikasi sensor dan sumber pembanding, lalu menyampaikan hasil serta arahan instansi berwenang.",
+      "optionRationales": {
+        "A": "Poin 2: Menutup informasi publik justru menambah kepanikan.",
+        "B": "Poin 4: Verifikasi internal itu benar, tetapi hasilnya belum dikomunikasikan kepada publik.",
+        "C": "Poin 5: Akuntabel secara teknis sekaligus transparan dan meluruskan informasi yang beredar.",
+        "D": "Poin 1: Acuh terhadap kepanikan publik dan potensi kesalahan data.",
+        "E": "Poin 3: Menyuruh menunggu tanpa klarifikasi atas kepanikan yang terjadi."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Adaptasi terhadap Perkembangan TIK)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "f0eb2438e3e214e6fdd5d9413ae7b30f51c200bd9df181afe758546cd9e9f0a7",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q091",
+    "questionVersion": 1,
+    "displayOrder": 91,
+    "section": "TKP",
+    "topicCode": "tkp_adaptasi_tik",
+    "subtopicLabel": "Adaptasi terhadap Perkembangan TIK",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah lembaga penelitian luar negeri meminta akses ke basis data SIG instansi yang memuat peta kepemilikan lahan warga beserta data pendukungnya. Data agregatnya belum disetujui untuk publikasi. Permintaan itu datang melalui jalur informal tanpa surat resmi. Sebagai penanggung jawab data, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberikan data agregat tanpa identitas karena dianggap sudah aman untuk dibagikan.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "B",
+        "text": "Memberikan seluruh data kepada lembaga penelitian luar negeri tanpa pemeriksaan dasar hukum maupun tujuan penggunaannya.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "C",
+        "text": "Menolak permintaan karena data kepemilikan lahan dianggap sensitif seluruhnya.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan prosedur resmi permintaan data, memverifikasi dasar hukum, tujuan penggunaan, dan syarat transfer lintas negara, serta tidak membuka akses sebelum ada otorisasi.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Meminta peminta mengirim ulang permohonan melalui surel resmi beserta surat pengantar lembaganya, lalu menahan akses sementara sampai seluruh dokumen itu lengkap dan terverifikasi petugas berwenang.",
+        "image": null,
+        "points": 4
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menjelaskan prosedur resmi permintaan data, memverifikasi dasar hukum dan tujuan penggunaannya, dan tidak membuka akses sebelum ada otorisasi.",
+      "rationale": "Pertukaran data lintas negara menuntut dasar hukum dan otorisasi; opsi 4 menahan akses lewat jalur resmi, tetapi syarat transfernya belum diverifikasi. Pilihan bernilai 5 dinilai paling tepat karena menjelaskan prosedur resmi permintaan data, memverifikasi dasar hukum dan tujuan penggunaannya, dan tidak membuka akses sebelum ada otorisasi.",
+      "optionRationales": {
+        "A": "Poin 2: Menyerahkan data tanpa otorisasi karena keliru menganggap agregat selalu aman.",
+        "B": "Poin 1: Membuka data pribadi tanpa kendali dan tanpa dasar hukum.",
+        "C": "Poin 3: Menolak tanpa menyelidiki keperluan sah peminta.",
+        "D": "Poin 5: Prosedural dan hati-hati, melindungi data pribadi sekaligus memastikan dasar hukum pertukaran.",
+        "E": "Poin 4: Menahan akses sambil menuntut jalur resmi itu tepat, tetapi verifikasi syaratnya belum dilakukan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Adaptasi terhadap Perkembangan TIK)",
+        "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi Pasal 20 dan 56"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "85bccf0b4683cd4970307d6b040a21343c90ff5a775dfb6a1da663af4926e571",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q092",
+    "questionVersion": 1,
+    "displayOrder": 92,
+    "section": "TKP",
+    "topicCode": "tkp_adaptasi_tik",
+    "subtopicLabel": "Adaptasi terhadap Perkembangan TIK",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Instansi Anda berencana memuat data pengaduan masyarakat di dasbor publik agar transparan. Anda diminta memberikan masukan sebelum peluncuran. Masukan yang paling sesuai prinsip perlindungan data pribadi adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak memuat data pengaduan dan mengusulkan agar penayangannya ditinjau ulang pada periode anggaran berikutnya setelah kajian risiko selesai.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "B",
+        "text": "Memuat data pengaduan dengan menyamarkan sebagian nama pelapor saja.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "C",
+        "text": "Meminta persetujuan lisan tanpa rekaman sebelum menyiapkan publikasi dan menunda penayangan sampai ada keputusan.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Memuat seluruh detail pengaduan termasuk nama dan alamat pelapor.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Memuat data dalam bentuk agregat dan mencegah identifikasi ulang pada kelompok kecil.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Memuat data dalam bentuk agregat dan mencegah identifikasi ulang pada kelompok kecil.",
+      "rationale": "Transparansi data pengaduan harus aman; opsi 4 menahan seluruh data, tetapi tidak menawarkan alternatif penyajian yang tetap terbuka. Pilihan bernilai 5 dinilai paling tepat karena memuat data dalam bentuk agregat dan mencegah identifikasi ulang pada kelompok kecil.",
+      "optionRationales": {
+        "A": "Poin 4: Menahan seluruh data tanpa menawarkan alternatif penyajian yang aman.",
+        "B": "Poin 2: Penyamaran sebagian belum menjamin anonimitas data pelapor.",
+        "C": "Poin 3: Persetujuan lisan tanpa rekaman tidak memenuhi bentuk persetujuan yang disyaratkan.",
+        "D": "Poin 1: Membuka identitas pelapor dan membahayakan privasi warga.",
+        "E": "Poin 5: Transparan sekaligus melindungi identitas pelapor dari risiko identifikasi ulang."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Adaptasi terhadap Perkembangan TIK)",
+        "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi Pasal 22"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "30a132eb15e7ec7d1816e9de6441e028a4c4cdee1b24e8969919569e0e754b40",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q093",
+    "questionVersion": 1,
+    "displayOrder": 93,
+    "section": "TKP",
+    "topicCode": "tkp_adaptasi_tik",
+    "subtopicLabel": "Adaptasi terhadap Perkembangan TIK",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dua unit di instansi Anda mengembangkan basis data SIG dengan standar penamaan dan format yang berbeda, sehingga data tumpang tindih dan sering konflik saat digabungkan. Sebagai staf yang memahami kedua sistem, langkah Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkan kedua sistem berjalan sendiri-sendiri karena masing-masing dianggap berguna.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "B",
+        "text": "Menghapus salah satu basis data agar tidak ada duplikasi data.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "C",
+        "text": "Membangun forum teknis kedua unit, menyepakati standar data bersama, dan menetapkan tata kelola satu repositori sebagai rujukan tunggal.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Membuat tabel padanan sementara, memeriksa hasil penggabungan manual setiap kali ada pembaruan data, dan menunda penetapan standardisasi permanen.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "E",
+        "text": "Menyalahkan unit yang standar datanya berbeda dari unit lainnya.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Membangun forum teknis kedua unit, menyepakati standar data bersama, dan menetapkan tata kelola satu repositori sebagai rujukan tunggal.",
+      "rationale": "Interoperabilitas menuntut kesepakatan standar yang permanen; opsi 4 memakai tabel padanan sementara, tetapi standardisasi permanennya tidak ditetapkan. Pilihan bernilai 5 dinilai paling tepat karena membangun forum teknis kedua unit, menyepakati standar data bersama, dan menetapkan tata kelola satu repositori sebagai rujukan tunggal.",
+      "optionRationales": {
+        "A": "Poin 3: Membiarkan duplikasi dan pemborosan sumber daya tanpa penyelesaian.",
+        "B": "Poin 1: Menghapus data berisiko kehilangan informasi penting.",
+        "C": "Poin 5: Kolaboratif dan terstandar sehingga akar masalah interoperabilitas terselesaikan.",
+        "D": "Poin 4: Penggabungan manual menolong sementara, tetapi standardisasi permanen belum ditetapkan.",
+        "E": "Poin 2: Mencari kesalahan pihak lain alih-alih solusi teknis."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Adaptasi terhadap Perkembangan TIK)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "5f0d8226dac4ca0f5f08875842d9b0bbd4c12658371ae4c88425b56751838b1f",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q094",
+    "questionVersion": 1,
+    "displayOrder": 94,
+    "section": "TKP",
+    "topicCode": "tkp_adaptasi_tik",
+    "subtopicLabel": "Adaptasi terhadap Perkembangan TIK",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Rekan kerja Anda terbiasa mengirimkan nama pengguna dan kata sandi sistem pemantauan lingkungan internal ke grup percakapan agar mudah diakses bersama. Kebijakan instansi mewajibkan setiap pegawai memakai akun individual. Anda melihat hal itu berisiko bagi keamanan informasi. Tindakan Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut menggunakan kredensial tersebut karena praktis dan hemat waktu.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "B",
+        "text": "Membiarkan karena bukan urusan Anda pribadi.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "C",
+        "text": "Menasihati rekan tersebut secara pribadi agar berhenti membagikan akun, segera mengganti kata sandinya, dan memindahkan seluruh percakapan kerja ke kanal resmi instansi.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "D",
+        "text": "Membuat grup percakapan baru tanpa kredensial untuk kegiatan resmi tim.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Mengingatkan rekan bahwa berbagi kredensial melanggar kebijakan keamanan, mengusulkan penggantian kata sandi segera, dan melaporkan temuan kepada atasan.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Mengingatkan rekan bahwa berbagi kredensial melanggar kebijakan keamanan, mengusulkan penggantian kata sandi segera, dan melaporkan temuan kepada atasan.",
+      "rationale": "Keamanan akun individual harus ditegakkan sekaligus dilaporkan; opsi 4 menegur secara pribadi, tetapi pelanggaran kebijakan tidak dieskalasi. Pilihan bernilai 5 dinilai paling tepat karena mengingatkan rekan bahwa berbagi kredensial melanggar kebijakan keamanan, mengusulkan penggantian kata sandi segera, dan melaporkan temuan kepada atasan.",
+      "optionRationales": {
+        "A": "Poin 1: Menormalisasi pelanggaran kebijakan akun individual.",
+        "B": "Poin 2: Acuh terhadap ancaman keamanan data instansi.",
+        "C": "Poin 4: Menegur secara personal itu baik, tetapi tanpa eskalasi resmi berisiko terulang.",
+        "D": "Poin 3: Solusi sementara tanpa menuntaskan akar masalah pelanggaran.",
+        "E": "Poin 5: Tegas pada prinsip keamanan, solutif, dan taat prosedur pelaporan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Adaptasi terhadap Perkembangan TIK)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "0bafc27db2846684e89822a918e7b1c1e92645a716702571a819e87a16dbe729",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q095",
+    "questionVersion": 1,
+    "displayOrder": 95,
+    "section": "TKP",
+    "topicCode": "tkp_adaptasi_tik",
+    "subtopicLabel": "Adaptasi terhadap Perkembangan TIK",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Instansi mengadopsi analitik prediktif untuk memetakan risiko bencana lingkungan. Suatu hari hasil model bertentangan dengan data lapangan yang telah diverifikasi petugas. Sebagai analis yang memahami kedua sumber, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Memilih data yang paling nyaman untuk dipresentasikan kepada pimpinan.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "B",
+        "text": "Menunda analisis sambil menunggu pembaruan model tanpa menyampaikan perbedaan kepada pimpinan.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan konflik data kepada pimpinan segera setelah ditemukan, disertai ringkasan kedua sumber, dan menyerahkan keputusan sepenuhnya kepada pimpinan tanpa analisis lanjutan.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "D",
+        "text": "Menelaah penyebab perbedaan, memverifikasi ulang data lapangan dan parameter model, lalu menyampaikan rekomendasi kepada pengambil keputusan.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Menolak hasil lapangan karena model dinilai lebih akurat.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menelaah penyebab perbedaan, memverifikasi ulang data lapangan dan parameter model, dan mendokumentasikan keterbatasan sistem sebelum memutuskan.",
+      "rationale": "Perbedaan model dan lapangan harus dianalisis, bukan diserahkan; opsi 4 melaporkan konflik data, tetapi analisis dan rekomendasinya belum disusun. Pilihan bernilai 5 dinilai paling tepat karena menelaah penyebab perbedaan, memverifikasi ulang data lapangan dan parameter model, dan mendokumentasikan keterbatasan sistem sebelum memutuskan.",
+      "optionRationales": {
+        "A": "Poin 1: Memilih data demi kenyamanan melanggar integritas pelaporan.",
+        "B": "Poin 3: Menunda keputusan tanpa memberi tahu pimpinan soal perbedaan data.",
+        "C": "Poin 4: Melaporkan itu benar, tetapi analisis dan rekomendasi teknis belum diberikan.",
+        "D": "Poin 5: Kritis dan transparan dengan menempatkan penilaian manusia sebagai penjaga kualitas keputusan.",
+        "E": "Poin 2: Membuang data lapangan yang terverifikasi demi output algoritma."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Adaptasi terhadap Perkembangan TIK)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "40c2c97543d305663c18186c0a56a4e6ae4c37537b0aba9e647d3362ce540ccf",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q096",
+    "questionVersion": 1,
+    "displayOrder": 96,
+    "section": "TKP",
+    "topicCode": "tkp_profesionalisme",
+    "subtopicLabel": "Profesionalisme",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Inspektorat daerah sedang melakukan audit internal di unit kerja Anda. Beberapa berkas prosedur ternyata tidak lengkap sesuai standar. Sebagai staf yang menangani dokumen tersebut, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta waktu tambahan kepada auditor secara terbuka, menyerahkan daftar kekurangan berkas yang sudah teridentifikasi, dan menyusun jadwal pelengkapannya.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "B",
+        "text": "Melengkapi dokumen dengan mencantumkan tanggal mundur agar terlihat tertib.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "C",
+        "text": "Menyembunyikan berkas yang tidak lengkap dari auditor.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "D",
+        "text": "Menyerahkan dokumen apa adanya termasuk yang tidak lengkap, menjelaskan kondisi sebenarnya, dan tidak memanipulasi bukti audit.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan berkas lengkap terlebih dahulu dan memberi tahu auditor bahwa sisanya belum lengkap tanpa menjelaskan penyebabnya.",
+        "image": null,
+        "points": 3
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menyerahkan dokumen apa adanya termasuk yang tidak lengkap, menjelaskan kondisi sebenarnya, dan tidak memanipulasi bukti audit.",
+      "rationale": "Audit menuntut keterbukaan atas kondisi sebenarnya; opsi 4 meminta waktu tambahan secara terbuka, tetapi pelaksanaan audit tetap tertunda. Pilihan bernilai 5 dinilai paling tepat karena menyerahkan dokumen apa adanya termasuk yang tidak lengkap, menjelaskan kondisi sebenarnya, dan tidak memanipulasi bukti audit.",
+      "optionRationales": {
+        "A": "Poin 4: Terbuka soal kekurangan, tetapi pelaksanaan audit tetap tertunda.",
+        "B": "Poin 1: Memalsukan tanggal dokumen termasuk pelanggaran integritas berat.",
+        "C": "Poin 2: Menyembunyikan informasi dari auditor merusak objektivitas pemeriksaan.",
+        "D": "Poin 5: Integritas penuh: jujur, transparan, dan taat pada proses audit.",
+        "E": "Poin 3: Selektif menyerahkan dokumen berarti menyesatkan hasil pemeriksaan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Profesionalisme)",
+        "UU No. 20 Tahun 2023 tentang ASN"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "28a9ce1a3be8c21b22f37bfc1b66b3bdd4d523ddb4c450399007d260a549d3ec",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q097",
+    "questionVersion": 1,
+    "displayOrder": 97,
+    "section": "TKP",
+    "topicCode": "tkp_profesionalisme",
+    "subtopicLabel": "Profesionalisme",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Hasil audit internal menunjukkan ada kelalaian prosedural pada laporan yang Anda susun sendiri, meski tidak menimbulkan kerugian negara. Beberapa rekan mulai menyinggung kesalahan itu di ruang kantor. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyerahkan versi koreksi laporan kepada auditor, memperbaiki seluruh berkas terkait, dan tidak mengusulkan langkah pencegahan kepada tim.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "B",
+        "text": "Marah kepada rekan yang membicarakan kesalahan tersebut.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "C",
+        "text": "Menerima temuan audit secara terbuka, meminta maaf atas kelalaian, memperbaiki dokumen, dan mengusulkan langkah pencegahan.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan bahwa kesalahan tersebut juga karena instruksi atasan.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Menyangkal temuan dan merasa audit tidak perlu campur urusan teknis.",
+        "image": null,
+        "points": 1
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Menerima temuan audit secara terbuka, meminta maaf atas kelalaian, memperbaiki dokumen, dan mengusulkan langkah pencegahan.",
+      "rationale": "Temuan audit harus dijawab dengan tanggung jawab penuh; opsi 4 mengoreksi dokumen, tetapi tidak mengusulkan pencegahan bagi tim. Pilihan bernilai 5 dinilai paling tepat karena menerima temuan audit secara terbuka, meminta maaf atas kelalaian, memperbaiki dokumen, dan mengusulkan langkah pencegahan.",
+      "optionRationales": {
+        "A": "Poin 4: Koreksi dokumen itu benar, tetapi langkah pencegahan bagi tim tidak diusulkan.",
+        "B": "Poin 2: Kemarahan menghambat evaluasi kesalahan.",
+        "C": "Poin 5: Bertanggung jawab, jujur, dan mengubah kesalahan menjadi pembelajaran sistem.",
+        "D": "Poin 3: Mencari pembenaran diri alih-alih bertanggung jawab atas kelalaian.",
+        "E": "Poin 1: Menolak pengawasan internal dan menutup peluang perbaikan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Profesionalisme)",
+        "UU No. 20 Tahun 2023 tentang ASN"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "64c26cca627f63c01436886fa3cac27a391a4ddfb0cbac4fa16a378463d31951",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q098",
+    "questionVersion": 1,
+    "displayOrder": 98,
+    "section": "TKP",
+    "topicCode": "tkp_profesionalisme",
+    "subtopicLabel": "Profesionalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Menjelang audit, seseorang meminta Anda mengubah berita acara kegiatan agar terlihat sesuai standar sehingga lulus audit, dengan alasan urusan internal dan menjanjikan kemudahan bagi Anda. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengubah berita acara sedikit saja agar semua pihak senang.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "B",
+        "text": "Menolak dengan tegas karena pemalsuan bukti melanggar hukum, menjelaskan konsekuensinya, dan mencatat tawaran itu untuk dilaporkan melalui kanal resmi.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Menolak secara halus tanpa menjelaskan alasannya kepada pihak yang meminta.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Menerima permintaan tersebut demi kelancaran audit unit.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Menolak dengan tegas permintaan itu, meminta rekan mempertahankan berita acara asli beserta lampirannya, dan mengabaikan tawaran kemudahan yang menyertainya tanpa menempuh pencatatan maupun pelaporan resmi.",
+        "image": null,
+        "points": 4
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Menolak dengan tegas karena pemalsuan bukti melanggar hukum, menjelaskan konsekuensinya, dan menawarkan dokumentasi kondisi sebenarnya.",
+      "rationale": "Integritas dokumen tidak boleh dikompromikan; opsi 4 menolak tegas, tetapi penjelasan konsekuensi dan pelaporan resminya belum dilakukan. Pilihan bernilai 5 dinilai paling tepat karena menolak dengan tegas karena pemalsuan bukti melanggar hukum, menjelaskan konsekuensinya, dan menawarkan dokumentasi kondisi sebenarnya.",
+      "optionRationales": {
+        "A": "Poin 2: Kompromi kecil pada integritas tetaplah pelanggaran.",
+        "B": "Poin 5: Tegas, edukatif, dan tetap memberi solusi pelaporan yang benar.",
+        "C": "Poin 3: Menolak tanpa edukasi sehingga permintaan serupa berpotensi terulang.",
+        "D": "Poin 1: Memalsukan dokumen negara demi kenyamanan sesaat.",
+        "E": "Poin 4: Menolak itu benar, tetapi penjelasan dan pelaporan resminya belum dilakukan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Profesionalisme)",
+        "UU No. 20 Tahun 2023 tentang ASN"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "912a435d990c876a3a887dd6f23f98bea7ceb7d7eb2fce69885dbd11179b5805",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q099",
+    "questionVersion": 1,
+    "displayOrder": 99,
+    "section": "TKP",
+    "topicCode": "tkp_profesionalisme",
+    "subtopicLabel": "Profesionalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Audit internal merekomendasikan perubahan SOP di unit Anda yang Anda rasa akan memperlambat layanan. Rekomendasi itu sudah ditetapkan menjadi SOP baru. Sebagai staf yang memahami alur tersebut, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyesuaikan sebagian rekomendasi yang dirasa masuk akal saja.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "B",
+        "text": "Melaksanakan seluruh rekomendasi tanpa bertanya apa pun kepada penyusun SOP, rekan pelaksana, maupun pengguna layanan yang terdampak perubahan alur itu.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "C",
+        "text": "Mengabaikan rekomendasi karena Anda paling memahami kondisi lapangan.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "D",
+        "text": "Meminta pimpinan membatalkan rekomendasi tersebut.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "E",
+        "text": "Melaksanakan rekomendasi secara penuh sebagai komitmen perbaikan, lalu mengukur dampaknya dan menyampaikan usulan penyempurnaan melalui jalur formal.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Melaksanakan rekomendasi secara penuh sebagai komitmen perbaikan, lalu menyampaikan data dan usulan penyempurnaan melalui jalur formal.",
+      "rationale": "SOP baru wajib dijalankan sekaligus dievaluasi; opsi 4 patuh penuh, tetapi tanpa dialog yang mendorong perbaikan berkelanjutan. Pilihan bernilai 5 dinilai paling tepat karena melaksanakan rekomendasi secara penuh sebagai komitmen perbaikan, lalu menyampaikan data dan usulan penyempurnaan melalui jalur formal.",
+      "optionRationales": {
+        "A": "Poin 3: Melaksanakan rekomendasi secara selektif tidak akuntabel.",
+        "B": "Poin 4: Patuh penuh, tetapi tanpa dialog sehingga perbaikan berkelanjutan tidak terdorong.",
+        "C": "Poin 1: Menolak pengawasan internal atas nama pengalaman.",
+        "D": "Poin 2: Menentang hasil audit tanpa dasar data yang kuat.",
+        "E": "Poin 5: Taat pada SOP baru sekaligus menyuarakan masukan perbaikan lewat jalur yang sah."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Profesionalisme)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "6f5840bbd5b8dd2f2a56bb22ee248237d9c03851b8b42f736440673f28e80262",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q100",
+    "questionVersion": 1,
+    "displayOrder": 100,
+    "section": "TKP",
+    "topicCode": "tkp_profesionalisme",
+    "subtopicLabel": "Profesionalisme",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Rekan kerja meminta Anda meminjamkan stempel dinas untuk dokumen permohonan yang berkasnya belum lengkap, dengan alasan akan dikejar tenggat. SOP instansi melarang peminjaman stempel dinas. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak dengan sopan karena stempel hanya untuk dokumen lengkap, menjelaskan aturannya, dan menawarkan membantu mempercepat verifikasi berkas.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Menolak permintaan itu dan menyarankan rekan melengkapi seluruh berkas terlebih dahulu sebelum meminta pengesahan ulang kepada petugas berwenang.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "C",
+        "text": "Membiarkannya saja tanpa menjawab permintaan tersebut.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Meminjamkan stempel diam-diam tanpa melapor kepada siapa pun.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Meminjamkan stempel karena ia rekan kerja dan berjanji mengembalikannya.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Menolak dengan sopan karena stempel hanya untuk dokumen lengkap, menjelaskan aturannya, dan menawarkan membantu mempercepat verifikasi berkas.",
+      "rationale": "Penggunaan barang dinas terikat SOP; opsi 4 menolak dengan solusi, tetapi tidak menjelaskan dasar aturan larangannya. Pilihan bernilai 5 dinilai paling tepat karena menolak dengan sopan karena stempel hanya untuk dokumen lengkap, menjelaskan aturannya, dan menawarkan membantu mempercepat verifikasi berkas.",
+      "optionRationales": {
+        "A": "Poin 5: Tegas pada prinsip SOP, komunikatif, dan tetap membantu rekan.",
+        "B": "Poin 4: Menolak dengan solusi, tetapi dasar aturan larangan itu belum dijelaskan.",
+        "C": "Poin 3: Menghindar tanpa sikap tegas terhadap permintaan menyimpang.",
+        "D": "Poin 1: Menyalahgunakan aset instansi tanpa pelaporan.",
+        "E": "Poin 2: Mengalah pada relasi terlepas dari prinsip penggunaan barang resmi."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Profesionalisme)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "cfd7002ca9e5cf3dbd136402c713a416e0b493258da888829ea10a4d00909bc7",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q101",
+    "questionVersion": 1,
+    "displayOrder": 101,
+    "section": "TKP",
+    "topicCode": "tkp_profesionalisme",
+    "subtopicLabel": "Profesionalisme",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Saat menyusun laporan capaian program triwulan, Anda menemukan salah satu indikator yang Anda hitung sendiri sebelumnya keliru. Pimpinan sudah menerima angka sementara itu dalam rapat mingguan. Jika dibiarkan, capaian unit akan terlihat lebih baik dari kenyataan. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Memperbaiki diam-diam di laporan final tanpa memberitahukan siapa pun.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "B",
+        "text": "Memperbaiki angka pada laporan dan menjelaskan koreksinya dalam catatan kaki, tanpa memberi tahu pimpinan lebih dahulu sebelum laporan diajukan.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "C",
+        "text": "Mengoreksi perhitungan, memberitahukan pimpinan sebelum laporan diajukan, dan memastikan angka yang dipublikasikan sesuai data sebenarnya.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Tetap menggunakan angka lama karena sudah disampaikan dalam rapat awal.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Meminta rekan mengganti angka dengan yang menurutnya benar.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Mengoreksi perhitungan, memberitahukan pimpinan sebelum laporan diajukan, dan memastikan angka yang dipublikasikan sesuai data sebenarnya.",
+      "rationale": "Angka laporan harus akurat dan diketahui pimpinan; opsi 4 mengoreksi lewat catatan kaki, tetapi pimpinan belum diberi tahu sebelum pengajuan. Pilihan bernilai 5 dinilai paling tepat karena mengoreksi perhitungan, memberitahukan pimpinan sebelum laporan diajukan, dan memastikan angka yang dipublikasikan sesuai data sebenarnya.",
+      "optionRationales": {
+        "A": "Poin 3: Koreksi tanpa transparansi belum membangun akuntabilitas.",
+        "B": "Poin 4: Transparan lewat catatan kaki, tetapi pimpinan belum diberi tahu sebelum pengajuan.",
+        "C": "Poin 5: Integritas data penuh: koreksi terbuka dan akuntabel kepada pimpinan.",
+        "D": "Poin 1: Mempertahankan kesalahan demi citra unit.",
+        "E": "Poin 2: Melempar tanggung jawab koreksi kepada rekan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Profesionalisme)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "14ce4df06ef0784952eb233dfc544601a3659e84951ef711057b03c1780a110e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q102",
+    "questionVersion": 1,
+    "displayOrder": 102,
+    "section": "TKP",
+    "topicCode": "tkp_profesionalisme",
+    "subtopicLabel": "Profesionalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Pimpinan meminta Anda mempercepat penerbitan persetujuan lingkungan untuk seorang investor yang dikenal dekat secara personal, dengan melewati tahap telaah teknis yang sedang berjalan. Anda tahu proses normal masih membutuhkan waktu. Sikap profesional Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaksanakan setengah hati dan menyerahkan risikonya kepada atasan.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "B",
+        "text": "Melaksanakan permintaan pimpinan dengan kecepatan penuh.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "C",
+        "text": "Menunggu sampai pimpinan menyinggung ulang permintaan tersebut.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan bahwa telaah teknis wajib tidak boleh dilewati, menawarkan jalur percepatan yang sah bagi semua pemohon, serta mencatat dan melaporkan tekanan itu.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Menolak melewati telaah wajib, menyampaikan keberatan secara pribadi kepada pimpinan, dan menunggu perintah tertulis tanpa menawarkan solusi percepatan yang sah bagi pemohon.",
+        "image": null,
+        "points": 4
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Menjelaskan bahwa telaah teknis wajib tidak boleh dilewati, menawarkan jalur percepatan yang sah, dan mencatat tekanan itu sesuai prosedur.",
+      "rationale": "Tekanan personal tidak boleh mengubah prosedur; opsi 4 menolak dengan benar, tetapi solusi percepatan yang sah tidak ditawarkan. Pilihan bernilai 5 dinilai paling tepat karena menjelaskan bahwa telaah teknis wajib tidak boleh dilewati, menawarkan jalur percepatan yang sah, dan mencatat tekanan itu sesuai prosedur.",
+      "optionRationales": {
+        "A": "Poin 2: Pelaksanaan setengah hati tetap meninggalkan risiko hukum.",
+        "B": "Poin 1: Mengabaikan aturan demi tekanan relasi personal.",
+        "C": "Poin 3: Menghindar tanpa klarifikasi berisiko tekanan berulang.",
+        "D": "Poin 5: Asertif, profesional, dan menawarkan jalan tengah yang tetap taat hukum.",
+        "E": "Poin 4: Menolak dengan benar, tetapi tanpa solusi sehingga tekanan berpotensi berulang."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Profesionalisme)",
+        "UU No. 20 Tahun 2023 tentang ASN"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "6a90ceb56d82b6d66aa4aa4bede38dc7bf54423165ae338e3ae3e81181f3ae39",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q103",
+    "questionVersion": 1,
+    "displayOrder": 103,
+    "section": "TKP",
+    "topicCode": "tkp_profesionalisme",
+    "subtopicLabel": "Profesionalisme",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Anda ditugaskan mengikuti pelatihan SIG tingkat lanjutan yang jadwalnya berbenturan dengan tenggat laporan unit. Atasan menyatakan pelatihan itu penting bagi digitalisasi kerja instansi. Pembagian tugas sudah disetujui atasan dan ada rekan pengganti selama pelatihan. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengatur prioritas dan delegasi tugas yang memungkinkan, mengikuti pelatihan secara penuh, lalu menerapkan hasil belajarnya.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Meminta rekaman pelatihan setelahnya untuk dipelajari sendiri di sela pekerjaan.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "C",
+        "text": "Mengikuti pelatihan hanya separuh acara dengan izin atasan, lalu kembali ke kantor untuk menyelesaikan laporan unit yang menjadi tanggung jawabnya.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "D",
+        "text": "Meminta atasan membatalkan pelatihan karena merasa tidak membutuhkan.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikan pelatihan karena laporan dinilai lebih prioritas.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah A: Mengatur prioritas dan delegasi tugas yang memungkinkan, mengikuti pelatihan secara penuh, lalu menerapkan hasil belajarnya.",
+      "rationale": "Pengembangan kompetensi harus dijalankan tanpa menelantarkan tugas; opsi 4 mengikuti separuh acara sehingga manfaat pelatihan tidak diperoleh penuh. Pilihan bernilai 5 dinilai paling tepat karena mengatur prioritas dan delegasi tugas yang memungkinkan, mengikuti pelatihan secara penuh, lalu menerapkan hasil belajarnya.",
+      "optionRationales": {
+        "A": "Poin 5: Seimbang antara penyelesaian tugas dan pengembangan kompetensi yang ditugaskan.",
+        "B": "Poin 3: Belajar dari rekaman kurang memberi interaksi langsung dengan materi dan instruktur.",
+        "C": "Poin 4: Mengikuti sebagian pelatihan mengurangi manfaat kompetensi yang seharusnya diperoleh penuh.",
+        "D": "Poin 1: Menolak belajar hal baru yang relevan dengan tugas jabatan.",
+        "E": "Poin 2: Menolak pengembangan kompetensi yang diamanatkan atasan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Profesionalisme)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "fe7a7640b596006a55f2fb4233a4e67927226ce09b5c0a9d55a6abd7086e65b4",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q104",
+    "questionVersion": 1,
+    "displayOrder": 104,
+    "section": "TKP",
+    "topicCode": "tkp_anti_radikalisme",
+    "subtopicLabel": "Anti Radikalisme",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Di grup pesan penyuluhan petani binaan instansi Anda, seorang anggota mulai menyebarkan pemahaman eksklusif yang menganggap kelompok lain sesat. Beberapa anggota mendesak agar anggota yang berbeda keyakinan dijauhi dan dikucilkan dari kegiatan kelompok. Sebagian anggota terdiam, sebagian lain mulai berdebat panas. Sebagai admin grup sekaligus ASN, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Keluar dari grup karena tidak ingin terseret konflik.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan anggota tersebut kepada pimpinan tanpa berbicara di grup.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "C",
+        "text": "Ikut berdebat dengan bahasa keras agar pesannya dibungkam.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "D",
+        "text": "Meredakan diskusi, menegaskan larangan penyebaran ujaran kebencian di grup, dan mengingatkan tujuan grup tetap penyuluhan.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Menghapus pesan tersebut sebagai admin, memperingatkan anggota agar tidak mengulanginya, dan memantau percakapan grup pada hari berikutnya.",
+        "image": null,
+        "points": 4
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Meredakan diskusi, menegaskan larangan penyebaran ujaran kebencian di grup, dan mengingatkan tujuan grup tetap penyuluhan.",
+      "rationale": "Ujaran kebencian di ruang binaan harus ditangani langsung; opsi 4 menghapus pesan, tetapi edukasi kepada anggota belum diberikan. Pilihan bernilai 5 dinilai paling tepat karena meredakan diskusi, menegaskan larangan penyebaran ujaran kebencian di grup, dan mengingatkan tujuan grup tetap penyuluhan.",
+      "optionRationales": {
+        "A": "Poin 2: Menghindar dan membiarkan ruang publik tercemar konten memecah belah.",
+        "B": "Poin 3: Melapor saja belum meredakan konflik yang sedang terjadi di grup.",
+        "C": "Poin 1: Debat keras justru memperluas konflik.",
+        "D": "Poin 5: Tegas pada aturan, mendinginkan situasi, dan tetap menjaga tujuan grup.",
+        "E": "Poin 4: Tindakan admin itu tepat, tetapi edukasi kepada anggota belum diberikan."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Anti Radikalisme)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "0ce58c0f5b25c3707789b303376046074a4e0fd5d531d3a6967f73c480bd2a24",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q105",
+    "questionVersion": 1,
+    "displayOrder": 105,
+    "section": "TKP",
+    "topicCode": "tkp_anti_radikalisme",
+    "subtopicLabel": "Anti Radikalisme",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Anda menjadi penelaah naskah media internal instansi sebelum dicetak. Salah satu artikel yang direncanakan ternyata memuat narasi yang mengagungkan kekerasan terhadap kelompok tertentu dengan dalih membela kebenaran. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta penulis mengubah judul saja agar tidak menarik perhatian.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan catatan penelaah kepada redaksi dan penulis, menjelaskan risiko ujaran kekerasan, dan menahan persetujuan terbit.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Menghapus bagian yang sensitif pada naskah dan menggantinya dengan paragraf pengganti, lalu meneruskan hasilnya ke percetakan tanpa berdiskusi dengan penulis maupun redaksi.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "D",
+        "text": "Mencabut artikel dan menyampaikan bahwa redaksi tidak mampu menyaring konten.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Tetap meloloskan artikel karena sudah disetujui redaksi.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Menyampaikan catatan penelaah kepada redaksi dan penulis, menjelaskan risiko ujaran kekerasan, dan menahan persetujuan terbit.",
+      "rationale": "Naskah yang mengagungkan kekerasan tidak boleh lolos; opsi 4 menghapus bagian sensitif, tetapi tanpa dialog yang membangun kemampuan redaksi. Pilihan bernilai 5 dinilai paling tepat karena menyampaikan catatan penelaah kepada redaksi dan penulis, menjelaskan risiko ujaran kekerasan, dan menahan persetujuan terbit.",
+      "optionRationales": {
+        "A": "Poin 1: Mengubah judul tidak menyelesaikan substansi konten.",
+        "B": "Poin 5: Tegas melawan konten berbahaya sekaligus membangun kualitas media internal.",
+        "C": "Poin 4: Menghapus tanpa dialog tidak membangun kemampuan redaksi menyaring naskah.",
+        "D": "Poin 3: Mencegah publikasi itu tepat, tetapi redaksi disalahkan tanpa panduan perbaikan.",
+        "E": "Poin 2: Melewatkan konten kekerasan demi kelancaran publikasi."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Anti Radikalisme)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "69f05135d357b37365865f18e3557177fb2d6057903d128113e7240fea11ab89",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q106",
+    "questionVersion": 1,
+    "displayOrder": 106,
+    "section": "TKP",
+    "topicCode": "tkp_anti_radikalisme",
+    "subtopicLabel": "Anti Radikalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Anda memperhatikan rekan kerja baru mulai mengajak beberapa rekan menghadiri forum kajian tertutup yang interpretasi keagamaannya sangat eksklusif dan menolak pendapat berbeda. Ia juga mendesak anggota menolak melayani warga yang berbeda keyakinan. Ia meminta Anda merahasiakan kegiatan itu. Sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut hadir sekali untuk mengetahui isinya lalu memutuskan sendiri.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "B",
+        "text": "Menyebarkan kabar tersebut di kantor agar semua waspada.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "C",
+        "text": "Menolak ajakan diskriminatif itu, tidak bergabung, dan melaporkan perilaku yang teramati secara rahasia melalui jalur resmi.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Ikut bergabung karena dianggap hak masing-masing.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "E",
+        "text": "Menasihati rekan secara personal agar berhenti mengikuti kegiatan itu, mencatat ajakannya kepada anggota lain, dan tidak melaporkannya kepada pihak berwenang.",
+        "image": null,
+        "points": 4
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah C: Mengamati perkembangan, tidak bergabung, menolak permintaan kerahasiaan, dan melaporkan melalui jalur resmi.",
+      "rationale": "Indikasi eksklusivisme perlu ditangani lewat jalur resmi; opsi 4 menasihati secara personal, tetapi tidak melaporkan indikasi itu kepada pihak berwenang. Pilihan bernilai 5 dinilai paling tepat karena mengamati perkembangan, tidak bergabung, menolak permintaan kerahasiaan, dan melaporkan melalui jalur resmi.",
+      "optionRationales": {
+        "A": "Poin 3: Hadir untuk menilai sendiri berisiko terseret lingkaran tertutup.",
+        "B": "Poin 2: Menyebarkan kabar tanpa verifikasi berpotensi fitnah dan kegaduhan.",
+        "C": "Poin 5: Hati-hati dan proporsional dengan menindak lewat kanal resmi tanpa main tuduh.",
+        "D": "Poin 1: Terlibat dalam aktivitas yang berpotensi radikal.",
+        "E": "Poin 4: Nasihat personal itu langkah awal, tetapi indikasi ajakan eksklusif perlu penanganan formal."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Anti Radikalisme)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "e4bdfedf583052b31350f08b5a5d0e2d171927255116f1dbad728da6afe7361d",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q107",
+    "questionVersion": 1,
+    "displayOrder": 107,
+    "section": "TKP",
+    "topicCode": "tkp_anti_radikalisme",
+    "subtopicLabel": "Anti Radikalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Di forum diskusi publik tentang lingkungan, sebuah akun anonim menyebarkan ujaran kebencian terhadap kelompok etnis tertentu dengan menyalahkan mereka atas kerusakan lingkungan. Diskusi positif yang dibangun komunitas selama ini terancam runtuh. Sebagai ASN yang aktif mengawasi media digital instansi, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menutup akun diskusi resmi instansi karena dianggap toxic.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "B",
+        "text": "Merespons dengan klarifikasi berbasis data tanpa menyerang pribadi, melaporkan konten kebencian ke platform, dan menggalang suara positif komunitas.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan komentar yang menyerang etnis kepada moderator forum, meminta peninjauan kontennya, dan menunggu tindakan tanpa memberi klarifikasi publik.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan forum kepada pengelola platform agar ditutup.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Ikut berkomentar negatif untuk menarik perhatian publik.",
+        "image": null,
+        "points": 1
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Merespons dengan klarifikasi berbasis data tanpa menyerang pribadi, melaporkan konten kebencian ke platform, dan menggalang suara positif komunitas.",
+      "rationale": "Ujaran kebencian harus dilawan dengan fakta sekaligus penindakan; opsi 4 menyerahkannya ke moderator, tetapi klarifikasi publik tidak diberikan. Pilihan bernilai 5 dinilai paling tepat karena merespons dengan klarifikasi berbasis data tanpa menyerang pribadi, melaporkan konten kebencian ke platform, dan menggalang suara positif komunitas.",
+      "optionRationales": {
+        "A": "Poin 2: Menutup kanal resmi instansi karena ulah pihak lain.",
+        "B": "Poin 5: Tegas melawan kebencian dengan fakta sekaligus memulihkan ruang diskusi.",
+        "C": "Poin 4: Menyerahkan penindakan kepada moderator itu benar, tetapi klarifikasi publik belum diberikan.",
+        "D": "Poin 3: Menutup forum memadamkan ruang diskusi yang selama ini sehat.",
+        "E": "Poin 1: Menyebarkan ujaran kebencian yang justru memperburuk situasi."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Anti Radikalisme)",
+        "UU No. 20 Tahun 2023 tentang ASN"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "a2fa6de08eab601e9b08e46c931652b9f79363d458fa1474af37f17e45b8eed7",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q108",
+    "questionVersion": 1,
+    "displayOrder": 108,
+    "section": "TKP",
+    "topicCode": "tkp_anti_radikalisme",
+    "subtopicLabel": "Anti Radikalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang tokoh komunitas meminta instansi Anda menjadi tuan rumah forum moderasi beragama. Di balik layar, beberapa pihak ingin forum digelar tanpa mengundang perwakilan aliran yang berbeda agar suasana aman. Sebagai penanggung jawab acara, sikap Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyelenggarakan forum terbuka bagi semua kelompok tanpa seleksi narasumber, dengan mengandalkan tata tertib yang disepakati seluruh peserta pada awal acara berlangsung.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "B",
+        "text": "Mengikuti keinginan pihak tersebut agar acara terasa aman.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "C",
+        "text": "Mengundang narasumber dari satu kelompok saja dengan pembawa acara netral.",
+        "image": null,
+        "points": 2
+      },
+      {
+        "key": "D",
+        "text": "Menolak menjadi tuan rumah karena khawatir terjadi konflik antaraliran.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan bahwa forum moderasi harus menampilkan keberagaman secara setara, menyusun panel yang representatif, dan menyepakati tata tertib yang adil.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah E: Menjelaskan bahwa forum moderasi harus menampilkan keberagaman secara setara, menyusun panel yang representatif, dan menyepakati tata tertib yang adil.",
+      "rationale": "Moderasi beragama menuntut keberagaman yang terkelola; opsi 4 membuka forum tanpa kurasi panel sehingga risiko forum tak terkendali. Pilihan bernilai 5 dinilai paling tepat karena menjelaskan bahwa forum moderasi harus menampilkan keberagaman secara setara, menyusun panel yang representatif, dan menyepakati tata tertib yang adil.",
+      "optionRationales": {
+        "A": "Poin 4: Terbuka tanpa kurasi panel berisiko membuat forum tidak terkendali.",
+        "B": "Poin 1: Mengalah pada eksklusivitas yang bertentangan dengan semangat moderasi.",
+        "C": "Poin 2: Narasumber dari satu kelompok saja tidak memenuhi prinsip keberimbangan.",
+        "D": "Poin 3: Menolak peluang edukatif publik tentang moderasi beragama.",
+        "E": "Poin 5: Moderasi sejati: keberagaman yang dikelola secara setara dan tertib."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Anti Radikalisme)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "7127ab8e85e2d3e03ff30b0e3e624f6ca97aa5700bb230d45d1adc00aa0801a8",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q109",
+    "questionVersion": 1,
+    "displayOrder": 109,
+    "section": "TKP",
+    "topicCode": "tkp_anti_radikalisme",
+    "subtopicLabel": "Anti Radikalisme",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dalam kegiatan resmi internal instansi, seorang peserta membuat candaan yang memberi label tidak baik kepada rekan yang berbeda keyakinan, dan disambut tawa sebagian orang. Sikap Anda sebagai peserta yang hadir adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menegurnya secara pribadi setelah acara selesai, menjelaskan dampak candaan itu, dan melaporkannya kepada atasan bila perilaku tersebut terulang.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "B",
+        "text": "Menyela dengan tenang, mengingatkan bahwa ASN harus netral dan menghargai perbedaan, dan menutup candaan itu tanpa mempermalukan peserta.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "Ikut tertawa agar tidak dianggap kaku.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "D",
+        "text": "Menegur peserta tersebut di depan umum dengan nada keras.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "E",
+        "text": "Diam dan mengalihkan pembicaraan tanpa menegur peserta yang bercanda.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah B: Menyela dengan tenang, mengingatkan bahwa ASN harus netral dan menghargai perbedaan, dan menutup candaan itu tanpa mempermalukan peserta.",
+      "rationale": "Candaan yang merendahkan keyakinan harus dihentikan saat itu juga; opsi 4 menegur secara pribadi, tetapi momen edukasi di ruangan terlewat. Pilihan bernilai 5 dinilai paling tepat karena menyela dengan tenang, mengingatkan bahwa ASN harus netral dan menghargai perbedaan, dan menutup candaan itu tanpa mempermalukan peserta.",
+      "optionRationales": {
+        "A": "Poin 4: Menegur secara personal itu tepat, tetapi momen edukasi saat itu terlewat.",
+        "B": "Poin 5: Tegas namun proporsional, menjaga kehormatan peserta, dan menegakkan norma ASN.",
+        "C": "Poin 1: Menormalisasi candaan yang merendahkan rekan kerja.",
+        "D": "Poin 3: Menegur di depan umum berisiko mempermalukan dan memperkeruh suasana.",
+        "E": "Poin 2: Diam sekaligus membiarkan candaan merendahkan berlanjut."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Anti Radikalisme)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "98009b44f3397eb9660050b79cf93359a740759c98e611108b628e563cf28a4e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q110",
+    "questionVersion": 1,
+    "displayOrder": 110,
+    "section": "TKP",
+    "topicCode": "tkp_anti_radikalisme",
+    "subtopicLabel": "Anti Radikalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Akun media sosial resmi unit kerja Anda tiba-tiba mengunggah konten yang menyerang warga karena keyakinan tertentu dan mengajak publik mengucilkan kelompok itu, jelas bukan dibuat oleh admin instansi. Beberapa warga mulai menyalahkan instansi. Sebagai staf yang membidangi komunikasi publik, langkah Anda adalah ...",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyalahkan pihak lain secara publik tanpa verifikasi.",
+        "image": null,
+        "points": 1
+      },
+      {
+        "key": "B",
+        "text": "Menonaktifkan akun resmi sampai admin asli ditemukan.",
+        "image": null,
+        "points": 3
+      },
+      {
+        "key": "C",
+        "text": "Segera mengambil alih akses akun, menghapus unggahan tersebut, mengganti kata sandi seluruh admin, dan menonaktifkan sementara fitur unggahan otomatis pada akun resmi itu.",
+        "image": null,
+        "points": 4
+      },
+      {
+        "key": "D",
+        "text": "Mengamankan akun melalui prosedur resmi platform, menghentikan penyebaran konten, menyimpan bukti, dan menyampaikan klarifikasi yang menolak diskriminasi.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikan karena bukan unggahan resmi yang dibuat instansi.",
+        "image": null,
+        "points": 2
+      }
+    ],
+    "explanation": {
+      "summary": "Opsi bernilai tertinggi (5 poin) adalah D: Mengamankan akun melalui prosedur resmi platform, menghentikan penyebaran konten, dan menyampaikan klarifikasi yang menolak diskriminasi.",
+      "rationale": "Konten bermuatan kebencian pada kanal resmi harus diamankan sekaligus diklarifikasi; opsi 4 menghapus unggahan, tetapi klarifikasi publik belum disampaikan. Pilihan bernilai 5 dinilai paling tepat karena mengamankan akun melalui prosedur resmi platform, menghentikan penyebaran konten, dan menyampaikan klarifikasi yang menolak diskriminasi.",
+      "optionRationales": {
+        "A": "Poin 1: Menyalahkan tanpa verifikasi merusak kepercayaan publik.",
+        "B": "Poin 3: Menonaktifkan akun memutus kanal layanan informasi publik.",
+        "C": "Poin 4: Menghapus unggahan itu perlu, tetapi klarifikasi publik belum disampaikan.",
+        "D": "Poin 5: Responsif, aman, dan memulihkan kepercayaan publik secara menyeluruh.",
+        "E": "Poin 2: Mengabaikan konten jahat berisiko salah persepsi publik."
+      },
+      "references": [
+        "KepmenPANRB 674/2026 Lampiran I F.1.c (Anti Radikalisme)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TKP Paket 4 item aligned to KepmenPANRB 674/2026"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-tkp",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Original authored Paket 4 TKP item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "90b4a4e73c3bbccfc754dd5cd25f29b84e09b5b5c9e23ef415df219353fc9ab2",
+      "defects": []
+    }
+  }
+]

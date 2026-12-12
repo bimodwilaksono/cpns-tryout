@@ -1,0 +1,2616 @@
+[
+  {
+    "id": "skd-2026-p4-q001",
+    "questionVersion": 1,
+    "displayOrder": 1,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme – Hak Berdaulat di Zona Ekonomi Eksklusif",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Petugas pengawas perikanan Kementerian Kelautan dan Perikanan yang berwenang di Zona Ekonomi Eksklusif Indonesia menghentikan dua kapal berbendera asing yang diduga melakukan penangkapan ikan tanpa izin. Tidak lama setelah penghentian, seorang perantara menemui petugas dan menawarkan penyelesaian secara kekeluargaan berupa sejumlah uang agar kapal beserta awaknya dilepaskan tanpa proses hukum. Sebagai ASN di lingkungan pengawas perikanan tersebut, tindakan yang paling mencerminkan nilai nasionalisme dan penegakan hak berdaulat Indonesia adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "melepaskan kapal dengan alasan kemanusiaan terhadap awak kapal, kemudian melaporkannya sebagai temuan administratif biasa kepada dinas",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "meminta waktu kepada perantara untuk berkonsultasi dengan pimpinan sambil menunda pemeriksaan agar tidak timbul ketegangan dengan negara bendera kapal",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menolak tawaran itu, mengamankan alat bukti dan kapal sesuai prosedur, lalu menyerahkan penanganannya kepada aparat penegak hukum yang berwenang",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "mengalihkan penanganan perkara kepada pemerintah kabupaten setempat karena perairan Zona Ekonomi Eksklusif berada dalam wilayah administrasinya",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengumumkan identitas dan foto awak kapal melalui media sosial agar timbul efek jera bagi kapal asing lain yang menangkap ikan di perairan itu",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Penegakan hak berdaulat Indonesia di Zona Ekonomi Eksklusif dilakukan melalui prosedur hukum yang sah dan bebas dari kompromi di luar mekanisme.",
+      "rationale": "Zona Ekonomi Eksklusif terletak di luar laut teritorial dan batas luarnya paling jauh 200 mil laut diukur dari garis pangkal, sehingga Indonesia memiliki hak berdaulat untuk mengelola dan memanfaatkan sumber daya alam di dalamnya, termasuk kewenangan menegakkan hukum terhadap kapal asing yang menangkap ikan tanpa izin. Nasionalisme dalam konteks ini tampak pada kesetiaan menegakkan aturan negara di atas kepentingan pribadi, sehingga tawaran penyelesaian di luar hukum harus ditolak dan seluruh proses diserahkan kepada aparat berwenang dengan bukti yang terjaga.",
+      "optionRationales": {
+        "A": "Alasan kemanusiaan tidak menghapus dugaan pelanggaran; pelepasan tanpa proses menghilangkan alat bukti.",
+        "B": "Penundaan atas dasar permintaan pihak berkepentingan melemahkan penegakan hukum dan membuka celah penyimpangan.",
+        "C": "Hak berdaulat Indonesia di Zona Ekonomi Eksklusif ditegakkan melalui prosedur hukum yang sah, bukan melalui kompromi di luar mekanisme.",
+        "D": "Penangkapan ikan di Zona Ekonomi Eksklusif adalah kewenangan pemerintah pusat, bukan pemerintah kabupaten.",
+        "E": "Pengumuman identitas awak kapal melanggar hak asasi dan tidak relevan dengan penegakan hak berdaulat."
+      },
+      "references": [
+        "UNCLOS 1982 Pasal 55–57 dan Pasal 73 mengenai hak berdaulat serta penegakan hukum di Zona Ekonomi Eksklusif",
+        "UU No. 45 Tahun 2009 tentang Perubahan atas UU No. 31 Tahun 2004 tentang Perikanan",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 27",
+        "UU No. 32 Tahun 2014 tentang Kelautan",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema kedaulatan maritim, wilayah perbatasan, dan kemandirian energi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "39932618fb72ccea3d80cd2e7be586fabc834f115a1c61ff128059300d6ed1bf",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q002",
+    "questionVersion": 1,
+    "displayOrder": 2,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme – Kemandirian Energi",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah perusahaan energi asing menawarkan pembangunan pembangkit listrik tenaga surya di kabupaten terpencil dengan syarat seluruh panel, tenaga ahli, dan jasa pemeliharaannya berasal dari luar negeri serta menolak pelibatan usaha kecil dan tenaga kerja setempat. Perusahaan menjanjikan harga listrik paling murah bagi daerah. Sebagai ASN pada dinas yang menangani urusan energi, sikap yang paling mencerminkan nasionalisme dalam pengelolaan sumber daya bagi sebesar-besarnya kemakmuran rakyat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "meminta kompensasi pribadi atas jasa fasilitasi perizinan sebagai jaminan agar proyek benar-benar memberi manfaat bagi masyarakat daerah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "mengusulkan perundingan ulang untuk alih teknologi, pemenuhan ketentuan komponen dalam negeri yang berlaku, dan pelibatan usaha serta tenaga kerja setempat",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "membatalkan kerja sama dan mengalihkan seluruh anggaran daerah untuk pembelian bahan bakar fosil agar pasokan listrik daerah lebih pasti",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menyetujui tawaran apa adanya demi percepatan elektrifikasi daerah, lalu menunda pembahasan alih teknologi dan pelibatan usaha setempat ke tahap berikutnya",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menolak seluruh bentuk investasi asing di bidang ketenagalistrikan karena dianggap bertentangan dengan kemandirian energi nasional",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Nasionalisme dalam kerja sama energi diwujudkan dengan menjaga kepentingan nasional melalui alih teknologi, kandungan lokal, dan pelibatan ekonomi masyarakat.",
+      "rationale": "Pengelolaan energi diarahkan pada kemandirian dan kemanfaatan sebesar-besarnya bagi rakyat. Kerja sama dengan investor asing tidak dilarang, tetapi perlu dirancang agar tetap menghasilkan alih teknologi, pemenuhan ketentuan komponen dalam negeri yang berlaku, serta lapangan kerja dan peluang usaha bagi masyarakat setempat. Menerima tawaran tanpa syarat hanya memindahkan nilai tambah ke luar negeri, sedangkan penolakan menyeluruh juga tidak sejalan dengan kebutuhan percepatan penyediaan energi.",
+      "optionRationales": {
+        "A": "Permintaan kompensasi pribadi adalah perbuatan koruptif, bukan wujud nasionalisme.",
+        "B": "Kepentingan nasional dijaga melalui alih teknologi, kandungan lokal, dan pelibatan ekonomi masyarakat setempat.",
+        "C": "Pembatalan proyek dan beralih ke energi fosil justru mengorbankan transisi energi dan kemandirian jangka panjang.",
+        "D": "Persetujuan tanpa syarat mengorbankan manfaat jangka panjang bagi daerah dan pengembangan kemampuan nasional.",
+        "E": "Investasi asing tetap diperlukan; yang harus dijaga adalah kepentingan nasional, bukan penolakan menyeluruh."
+      },
+      "references": [
+        "UU No. 30 Tahun 2007 tentang Energi",
+        "PP No. 40 Tahun 2025 tentang Kebijakan Energi Nasional",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema kedaulatan maritim, wilayah perbatasan, dan kemandirian energi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "0ac0ff525bf78f6ab7908ff283b73f6324ffa4a4dd49101680477574d5a50083",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q003",
+    "questionVersion": 1,
+    "displayOrder": 3,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme – Kekayaan Alam Pesisir",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Di sebuah kabupaten kepulauan yang berbatasan dengan negara tetangga, sebuah perusahaan melakukan pengerukan pasir laut di pesisir yang menjadi habitat padang lamun dan berpotensi mengubah garis pantai. Perusahaan berargumen kegiatannya sah karena memiliki izin usaha dan menyatakan bahwa pengerukan justru mencegah pendangkalan alur pelayaran. Sebagai ASN yang membidangi lingkungan hidup di daerah tersebut, tindakan yang paling mencerminkan nasionalisme dalam menjaga kedaulatan dan kekayaan alam bangsa adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "mengalihkan pengawasan kepada perusahaan dengan kewajiban menyusun laporan pemantauan mandiri setiap enam bulan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "membiarkan kegiatan berlanjut karena izin usaha telah diterbitkan dan perusahaan bersedia menanggung seluruh biaya rehabilitasi pantai",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "mengusulkan penambahan luas area pengerukan agar pendapatan daerah meningkat dan dapat membiayai program kemaritiman daerah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "meminta perusahaan mengganti kerugian nelayan kecil, kemudian mengizinkan kegiatan berlanjut dengan volume pengerukan yang sama",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "memverifikasi dokumen dan dampak kegiatan, merekomendasikan kepada pejabat berwenang agar menghentikan sementara kegiatan bila syaratnya terpenuhi, serta mengoordinasikan penanganannya dengan instansi terkait",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Menjaga kekayaan alam pesisir menuntut verifikasi dokumen dan dampak, rekomendasi penghentian sementara kepada pejabat berwenang, serta koordinasi lintas instansi.",
+      "rationale": "Pesisir dan pulau-pulau kecil adalah kekayaan nasional yang pemanfaatannya wajib memperhatikan daya dukung dan kelestarian ekosistem. Pengerukan pasir laut yang mengancam padang lamun berpotensi menimbulkan kerusakan lingkungan yang sulit dipulihkan, sehingga ASN perlu memverifikasi dokumen dan dampak kegiatan, merekomendasikan kepada pejabat berwenang agar menghentikan sementara kegiatan bila syaratnya terpenuhi, serta mengoordinasikan penanganannya dengan instansi terkait. Nasionalisme di sini berarti menempatkan kepentingan bangsa dan generasi mendatang di atas keuntungan sesaat.",
+      "optionRationales": {
+        "A": "Pemantauan mandiri oleh pihak yang berkepentingan tidak dapat menggantikan pengawasan pemerintah.",
+        "B": "Izin usaha tidak menghapus kewajiban pemenuhan persyaratan lingkungan, dan ganti rugi tidak memulihkan ekosistem yang rusak.",
+        "C": "Penambahan volume demi pendapatan daerah mengabaikan daya dukung lingkungan dan kepentingan jangka panjang.",
+        "D": "Ganti rugi bagi nelayan tidak menghapus kerusakan lingkungan dan tetap melanggar ketentuan perlindungan ekosistem.",
+        "E": "Verifikasi dokumen dan dampak, rekomendasi penghentian sementara, serta koordinasi lintas instansi adalah langkah yang sah dan bertanggung jawab."
+      },
+      "references": [
+        "UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup Pasal 74, 76, dan 80 sebagaimana diubah dengan UU No. 6 Tahun 2023",
+        "PP No. 22 Tahun 2021 tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup",
+        "UU No. 1 Tahun 2014 tentang Perubahan atas UU No. 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil",
+        "UU No. 43 Tahun 2008 tentang Wilayah Negara"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema kedaulatan maritim, wilayah perbatasan, dan kemandirian energi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "34ac5567a948858a1b15f2beb3a3a43358c0dec1655279c92b93b11c1cb27512",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q004",
+    "questionVersion": 1,
+    "displayOrder": 4,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme – Penguasaan Negara atas Sumber Daya",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah daerah memiliki potensi panas bumi yang mampu memasok listrik bagi tiga provinsi. Untuk membiayai tahap eksplorasi, pemerintah daerah diminta menyetujui skema yang menyerahkan tujuh puluh persen saham pengelola kepada investor asing dan menyelesaikan setiap sengketa melalui arbitrase di luar negeri. Sebagai ASN pada dinas yang menangani kerja sama tersebut, pertimbangan yang paling tepat menurut nilai nasionalisme dan Pasal 33 UUD NRI Tahun 1945 adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menerima skema tersebut karena investasi asing merupakan satu-satunya sumber pembiayaan yang tersedia bagi daerah untuk mempercepat eksplorasi panas bumi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menyerahkan keputusan sepenuhnya kepada mekanisme pasar agar harga listrik bagi masyarakat menjadi paling murah tanpa campur tangan pemerintah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menyetujui skema tersebut dengan tambahan kompensasi bagi pemerintah daerah sebagai pengganti hilangnya kendali pengelolaan serta kewenangan menetapkan tarif listrik daerah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menilai apakah negara tetap dapat mengatur dan mengawasi pemanfaatan panas bumi untuk kemakmuran rakyat serta menelaah klausul sengketa sesuai hukum yang berlaku",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "menolak setiap bentuk kerja sama dengan pihak asing karena sumber daya alam harus dikelola sendiri tanpa investor asing maupun badan usaha milik daerah",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Cabang produksi yang penting bagi hajat hidup orang banyak tetap harus dikuasai negara, termasuk melalui penelaahan skema kerja sama dan klausul sengketanya.",
+      "rationale": "Pasal 33 ayat (2) dan ayat (3) UUD NRI Tahun 1945 menegaskan bahwa cabang-cabang produksi yang penting bagi negara dan yang menguasai hajat hidup orang banyak dikuasai oleh negara, sementara bumi, air, dan kekayaan alam yang terkandung di dalamnya dipergunakan untuk sebesar-besarnya kemakmuran rakyat. Panas bumi sebagai sumber tenaga listrik bagi banyak provinsi termasuk bidang strategis, sehingga ASN perlu menilai apakah negara tetap dapat mengatur dan mengawasi pemanfaatannya serta menelaah klausul sengketa sesuai hukum yang berlaku. Persentase saham semata tidak dengan sendirinya membuktikan hilangnya penguasaan negara, dan UU No. 25 Tahun 2007 Pasal 32 ayat (4) mengakomodasi arbitrase internasional yang disepakati dalam sengketa pemerintah dengan penanam modal asing.",
+      "optionRationales": {
+        "A": "Keterbatasan pembiayaan tidak menjadi alasan menyerahkan kendali atas cabang produksi yang menguasai hajat hidup orang banyak.",
+        "B": "Mekanisme pasar semata tidak menjamin penguasaan negara dan keadilan akses energi bagi rakyat.",
+        "C": "Kompensasi finansial tidak menggantikan kendali negara atas sumber daya strategis.",
+        "D": "Penilaian atas kemampuan negara mengatur dan mengawasi serta telaah klausul sengketa menjaga penguasaan negara sesuai Pasal 33 UUD NRI Tahun 1945.",
+        "E": "Penolakan menyeluruh tidak diwajibkan; yang penting adalah negara tetap memegang kendali."
+      },
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 33 ayat (2) dan ayat (3)",
+        "UU No. 25 Tahun 2007 tentang Penanaman Modal Pasal 32 ayat (4)",
+        "UU No. 21 Tahun 2014 tentang Panas Bumi",
+        "UU No. 30 Tahun 2007 tentang Energi"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema kedaulatan maritim, wilayah perbatasan, dan kemandirian energi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "5026a2910ca8611aaf60ca51e4b6bae2e84dbb8ebb782158adaa1c63bb1fe7ac",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q005",
+    "questionVersion": 1,
+    "displayOrder": 5,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme – Wilayah Perbatasan",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN di kabupaten perbatasan menemukan bahwa sebagian lalu lintas barang di pos lintas batas tidak tercatat dalam sistem karena pelaku usaha memilih jalur tidak resmi yang lebih cepat. Ia menerima usulan agar pencatatan di pos resmi dilonggarkan sementara untuk menjaga hubungan baik dengan mitra di wilayah perbatasan dan menekan potensi ketegangan antarwarga negara. Menurut nilai nasionalisme yang berlandaskan kedaulatan negara, sikap yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menyerahkan pengelolaan pos lintas batas kepada pemerintah kabupaten agar pengaturan dapat disesuaikan dengan kebiasaan warga di kedua sisi perbatasan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "mengumumkan nama pedagang yang menggunakan jalur tidak resmi agar memperoleh sanksi sosial dari masyarakat sekitar kawasan perbatasan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menghentikan seluruh kegiatan perdagangan di pos lintas batas sampai tercapai kesepakatan baru dengan negara tetangga mengenai tata cara pencatatan yang disepakati",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menegakkan pencatatan resmi di pos lintas batas, memperbaiki layanan agar jalur resmi lebih cepat, dan melaporkan temuan kepada instansi berwenang",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "melonggarkan pencatatan selama masa penyesuaian agar tidak timbul konflik dengan masyarakat di kawasan perbatasan maupun negara tetangga",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Kedaulatan di wilayah perbatasan dijaga dengan menegakkan pencatatan resmi lalu lintas barang, memperbaiki layanan, dan melaporkan temuan melalui jalur yang berwenang.",
+      "rationale": "Wilayah perbatasan merupakan beranda kedaulatan negara sehingga setiap lalu lintas orang dan barang harus tercatat menurut ketentuan kepabeanan dan pengawasan wilayah negara. Melonggarkan pencatatan demi menjaga hubungan baik justru menciptakan celah penyelundupan dan kerugian negara, sedangkan penghentian total merugikan perekonomian warga. Langkah yang tepat adalah menegakkan aturan sekaligus memperbaiki mutu layanan agar jalur resmi menjadi pilihan yang lebih cepat dan menguntungkan.",
+      "optionRationales": {
+        "A": "Pengelolaan lalu lintas barang lintas batas bukan kewenangan kabupaten dan tidak dapat diserahkan begitu saja.",
+        "B": "Pengumuman nama warga melanggar hak atas perlindungan data pribadi dan bukan jalur penegakan hukum.",
+        "C": "Penghentian total menghambat perekonomian tanpa menyelesaikan akar masalah pencatatan.",
+        "D": "Penegakan pencatatan disertai perbaikan layanan dan pelaporan resmi menjaga kedaulatan sekaligus kepentingan warga.",
+        "E": "Pelanggaran pencatatan atas alasan hubungan baik melemahkan pengawasan dan berpotensi merugikan negara."
+      },
+      "references": [
+        "UU No. 17 Tahun 2006 tentang Perubahan atas UU No. 10 Tahun 1995 tentang Kepabeanan sebagai dasar pencatatan lalu lintas barang",
+        "UU No. 43 Tahun 2008 tentang Wilayah Negara",
+        "UUD NRI Tahun 1945 Pasal 27 ayat (3) dan Pasal 30 ayat (1) sebagai konteks kewajiban warga negara"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema kedaulatan maritim, wilayah perbatasan, dan kemandirian energi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "2ab8d3d8a88295e4e7a365f3523f30fa00f57caa50f14a0cc17221ab66072aad",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q006",
+    "questionVersion": 1,
+    "displayOrder": 6,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme – Transisi Energi dan Generasi Mendatang",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dalam penyusunan program transisi energi daerah, seorang ASN menerima data bahwa pembangunan pembangkit berbasis energi terbarukan akan menaikkan biaya pokok penyediaan tenaga listrik sehingga sebagian pihak mendesak program ditunda dan diarahkan pada pembangkit beremisi tinggi yang lebih murah. Di sisi lain, komitmen nasional menurunkan emisi telah dituangkan dalam perjanjian internasional yang telah diratifikasi Indonesia. Sikap ASN yang mencerminkan nasionalisme sekaligus tanggung jawab terhadap generasi mendatang adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "mengalihkan program hanya untuk wilayah perkotaan yang masyarakatnya mampu membayar tarif energi terbarukan tanpa pendampingan bagi daerah lain",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "melanjutkan program secara bertahap dengan skema pendanaan yang tersedia, tarif yang adil, dan kajian dampak ekonomi bagi masyarakat berpenghasilan rendah",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "menunda program tanpa batas waktu sampai biaya energi terbarukan setara dengan biaya energi fosil di seluruh wilayah daerah dan seluruh golongan tarif pelanggan rumah tangga",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menyerahkan keputusan akhir mengenai bauran energi kepada investor swasta agar beban fiskal daerah tidak bertambah pada tahun anggaran berjalan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menghentikan seluruh pembangkit berbasis bahan bakar fosil segera tanpa memperhitungkan kesiapan pasokan, kesiapan jaringan, dan daya beli masyarakat",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Transisi energi dijalankan secara bertahap dengan skema pendanaan yang tersedia dan usulan tarif yang adil agar komitmen iklim nasional terpenuhi tanpa mengorbankan daya beli rakyat.",
+      "rationale": "Indonesia telah meratifikasi Perjanjian Paris melalui UU No. 16 Tahun 2016 sehingga penurunan emisi menjadi komitmen negara, namun pelaksanaannya harus memperhatikan keadilan energi. Nasionalisme menuntut ASN menempatkan kepentingan bangsa jangka panjang tanpa mengabaikan kondisi rakyat saat ini, sehingga program ditempuh secara bertahap dengan dukungan pendanaan, usulan tarif yang adil bagi kelompok berpenghasilan rendah, dan kajian dampak ekonomi yang terbuka.",
+      "optionRationales": {
+        "A": "Pembatasan program pada wilayah mampu menimbulkan ketimpangan akses energi dan tidak mencerminkan keadilan sosial.",
+        "B": "Pelaksanaan bertahap dengan pendanaan yang tersedia dan usulan tarif yang adil menjaga komitmen iklim sekaligus melindungi daya beli masyarakat.",
+        "C": "Penundaan tanpa batas waktu menghambat pencapaian target iklim nasional dan justru memperbesar biaya di masa depan.",
+        "D": "Penyerahan keputusan kepada investor swasta melepaskan tanggung jawab negara atas layanan energi bagi rakyat.",
+        "E": "Penghentian segera tanpa perhitungan kesiapan pasokan berisiko menimbulkan krisis energi bagi rakyat."
+      },
+      "references": [
+        "UU No. 16 Tahun 2016 tentang Pengesahan Paris Agreement",
+        "Perpres No. 110 Tahun 2025 tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional",
+        "UU No. 30 Tahun 2007 tentang Energi",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema kedaulatan maritim, wilayah perbatasan, dan kemandirian energi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "cf5b3a50068a81a994396559e75b93142882cd19efb3a71a98d71412f6a79242",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q007",
+    "questionVersion": 1,
+    "displayOrder": 7,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas – Penggunaan Aset Negara",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN yang mengurus administrasi aset daerah menemukan bahwa sebuah kendaraan dinas roda empat secara rutin digunakan untuk keperluan keluarga seorang pejabat di luar jam kerja sehingga biaya bahan bakar dan pemeliharaannya dibebankan pada anggaran instansi. Beberapa rekan menyarankan agar ia tidak ikut campur karena berisiko terhadap kariernya. Tindakan yang paling mencerminkan integritas ASN sesuai UU No. 20 Tahun 2023 adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "mencatat temuan tersebut secara objektif dan melaporkannya melalui mekanisme pengawasan internal yang berlaku disertai bukti pendukung",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "menunggu sampai pejabat yang bersangkutan pensiun agar laporan tidak menimbulkan konflik kepentingan dan ketegangan di lingkungan instansi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menyampaikan temuan di grup percakapan rekan kerja agar timbul pengawasan sesama pegawai di lingkungan instansi tanpa melalui jalur resmi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "membiarkan penggunaan tersebut karena kendaraan dinas berada dalam penguasaan pejabat yang bersangkutan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengusulkan agar kendaraan dinas tersebut dihapus dari daftar aset dan dialihkan menjadi kendaraan operasional umum milik sekretariat daerah",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Perilaku berintegritas tinggi menuntut pencatatan temuan secara objektif dan pelaporannya melalui mekanisme pengawasan internal, bukan pembiaran atau penyelesaian di luar jalur resmi.",
+      "rationale": "UU No. 20 Tahun 2023 tentang ASN menempatkan akuntabilitas dan keterbukaan sebagai asas penyelenggaraan kebijakan dan manajemen ASN pada Pasal 2 huruf g dan huruf i, serta menuntut pegawai ASN berperilaku berintegritas tinggi sesuai Pasal 4 ayat (2) huruf b. Penggunaan barang milik daerah untuk kepentingan pribadi merupakan penyimpangan yang wajib ditindaklanjuti melalui mekanisme pengawasan internal dengan bukti yang memadai, bukan melalui pembiaran, tekanan sosial, atau tindakan yang melampaui kewenangan.",
+      "optionRationales": {
+        "A": "Pencatatan objektif dan pelaporan melalui mekanisme pengawasan internal adalah wujud perilaku berintegritas tinggi dan akuntabel.",
+        "B": "Penundaan demi menghindari konflik membiarkan penyimpangan berlanjut dan menimbulkan kerugian negara yang lebih besar.",
+        "C": "Penyampaian di grup percakapan bukan jalur pengawasan resmi dan dapat menimbulkan stigma tanpa proses yang adil.",
+        "D": "Penguasaan fisik kendaraan dinas tidak memberi hak memakainya untuk kepentingan pribadi.",
+        "E": "Penghapusan aset bukan kewenangan ASN tersebut dan tidak menyelesaikan penyimpangan yang terjadi."
+      },
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara Pasal 2 huruf g dan huruf i serta Pasal 4 ayat (2) huruf b",
+        "PP No. 27 Tahun 2014 jo. PP No. 28 Tahun 2020 tentang Pengelolaan Barang Milik Negara/Daerah",
+        "PP No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema pengawasan internal APIP/BPK dan tata kelola antikorupsi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "8fcc82eee46efd616b757fcaa8802c505b9424b724ccb46939a08a51404286ae",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q008",
+    "questionVersion": 1,
+    "displayOrder": 8,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas – Akuntabilitas Sistem Informasi",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN pada unit pengelola teknologi informasi diminta atasannya menonaktifkan sementara fitur jejak audit pada aplikasi pengadaan agar proses input data berjalan lebih cepat menjelang penutupan anggaran. Atasan menjamin fitur tersebut akan diaktifkan kembali setelah seluruh transaksi selesai. Menurut prinsip integritas dan tata kelola teknologi informasi pemerintahan, tindakan yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menonaktifkan fitur hanya pada jam kerja di luar waktu pengawasan pimpinan agar transaksi tetap tercatat pada jam kerja",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "meminta penyedia aplikasi menyimpan salinan log pada akun pribadinya tanpa persetujuan dan kendali instansi atas akses data tersebut",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menolak penonaktifan fitur jejak audit dan mencari solusi percepatan proses yang tidak mengurangi kemampuan pelacakan transaksi",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "memenuhi permintaan tersebut karena jaminan atasan dianggap cukup sebagai dasar pertanggungjawaban pelaksanaan pekerjaan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "melaporkan atasan kepada aparat penegak hukum tanpa terlebih dahulu mencari solusi teknis atas permasalahan percepatan proses tersebut",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Fitur jejak audit tidak boleh dinonaktifkan; percepatan proses harus dicari melalui solusi teknis yang tetap menjaga akuntabilitas transaksi.",
+      "rationale": "Jejak audit adalah unsur pengendalian internal yang menjamin setiap transaksi dapat ditelusuri dan dipertanggungjawabkan. UU No. 20 Tahun 2023 tentang ASN menuntut pegawai ASN menjunjung integritas dan akuntabilitas, sedangkan pengendalian intern pemerintah mewajibkan tersedianya jejak audit yang memadai. Menonaktifkan fitur tersebut membuka peluang manipulasi data dan menghilangkan bukti pertanggungjawaban, sehingga ASN wajib menolaknya dengan sopan dan menawarkan alternatif yang tetap menjaga kemampuan pelacakan.",
+      "optionRationales": {
+        "A": "Penonaktifan pada waktu tertentu tetap menghilangkan jejak audit pada transaksi yang terjadi saat itu.",
+        "B": "Penyimpanan tunggal di akun pribadi tanpa otorisasi menghilangkan akses dan kendali instansi atas bukti transaksi.",
+        "C": "Menolak penonaktifan dan menawarkan solusi teknis alternatif menjaga akuntabilitas tanpa mengorbankan kinerja.",
+        "D": "Jaminan lisan atasan tidak menghapus risiko hilangnya bukti transaksi dan tanggung jawab hukum pegawai.",
+        "E": "Pelaporan langsung tanpa upaya penyelesaian internal yang wajar merupakan langkah berlebihan pada tahap awal."
+      },
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara",
+        "PP No. 60 Tahun 2008 tentang Sistem Pengendalian Intern Pemerintah",
+        "Perpres No. 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema pengawasan internal APIP/BPK dan tata kelola antikorupsi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "e13a0e5dd74ce1a5e10474c8cf4f5a16fba135ab2c0827777583beaec683edd0",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q009",
+    "questionVersion": 1,
+    "displayOrder": 9,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas – Tindak Lanjut Hasil Pemeriksaan",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang auditor pada inspektorat daerah menemukan bahwa temuan Badan Pemeriksa Keuangan atas pengelolaan dana bantuan sosial belum ditindaklanjuti, padahal batas waktu penyampaian jawaban semakin dekat. Kepala unit memintanya menunda penyusunan rencana aksi dengan alasan menunggu pergantian pejabat. Sebagai ASN di lingkungan aparat pengawasan intern pemerintah, tindakan yang paling mencerminkan integritas sesuai UU No. 20 Tahun 2023 adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "mematuhi permintaan atasan agar hubungan kerja tetap harmonis sambil menunggu pejabat baru dilantik dan mempelajari kembali temuan tersebut",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menyusun rencana aksi tindak lanjut sesuai temuan dan tenggat yang berlaku serta menyampaikan risiko keterlambatan secara tertulis melalui jalur resmi",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "mengabaikan tindak lanjut karena temuan tersebut merupakan tanggung jawab pejabat sebelumnya yang telah pindah tugas",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menyampaikan persoalan tersebut kepada media massa agar timbul tekanan publik yang mempercepat penyelesaian tindak lanjut temuan pemeriksaan keuangan negara",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengubah ruang lingkup temuan agar lebih ringan sehingga lebih mudah ditindaklanjuti dalam rencana aksi yang disusun unit",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Tindak lanjut hasil pemeriksaan wajib disusun sesuai tenggat, dan risiko keterlambatan disampaikan secara tertulis melalui jalur pengawasan resmi.",
+      "rationale": "Tindak lanjut rekomendasi hasil pemeriksaan merupakan kewajiban instansi dan menjadi ukuran akuntabilitas pengelolaan keuangan negara. Aparat pengawasan intern pemerintah berperan memastikan rencana aksi disusun dan dilaksanakan tepat waktu, sedangkan pejabat yang diperiksa wajib memberi jawaban atau penjelasan kepada Badan Pemeriksa Keuangan paling lambat 60 hari setelah menerima laporan hasil pemeriksaan sesuai UU No. 15 Tahun 2004 Pasal 20. Perilaku berintegritas tinggi dalam nilai akuntabel pada Pasal 2 huruf g dan asas keterbukaan pada Pasal 2 huruf i UU No. 20 Tahun 2023 menuntut penundaan maupun pengurangan ruang lingkup temuan tidak dibenarkan.",
+      "optionRationales": {
+        "A": "Penundaan atas dasar pergantian pejabat memperbesar risiko temuan berulang dan sanksi bagi instansi.",
+        "B": "Penyusunan rencana aksi sesuai tenggat disertai pelaporan risiko tertulis menjaga akuntabilitas dan kepatuhan instansi.",
+        "C": "Tindak lanjut temuan melekat pada instansi, bukan pada pejabat tertentu, sehingga tidak dapat diabaikan.",
+        "D": "Penyampaian ke media melampaui jalur resmi dan berpotensi mengganggu proses pemeriksaan.",
+        "E": "Mengubah ruang lingkup temuan adalah manipulasi hasil pengawasan yang melanggar integritas."
+      },
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara Pasal 2 huruf g dan huruf i",
+        "UU No. 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara Pasal 20",
+        "PP No. 60 Tahun 2008 tentang Sistem Pengendalian Intern Pemerintah"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema pengawasan internal APIP/BPK dan tata kelola antikorupsi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "accc4c0636ba8f2af37056a448cff2188325964a1041e9b29fa7bfa1f718fc92",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q010",
+    "questionVersion": 1,
+    "displayOrder": 10,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas – Perlindungan Pelapor Dugaan Korupsi",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN pada unit pengadaan menerima laporan dari penyedia barang bahwa terdapat pegawai lain yang meminta sejumlah uang agar berkas pembayaran kontraknya segera diproses. Penyedia meminta identitasnya dirahasiakan karena khawatir kontraknya dipersulit. Sesuai nilai integritas dan ketentuan pelaporan dugaan tindak pidana korupsi, tindakan yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menyebarkan kronologi laporan kepada seluruh pegawai unit agar menjadi pelajaran bersama dalam mencegah pemerasan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menyelesaikan persoalan itu secara internal dengan menegur pegawai tersebut agar tidak mengulangi perbuatannya kepada penyedia lain",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "meminta penyedia menyampaikan sendiri laporan tersebut kepada atasan pegawai yang bersangkutan karena dialah yang mengetahui kronologi dan bukti permintaan uang itu",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menunda pelaporan sampai kontrak selesai agar pelaksanaan pekerjaan pengadaan tidak terganggu",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menjaga kerahasiaan identitas pelapor dan meneruskan laporan beserta bukti awal kepada unit pengawasan internal serta saluran pelaporan resmi yang berwenang",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Laporan dugaan korupsi diteruskan ke saluran resmi dengan menjaga kerahasiaan identitas pelapor dan mengamankan bukti awal.",
+      "rationale": "Pemberantasan korupsi menuntut partisipasi seluruh pihak, termasuk perlindungan bagi pelapor. ASN yang menerima pengaduan wajib menjaga kerahasiaan identitas pelapor, mengamankan bukti awal, dan meneruskan laporan kepada aparat pengawasan internal serta saluran pelaporan resmi. Penerusan itu mengikuti standar operasional prosedur yang berlaku tanpa mengharuskan pelaporan paralel pada beberapa kanal sekaligus. Penyelesaian secara internal, penyebaran identitas, maupun penundaan pelaporan justru memperbesar risiko kerugian negara dan menempatkan pelapor pada posisi yang tidak terlindungi.",
+      "optionRationales": {
+        "A": "Penyebaran kronologi laporan membocorkan identitas pelapor dan merusak proses penanganan.",
+        "B": "Teguran internal tidak menghapus dugaan tindak pidana dan berpotensi mengulang pemerasan terhadap penyedia lain.",
+        "C": "Pengalihan tanggung jawab kepada pihak yang mengadu dapat menempatkan pelapor pada risiko pembalasan.",
+        "D": "Penundaan pelaporan menghilangkan peluang pengumpulan bukti dan memperbesar kerugian negara.",
+        "E": "Perlindungan pelapor dan penerusan laporan ke saluran resmi adalah wujud integritas serta dukungan penegakan hukum."
+      },
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara",
+        "PP No. 43 Tahun 2018 tentang Tata Cara Pelaksanaan Peran Serta Masyarakat dan Pemberian Penghargaan dalam Pencegahan dan Pemberantasan Tindak Pidana Korupsi",
+        "PP No. 60 Tahun 2008 tentang Sistem Pengendalian Intern Pemerintah"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema pengawasan internal APIP/BPK dan tata kelola antikorupsi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "94bfbf07aad922a3dfff18133863f5f9b3bfb80eba171c4ef74b5e99b9a599a5",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q011",
+    "questionVersion": 1,
+    "displayOrder": 11,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas – Independensi Pengawasan",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN pada inspektorat menerima penugasan mengaudit kinerja unit yang pernah dipimpin bekas atasannya, yang dahulu membantunya memperoleh beasiswa tugas belajar. Auditor lain mengingatkan bahwa hubungan tersebut berpotensi memengaruhi objektivitas penilaian. Sesuai asas akuntabilitas dan independensi pengawasan internal, langkah yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "tetap melaksanakan audit tersebut dengan mencantumkan potensi konflik kepentingan pada lampiran laporan hasil pengawasan yang disampaikan kepada pimpinan penugasan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "mengungkapkan potensi konflik kepentingan kepada pimpinan penugasan dan memintakan pengalihan penugasan kepada auditor lain",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "menolak seluruh penugasan pengawasan dengan alasan independensi auditor tidak dapat dijamin di lingkungan instansi kecil",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "meminta bekas atasannya menyampaikan sendiri informasi kinerja unit agar tidak terjadi kesalahpahaman dalam penilaian",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "melaksanakan tugas tersebut karena penilaian profesionalnya diyakini tidak akan terpengaruh hubungan pribadi dengan pihak yang diaudit",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Potensi konflik kepentingan diungkapkan dan penugasan dimintakan pengalihan kepada auditor yang independen demi kredibilitas hasil pengawasan.",
+      "rationale": "Independensi merupakan prasyarat mutu hasil pengawasan internal. Ketika auditor memiliki hubungan pribadi atau historis dengan pihak yang diaudit, objektivitas penilaian berisiko terganggu meskipun yang bersangkutan merasa mampu bersikap netral. Periode audit dalam penugasan ini meliputi masa kepemimpinan mantan atasan yang bersangkutan, sehingga risiko bias melekat pada pengujian tersebut. UU No. 20 Tahun 2023 tentang ASN menuntut integritas dan akuntabilitas, sehingga langkah yang benar adalah mengungkapkan keadaan tersebut kepada pemberi penugasan dan memintakan pengalihan penugasan untuk menjaga objektivitas, bukan melanjutkan penugasan dengan catatan atau menolak seluruh penugasan.",
+      "optionRationales": {
+        "A": "Pencantuman pada lampiran tidak menghapus risiko bias yang melekat pada hubungan personal tersebut.",
+        "B": "Pengungkapan konflik kepentingan dan permintaan pengalihan penugasan menjaga independensi serta kepercayaan atas hasil audit.",
+        "C": "Penolakan seluruh penugasan tidak proporsional dan mengabaikan mekanisme penyelesaian konflik kepentingan yang tersedia.",
+        "D": "Permintaan informasi kepada pihak yang diaudit dapat mengaburkan batas antara pengawasan dan kepentingan yang diperiksa.",
+        "E": "Keyakinan pribadi tidak menggantikan mekanisme pengamanan independensi yang berlaku."
+      },
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara",
+        "PP No. 60 Tahun 2008 tentang Sistem Pengendalian Intern Pemerintah",
+        "UU No. 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema pengawasan internal APIP/BPK dan tata kelola antikorupsi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "f3037c73dba5b7d2d6aeb01fda31b48be118a657cfc699f9261e4f26bd11511d",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q012",
+    "questionVersion": 1,
+    "displayOrder": 12,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas – Akuntabilitas Pelaporan Keuangan",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah instansi daerah menyusun laporan pengelolaan keuangan yang akan disampaikan kepada lembaga pemeriksa. Seorang ASN menemukan bahwa beberapa data realisasi belanja pada aplikasi pelaporan tidak sinkron dengan dokumen sumber, dan penyelarasan hanya dapat dilakukan melalui rekonsiliasi yang memerlukan waktu tambahan. Pimpinan memintanya melaporkan angka pada aplikasi saja agar penyampaian tidak terlambat. Sikap yang paling mencerminkan integritas dan akuntabilitas pengelolaan keuangan negara adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "melaporkan angka pada aplikasi karena hal itu telah menjadi kebiasaan pada tahun-tahun sebelumnya di unit tersebut",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menunda penyampaian laporan sampai sistem aplikasi diperbarui pada tahun anggaran berikutnya",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menyerahkan penyusunan laporan tersebut kepada penyedia jasa aplikasi agar selisih data menjadi tanggung jawab pihak ketiga pada saat pemeriksaan oleh lembaga pemeriksa",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "melaporkan angka pada dokumen sumber tanpa menyinggung ketidaksinkronan dengan aplikasi agar laporan tampak konsisten",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "melakukan rekonsiliasi dengan dokumen sumber, menyajikan data yang benar beserta penjelasan selisihnya, dan menyampaikan kebutuhan waktu tambahan secara resmi",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Data pelaporan keuangan harus direkonsiliasi dengan dokumen sumber dan selisihnya dijelaskan secara terbuka, bukan ditutupi atau ditunda.",
+      "rationale": "Akuntabilitas pengelolaan keuangan negara mensyaratkan laporan yang andal, lengkap, dan dapat dipertanggungjawabkan. Ketidaksinkronan antara aplikasi pelaporan dan dokumen sumber wajib diselesaikan melalui rekonsiliasi agar laporan mencerminkan keadaan yang sebenarnya. Menyajikan angka yang diketahui keliru, menyembunyikan selisih, atau menunda pelaporan bertentangan dengan asas keterbukaan dan akuntabilitas pada Pasal 2 huruf g dan huruf i UU No. 20 Tahun 2023 tentang ASN serta ketentuan pengelolaan keuangan negara.",
+      "optionRationales": {
+        "A": "Kebiasaan lama tidak menghapus kewajiban menyajikan data yang benar dan dapat dipertanggungjawabkan.",
+        "B": "Penundaan sampai tahun berikutnya melanggar tenggat pelaporan dan menghambat fungsi pemeriksaan.",
+        "C": "Pengalihan tanggung jawab kepada pihak ketiga tidak menghapus kewajiban hukum instansi dan ASN.",
+        "D": "Menyembunyikan selisih data menyesatkan pengguna laporan dan melanggar asas keterbukaan.",
+        "E": "Rekonsiliasi, penyajian data yang benar beserta penjelasan selisih, dan komunikasi resmi adalah wujud akuntabilitas."
+      },
+      "references": [
+        "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara Pasal 2 huruf g dan huruf i",
+        "UU No. 17 Tahun 2003 tentang Keuangan Negara",
+        "UU No. 1 Tahun 2004 tentang Perbendaharaan Negara",
+        "UU No. 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema pengawasan internal APIP/BPK dan tata kelola antikorupsi; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "958bfab40dbd4e51022e703acf0d67e753f950bd454a0d62d9b152a2ce22942e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q013",
+    "questionVersion": 1,
+    "displayOrder": 13,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara – Kesiapsiagaan Bencana",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah kelurahan di kawasan pesisir rawan gempa dan tsunami mengadakan pelatihan jalur evakuasi serta simulasi penyelamatan mandiri. Sebagian warga menolak ikut karena beranggapan bahwa penanganan bencana sepenuhnya menjadi tugas badan penanggulangan bencana dan aparat keamanan. Sebagai ASN yang mendampingi kegiatan tersebut, tindakan yang paling tepat sesuai Pasal 27 ayat (3) UUD NRI Tahun 1945 dan UU No. 3 Tahun 2002 adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "membiarkan warga yang menolak karena keselamatan pribadi merupakan pilihan masing-masing individu",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "mengganti kegiatan pelatihan dengan penyuluhan tertulis yang dibagikan tanpa melibatkan warga secara langsung",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menjelaskan bahwa keikutsertaan warga, termasuk tenaga kesehatan setempat yang diminta melatih pertolongan pertama sesuai profesinya, merupakan pengabdian sesuai profesi dalam pembelaan negara, kemudian memfasilitasi pelatihan secara partisipatif",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "menyerahkan seluruh penyelenggaraan kegiatan kepada badan penanggulangan bencana daerah karena itu tugas pokoknya",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "meminta aparat keamanan mewajibkan kehadiran seluruh warga agar kegiatan berjalan sesuai jadwal yang ditetapkan",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Keikutsertaan warga dalam kesiapsiagaan bencana, termasuk pengabdian tenaga kesehatan sesuai profesinya, merupakan wujud bela negara nirmiliter yang perlu difasilitasi secara partisipatif.",
+      "rationale": "Pasal 27 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. UU No. 3 Tahun 2002 tentang Pertahanan Negara menjelaskan bahwa keikutsertaan tersebut dapat berbentuk keikutsertaan dalam pertahanan nirmiliter, antara lain peran serta dalam mengatasi bencana dan upaya kemanusiaan, serta pengabdian sesuai profesi sebagaimana diatur pada Pasal 9 ayat (2) huruf d. Karena itu tugas ASN adalah menjelaskan dasar tersebut dan memfasilitasi partisipasi warga, bukan membiarkan, memaksa, atau memindahkan seluruh tanggung jawab kepada instansi lain.",
+      "optionRationales": {
+        "A": "Kesiapsiagaan bencana adalah kepentingan bersama, bukan semata urusan keselamatan pribadi.",
+        "B": "Penyuluhan tertulis tanpa praktik tidak membangun keterampilan evakuasi yang dibutuhkan.",
+        "C": "Partisipasi warga, termasuk pengabdian tenaga kesehatan sesuai profesinya, adalah wujud bela negara secara nirmiliter dan dilaksanakan dengan pendekatan partisipatif.",
+        "D": "Peran pemerintah tidak menghapus keikutsertaan warga sebagai hak dan kewajiban dalam pembelaan negara.",
+        "E": "Pemaksaan bertentangan dengan semangat partisipasi dan dapat menimbulkan penolakan yang lebih besar."
+      },
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 27 ayat (3)",
+        "UU No. 3 Tahun 2002 tentang Pertahanan Negara Pasal 9 ayat (2) huruf d",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema perlindungan lingkungan, transisi energi, dan kesiapan wilayah; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "01ce874c69decdf0a38e79edf684a455aca02e26ee2449cb6bebe6c9aef3387d",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q014",
+    "questionVersion": 1,
+    "displayOrder": 14,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara – Konservasi Energi dan Lingkungan",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN menginisiasi gerakan penghematan energi dan air di lingkungan instansinya, seperti mematikan peralatan listrik yang tidak digunakan dan memperbaiki kebocoran instalasi. Sebagian pegawai menganggap hal itu urusan rumah tangga kantor yang tidak berkaitan dengan bela negara karena tidak berhubungan dengan senjata atau pertahanan. Penjelasan yang paling tepat untuk mengatasi anggapan tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "penghematan energi dan air merupakan contoh penerapan nilai cinta tanah air di kantor sekaligus upaya menjaga kelangsungan hidup bangsa",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "kegiatan tersebut hanya relevan pada masa krisis energi nasional sehingga tidak perlu dilakukan sehari-hari di lingkungan kantor",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "kegiatan tersebut penting untuk memperbaiki citra instansi di mata masyarakat sebagai bagian dari pelayanan publik yang ramah lingkungan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "kegiatan tersebut merupakan kewajiban teknis bagian umum sehingga seluruh pegawai lain tidak perlu terlibat di dalamnya",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "kegiatan tersebut semata-mata bertujuan menekan tagihan listrik instansi agar anggaran dapat dialihkan ke kegiatan lain di unit kerja",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Konservasi energi dan sumber daya termasuk bela negara nirmiliter karena menjaga kelangsungan hidup bangsa dan dapat dilakukan oleh setiap warga negara.",
+      "rationale": "Bela negara tidak terbatas pada keikutsertaan dalam pertahanan bersenjata. UU No. 3 Tahun 2002 tentang Pertahanan Negara membuka bentuk keikutsertaan nirmiliter warga negara dalam upaya pembelaan negara. Konservasi energi dan air di lingkungan kerja merupakan contoh penerapan nilai cinta tanah air di kantor sekaligus bagian dari tanggung jawab menjaga sumber daya bersama bagi generasi mendatang, sehingga ASN perlu menjelaskan makna tersebut dan mengajak seluruh pegawai terlibat, bukan mempersempitnya menjadi urusan teknis satu bagian.",
+      "optionRationales": {
+        "A": "Hemat sumber daya sebagai penerapan nilai cinta tanah air di kantor adalah bentuk bela negara nirmiliter yang inklusif.",
+        "B": "Konservasi sumber daya justru harus menjadi kebiasaan harian, bukan tindakan pada saat krisis saja.",
+        "C": "Perbaikan citra bukan inti dari makna bela negara dalam konteks ini.",
+        "D": "Bela negara bersifat partisipatif, tidak dapat dibatasi hanya pada unit kerja tertentu.",
+        "E": "Penghematan anggaran hanya dampak samping; maknanya lebih luas sebagai upaya menjaga ketahanan sumber daya bersama."
+      },
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 27 ayat (3)",
+        "UU No. 3 Tahun 2002 tentang Pertahanan Negara",
+        "UU No. 30 Tahun 2007 tentang Energi"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema perlindungan lingkungan, transisi energi, dan kesiapan wilayah; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "29ad9fcb3ce15edc3f1711665fc3c2bef42f500482c2c2a0cccadaa806dc41a3",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q015",
+    "questionVersion": 1,
+    "displayOrder": 15,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara – Pendayagunaan Sumber Daya Nasional",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Komando kewilayahan meminta pemerintah kabupaten menyiapkan dukungan berupa alat berat, kendaraan, dan tenaga teknis untuk menghadapi situasi darurat yang mengancam pertahanan negara di wilayah tersebut. Pimpinan instansi ragu memenuhinya karena khawatir layanan publik terganggu. Menurut UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional, sikap ASN yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "meminta komando kewilayahan menyampaikan permintaan secara tidak resmi agar tidak menimbulkan kewajiban administratif bagi instansi daerah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menyerahkan seluruh alat berat dan kendaraan tanpa prosedur sehingga sebagian layanan publik terhenti selama masa tanggap darurat",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "memeriksa mandat dan dasar permintaan, mengoordinasikan rencana dukungan dengan pejabat berwenang, serta menjaga layanan dasar masyarakat",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "menunda pemenuhan permintaan sampai situasi darurat benar-benar terjadi dan perintah tertulis diterima dari komando kewilayahan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menolak permintaan karena instansi daerah tidak memiliki kewajiban apa pun dalam bidang pertahanan negara maupun kesiapan wilayah",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Dukungan sumber daya untuk kepentingan pertahanan dipenuhi melalui prosedur resmi dengan penataan agar layanan dasar masyarakat tetap berjalan.",
+      "rationale": "UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara mengatur bahwa sumber daya manusia, sumber daya alam, dan sarana prasarana nasional dapat didayagunakan untuk kepentingan pertahanan negara melalui tahapan perencanaan dan mobilisasi yang formal pada Pasal 63 dan seterusnya. Permintaan koordinasi tidak dengan sendirinya memicu kewajiban menyerahkan sumber daya, sehingga langkah yang tepat adalah memeriksa mandat dan dasar permintaan, mengoordinasikan rencana dukungan melalui prosedur resmi, serta menjaga layanan dasar masyarakat, bukan menolak, menyerahkan tanpa prosedur, atau menunggu situasi darurat benar-benar terjadi.",
+      "optionRationales": {
+        "A": "Permintaan tidak resmi menyulitkan pertanggungjawaban dan berpotensi disalahgunakan.",
+        "B": "Pemenuhan tanpa prosedur dan tanpa perhitungan dapat melumpuhkan layanan publik yang justru melindungi masyarakat.",
+        "C": "Pemeriksaan mandat dan dasar permintaan disertai koordinasi resmi menjaga kesiapan pertahanan sekaligus layanan dasar masyarakat.",
+        "D": "Penundaan sampai situasi terjadi menghilangkan manfaat kesiapan dini yang menjadi tujuan pendayagunaan.",
+        "E": "Sumber daya nasional di daerah dapat didayagunakan untuk pertahanan negara melalui mekanisme yang berlaku."
+      },
+      "references": [
+        "UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara Pasal 63 dan seterusnya",
+        "UUD NRI Tahun 1945 Pasal 30 ayat (1) dan ayat (2)",
+        "UU No. 3 Tahun 2002 tentang Pertahanan Negara"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema perlindungan lingkungan, transisi energi, dan kesiapan wilayah; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "9edeb49b8bde198494126af386df5ecf32447043b5b1ee9007d0dfce14c9f6b6",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q016",
+    "questionVersion": 1,
+    "displayOrder": 16,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara – Pulau Terdepan dan Ketahanan Energi",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah pulau kecil terdepan yang berbatasan langsung dengan negara tetangga hanya memperoleh listrik beberapa jam sehari dari pembangkit berbahan bakar solar yang dipasok dari luar pulau. Akibatnya sebagian warga muda pindah ke kota dan aktivitas ekonomi di pulau itu melemah. Sebagai ASN yang menangani perencanaan pembangunan, langkah yang paling mencerminkan bela negara dan penguatan wilayah negara adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menyerahkan penyelesaian masalah listrik di pulau itu sepenuhnya kepada perusahaan penyedia listrik nasional tanpa keterlibatan pemerintah daerah dalam perencanaan pembangunan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "mempertahankan pola pasokan solar dari luar pulau karena dianggap paling sederhana dan sudah terbukti berjalan selama ini",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "mengusulkan pembangunan pembangkit berbasis energi terbarukan yang memanfaatkan potensi setempat disertai penyimpanan energi agar aktivitas ekonomi pulau terdepan terjaga",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "menghentikan seluruh pembangunan di pulau tersebut sampai tersedia jaringan listrik dari pulau utama bagi seluruh warga",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengusulkan relokasi seluruh warga pulau ke pulau utama agar pembangunan infrastruktur ketenagalistrikan menjadi lebih efisien dan murah",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Keberadaan penduduk dan aktivitas ekonomi di pulau terdepan diperkuat melalui pemanfaatan potensi energi setempat, bukan relokasi atau ketergantungan pasokan luar.",
+      "rationale": "Pulau-pulau kecil terdepan merupakan bagian tak terpisahkan dari wilayah negara yang pembangunannya diarahkan pada kesejahteraan warga dan penguatan aktivitas ekonomi setempat, tanpa menjadikan penghunian sebagai syarat kedaulatan atas wilayah tersebut. Pasokan energi yang tidak andal mendorong perpindahan penduduk dan melemahkan fungsi wilayah terdepan. Bela negara dalam konteks ini diwujudkan melalui perencanaan pembangunan yang memanfaatkan potensi setempat, termasuk energi terbarukan dengan penyimpanan energi, sehingga warga tetap tinggal dan berkegiatan di wilayah perbatasan. UU No. 3 Tahun 2002 tentang Pertahanan Negara menempatkan upaya menjaga keutuhan wilayah dan keselamatan bangsa sebagai tanggung jawab seluruh warga negara dan penyelenggara pemerintahan.",
+      "optionRationales": {
+        "A": "Pemerintah daerah memiliki peran perencanaan dan fasilitasi yang tidak dapat dialihkan sepenuhnya.",
+        "B": "Pola pasokan tunggal dari luar pulau rentan gangguan dan menimbulkan ketergantungan.",
+        "C": "Pemanfaatan potensi energi setempat menjaga penghunian dan aktivitas ekonomi wilayah terdepan sebagai bagian dari penguatan wilayah negara.",
+        "D": "Penghentian pembangunan sampai jaringan tiba menghambat pelayanan dan mempercepat perpindahan penduduk.",
+        "E": "Relokasi warga justru melemahkan keberadaan penduduk di wilayah terdepan negara."
+      },
+      "references": [
+        "UU No. 43 Tahun 2008 tentang Wilayah Negara",
+        "UU No. 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil sebagaimana diubah dengan UU No. 1 Tahun 2014 dan UU No. 6 Tahun 2023",
+        "UU No. 3 Tahun 2002 tentang Pertahanan Negara",
+        "UUD NRI Tahun 1945 Pasal 30 ayat (1) dan ayat (2)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema perlindungan lingkungan, transisi energi, dan kesiapan wilayah; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "ddb0ef166a1bd1725bd2923740894ca434f1e7fb93e8c49394be0d8fe4ea3d92",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q017",
+    "questionVersion": 1,
+    "displayOrder": 17,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara – Mobilisasi dan Kesiapan Infrastruktur",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dalam rapat koordinasi wilayah, seorang ASN menerima informasi bahwa sebagian infrastruktur strategis di daerahnya, seperti jaringan transmisi listrik dan fasilitas telekomunikasi, belum memiliki rencana kontingensi menghadapi gangguan besar. Komando kewilayahan menawarkan pendampingan penyusunan rencana kesiapan, sementara sebagian pejabat menilai hal itu di luar urusan pemerintahan daerah. Menurut UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional, pandangan yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "rencana kontingensi hanya diperlukan jika sudah terjadi konflik bersenjata sehingga penyusunannya dapat ditunda",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "kesiapan infrastruktur strategis merupakan bagian dari kesiapan wilayah menghadapi ancaman, sehingga daerah perlu menyusun rencana kontingensi bersama dengan menerima pendampingan sesuai mekanisme yang berlaku",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "penyusunan rencana kontingensi infrastruktur strategis sepenuhnya menjadi kewenangan pemerintah pusat sehingga daerah cukup menerima hasilnya",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "pendampingan komando kewilayahan sebaiknya ditolak agar tidak menimbulkan tumpang tindih kewenangan dengan pemerintah daerah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "penyusunan rencana kontingensi cukup dilakukan oleh pengelola infrastruktur secara mandiri tanpa koordinasi lintas instansi",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Kesiapan infrastruktur strategis adalah bagian kesiapan wilayah, sehingga rencana kontingensi disusun bersama melalui koordinasi yang sah.",
+      "rationale": "UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara menempatkan kesiapan wilayah, termasuk kesiapan sarana prasarana nasional, sebagai bagian dari upaya pertahanan negara yang dikelola secara terpadu. Infrastruktur strategis seperti jaringan transmisi listrik dan telekomunikasi merupakan daya dukung vital, sehingga pemerintah daerah perlu menyusun rencana kontingensi bersama pemangku kepentingan. Pendampingan komando kewilayahan adalah usulan koordinasi yang dapat diterima sesuai kewenangan masing-masing, bukan pola yang diwajibkan secara seragam oleh undang-undang.",
+      "optionRationales": {
+        "A": "Kesiapan harus disusun sebelum ancaman terjadi agar respons cepat dan terarah.",
+        "B": "Penyusunan rencana kontingensi bersama merupakan wujud kesiapan wilayah dan pemanfaatan sumber daya nasional secara terkoordinasi.",
+        "C": "Kesiapan wilayah merupakan tanggung jawab bersama yang menuntut keterlibatan daerah, bukan penerimaan pasif.",
+        "D": "Penolakan pendampingan menghilangkan manfaat koordinasi dan menyisakan celah kesiapan.",
+        "E": "Pengelolaan mandiri tanpa koordinasi menghambat integrasi kesiapan lintas sektor."
+      },
+      "references": [
+        "UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara",
+        "UU No. 3 Tahun 2002 tentang Pertahanan Negara",
+        "UUD NRI Tahun 1945 Pasal 30 ayat (2)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema perlindungan lingkungan, transisi energi, dan kesiapan wilayah; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "1d049bbed486e5674500989cf396df10d41771b96f0e68f99edeb05ee3695d12",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q018",
+    "questionVersion": 1,
+    "displayOrder": 18,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara – Perlindungan Lingkungan dari Ancaman Luar",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Petugas di pelabuhan sebuah daerah mendapati sejumlah kontainer berisi limbah bahan berbahaya dan beracun yang diimpor dengan dokumen tidak lengkap. Perusahaan pengirim menyatakan limbah tersebut dapat dimanfaatkan sebagai bahan baku industri dan menawarkan bagi hasil kepada daerah. Sebagai ASN yang membidangi lingkungan hidup dan pengelolaan pelabuhan, tindakan yang paling mencerminkan bela negara dalam menjaga wilayah dan keselamatan warga adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "mengizinkan penimbunan sementara di gudang pelabuhan sambil menunggu kelengkapan dokumen impor dari perusahaan pengirim",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menyerahkan persoalan tersebut kepada pemerintah negara pengirim karena tanggung jawab pengelolaan limbah berada pada pihak pengekspor",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "meminta perusahaan memanfaatkan limbah sebagai bahan bakar pembangkit listrik daerah agar memberi nilai tambah ekonomi bagi daerah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menerima limbah tersebut dengan syarat perusahaan menyediakan teknologi pengolahan dan menanggung seluruh biaya pemantauan lingkungan selama masa pemanfaatan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menolak pemasukan limbah bahan berbahaya dan beracun tersebut, mengamankan bukti sesuai kewenangan, serta berkoordinasi dengan instansi berwenang",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Pemasukan limbah bahan berbahaya dan beracun ke wilayah Indonesia dilarang sehingga harus ditolak dan ditangani melalui koordinasi instansi berwenang.",
+      "rationale": "Perlindungan wilayah negara mencakup menjaga keselamatan penduduk dari masuknya limbah bahan berbahaya dan beracun. UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup Pasal 69 ayat (1) huruf d melarang pemasukan limbah bahan berbahaya dan beracun ke wilayah Negara Kesatuan Republik Indonesia. Bela negara diwujudkan melalui penolakan yang tegas, pengamanan bukti dan lokasi penyimpanan sesuai kewenangan, serta koordinasi dengan instansi berwenang untuk penanganan lebih lanjut, bukan melalui penerimaan dengan syarat, penimbunan sementara, atau pengalihan tanggung jawab kepada pihak lain.",
+      "optionRationales": {
+        "A": "Penimbunan tanpa dasar hukum memperpanjang keberadaan limbah berbahaya di wilayah Indonesia.",
+        "B": "Pengalihan tanggung jawab kepada negara pengirim mengabaikan kewenangan Indonesia menjaga wilayahnya sendiri.",
+        "C": "Pemanfaatan limbah tanpa pengolahan yang memenuhi syarat berisiko mencemari lingkungan dan membahayakan warga.",
+        "D": "Syarat teknis tidak menghapus larangan pemasukan limbah bahan berbahaya dan beracun dan risiko pencemaran tetap tinggi bagi warga.",
+        "E": "Penolakan pemasukan disertai pengamanan bukti dan koordinasi penanganan adalah langkah yang sah dan melindungi wilayah negara."
+      },
+      "references": [
+        "UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup Pasal 69 ayat (1) huruf d",
+        "PP No. 22 Tahun 2021 tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup",
+        "UU No. 3 Tahun 2002 tentang Pertahanan Negara",
+        "UUD NRI Tahun 1945 Pasal 30 ayat (1) dan Pasal 27 ayat (3)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema perlindungan lingkungan, transisi energi, dan kesiapan wilayah; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "16477624ecc4d2d49aa7036b51ed44cdeeb3888cbc1cc306486f7a02ca46eda2",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q019",
+    "questionVersion": 1,
+    "displayOrder": 19,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus – Hak Konstitusional atas Lingkungan",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang warga mengadu kepada ASN di bagian hukum pemerintah daerah bahwa keputusan perizinan berusaha sebuah proyek industri di dekat permukimannya diterbitkan tanpa persetujuan lingkungan dan kajian dampak yang memadai sehingga udara dan air di wilayahnya tercemar. Warga tersebut menanyakan cara menuntut haknya secara konstitusional. Jawaban yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "warga harus menunggu inisiatif Dewan Perwakilan Rakyat Daerah karena hanya lembaga itu yang dapat menindaklanjuti pengaduan lingkungan hidup warga",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "warga hanya dapat menyampaikan keberatan melalui petisi kepada Mahkamah Konstitusi agar izin tersebut dibatalkan oleh negara",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "warga tidak dapat menuntut apa pun karena izin telah diterbitkan oleh pejabat yang berwenang dan bersifat final bagi semua pihak",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "warga cukup melaporkan persoalan tersebut kepada Komisi Yudisial karena lembaga itu mengawasi pelaksanaan putusan pengadilan lingkungan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "warga dapat menempuh upaya administratif yang tersedia, kemudian menggugat keputusan tersebut ke pengadilan tata usaha negara jika masih dirugikan",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Hak atas lingkungan hidup yang baik dan sehat adalah hak konstitusional yang dapat diperjuangkan melalui upaya administratif dan gugatan ke pengadilan tata usaha negara.",
+      "rationale": "Pasal 28H ayat (1) UUD NRI Tahun 1945 menjamin setiap orang berhak hidup sejahtera lahir dan batin, bertempat tinggal, dan mendapatkan lingkungan hidup yang baik dan sehat. Warga yang dirugikan oleh keputusan perizinan berusaha yang cacat proses lingkungannya dapat menempuh upaya administratif yang tersedia, kemudian menggugat keputusan tersebut ke pengadilan tata usaha negara jika masih dirugikan dan memenuhi syarat, serta berhak mengajukan pengaduan kepada instansi lingkungan hidup. Mahkamah Konstitusi, Komisi Yudisial, dan Dewan Perwakilan Rakyat Daerah memiliki kewenangan yang berbeda dan tidak menggantikan jalur penyelesaian sengketa tersebut.",
+      "optionRationales": {
+        "A": "Dewan Perwakilan Rakyat Daerah bukan lembaga penyelesaian sengketa izin lingkungan bagi warga.",
+        "B": "Mahkamah Konstitusi menguji undang-undang terhadap UUD, bukan membatalkan izin lingkungan yang bersifat individual.",
+        "C": "Izin yang bertentangan dengan ketentuan dapat digugat; sifat final tidak menghapus hak warga menguji keabsahannya.",
+        "D": "Komisi Yudisial mengawasi perilaku hakim, bukan menyelesaikan sengketa izin lingkungan.",
+        "E": "Hak atas lingkungan hidup yang baik dan sehat dilindungi konstitusi dan dapat diperjuangkan melalui upaya administratif serta gugatan ke pengadilan tata usaha negara."
+      },
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 28H ayat (1)",
+        "UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup sebagaimana diubah dengan UU No. 6 Tahun 2023",
+        "Peraturan Mahkamah Agung No. 6 Tahun 2018 tentang Pedoman Penyelesaian Sengketa Administrasi Pemerintahan Setelah Menempuh Upaya Administratif",
+        "UU No. 51 Tahun 2009 tentang Perubahan Kedua atas UU No. 5 Tahun 1986 tentang Peradilan Tata Usaha Negara"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema hak konstitusional warga dan mekanisme lembaga negara; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "523615904ee26f261be816df76ad02f84fa221533da451b0d60aa3a47344bfbf",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q020",
+    "questionVersion": 1,
+    "displayOrder": 20,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus – Bhinneka Tunggal Ika dan Kebebasan Beragama",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sekelompok warga minoritas di sebuah kabupaten mengajukan permohonan bantuan fasilitasi pendirian rumah ibadah karena daftar pengguna telah disahkan dan memenuhi syarat, tetapi dukungan warga setempat belum mencukupi. Sejumlah warga mayoritas menolak dengan alasan pendirian rumah ibadah tersebut dapat mengganggu ketenteraman lingkungan. Sebagai ASN di bagian kesatuan bangsa, tindakan yang paling mencerminkan nilai Bhinneka Tunggal Ika adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menunda permohonan tanpa batas waktu sampai tidak ada lagi keberatan dari warga sekitar",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "memfasilitasi pendirian rumah ibadah tanpa memperhatikan persyaratan administratif agar kelompok minoritas tidak merasa didiskriminasi",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menyerahkan sepenuhnya penyelesaian keberatan kepada kelompok warga yang berselisih tanpa fasilitasi pemerintah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "memproses permohonan sesuai persyaratan peraturan, memfasilitasi dialog antarkelompok warga, dan menyiapkan fasilitasi penyediaan lokasi oleh pemerintah daerah sesuai peraturan bersama menteri, tanpa mengurangi jaminan hak beribadah",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "menolak permohonan tersebut demi menjaga ketenteraman warga mayoritas di lingkungan itu",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Permohonan rumah ibadah diproses sesuai persyaratan dengan fasilitasi dialog dan fasilitasi lokasi oleh pemerintah daerah, guna menjamin kebebasan beragama tanpa diskriminasi dalam semangat Bhinneka Tunggal Ika.",
+      "rationale": "Pasal 29 ayat (2) dan Pasal 28E ayat (1) UUD NRI Tahun 1945 menjamin kemerdekaan setiap penduduk untuk memeluk agamanya dan beribadat menurut agamanya. Bhinneka Tunggal Ika menuntut negara hadir menjembatani perbedaan tanpa mengorbankan hak kelompok mana pun. Karena itu permohonan rumah ibadah yang daftar penggunanya telah disahkan dan memenuhi syarat diproses sesuai ketentuan sambil memfasilitasi dialog antarkelompok warga, termasuk fasilitasi penyediaan lokasi oleh pemerintah daerah sebagaimana diatur Pasal 14 ayat (2)–(3) Peraturan Bersama Menteri Agama dan Menteri Dalam Negeri No. 9 dan No. 8 Tahun 2006, sehingga ketenteraman lingkungan dan hak beribadah dapat berjalan bersama.",
+      "optionRationales": {
+        "A": "Penundaan tanpa batas waktu merupakan bentuk pengabaian hak yang tidak dibenarkan.",
+        "B": "Pengabaian persyaratan administratif justru menimbulkan persoalan hukum baru dan melemahkan kepastian.",
+        "C": "Pemerintah wajib hadir memfasilitasi penyelesaian keberatan, bukan membiarkan kelompok warga menyelesaikannya sendiri.",
+        "D": "Pemrosesan sesuai persyaratan disertai fasilitasi dialog dan penyediaan lokasi menjamin kebebasan beragama tanpa diskriminasi dan tetap menjaga kerukunan.",
+        "E": "Penolakan demi ketenteraman sepihak mengabaikan jaminan konstitusional atas kebebasan beragama."
+      },
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 28E ayat (1) dan Pasal 29 ayat (2)",
+        "Peraturan Bersama Menteri Agama dan Menteri Dalam Negeri No. 9 dan No. 8 Tahun 2006 Pasal 14 ayat (2)–(3)",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema hak konstitusional warga dan mekanisme lembaga negara; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "ee25322b84dd2ebaf0ec58f53124786de51d0de247efd2834b00416b1dd54cc9",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q021",
+    "questionVersion": 1,
+    "displayOrder": 21,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus – Mekanisme Lembaga Negara (Komisi Yudisial)",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang warga melapor kepada ASN di bagian hukum pemerintah daerah bahwa seorang hakim yang memutus perkara sengketa aset daerah ternyata memiliki hubungan keluarga dengan pihak yang berperkara. Warga tersebut meminta pemerintah daerah menindak hakim itu. Menurut sistem ketatanegaraan berdasarkan UUD NRI Tahun 1945 pasca-amandemen, tanggapan yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menindak hakim tersebut melalui keputusan pemerintah daerah karena perkara menyangkut aset milik daerah yang sedang disengketakan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menyarankan warga mengajukan permohonan uji materiel ke Mahkamah Agung agar putusan hakim tersebut dibatalkan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menyampaikan laporan tersebut kepada Mahkamah Konstitusi karena lembaga itu mengawasi seluruh putusan pengadilan di seluruh Indonesia",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "mengarahkan warga menyampaikan laporan kepada Komisi Yudisial karena lembaga itu berwenang menerima laporan masyarakat mengenai perilaku hakim",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "menyampaikan laporan tersebut kepada Dewan Perwakilan Rakyat Daerah agar dibentuk panitia khusus yang mengusulkan pemberhentian hakim yang bersangkutan",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Laporan masyarakat mengenai perilaku hakim disampaikan kepada Komisi Yudisial, yang berwenang mengusulkan penjatuhan sanksi kepada Mahkamah Agung.",
+      "rationale": "Pasal 24B UUD NRI Tahun 1945 menempatkan Komisi Yudisial sebagai lembaga yang berwenang mengusulkan pengangkatan hakim agung serta menjaga dan menegakkan kehormatan, keluhuran martabat, dan perilaku hakim. UU No. 18 Tahun 2011 tentang Komisi Yudisial Pasal 20 dan Pasal 22D memberi kewenangan menerima laporan masyarakat mengenai perilaku hakim pengadilan negeri, memverifikasinya, dan mengusulkan penjatuhan sanksi kepada Mahkamah Agung. Pemerintah daerah, Dewan Perwakilan Rakyat Daerah, maupun Mahkamah Konstitusi tidak memiliki kewenangan menindak hakim dalam perkara tersebut.",
+      "optionRationales": {
+        "A": "Pemerintah daerah tidak memiliki kewenangan menindak hakim.",
+        "B": "Uji materiel oleh Mahkamah Agung menguji peraturan di bawah undang-undang, bukan membatalkan putusan hakim atas dasar hubungan keluarga.",
+        "C": "Mahkamah Konstitusi menguji undang-undang terhadap UUD dan menyelesaikan sengketa kewenangan tertentu, bukan mengawasi perilaku hakim.",
+        "D": "Komisi Yudisial berwenang menerima laporan masyarakat tentang perilaku hakim dan mengusulkan sanksi kepada Mahkamah Agung.",
+        "E": "Dewan Perwakilan Rakyat Daerah tidak berwenang memberhentikan hakim."
+      },
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 24B",
+        "UU No. 18 Tahun 2011 tentang Perubahan atas UU No. 22 Tahun 2004 tentang Komisi Yudisial Pasal 20 dan Pasal 22D",
+        "UU No. 48 Tahun 2009 tentang Kekuasaan Kehakiman"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema hak konstitusional warga dan mekanisme lembaga negara; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "8eb433019e47ed21e125242add60f8dd547d434d195e24313282368db6229e7d",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q022",
+    "questionVersion": 1,
+    "displayOrder": 22,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus – Mekanisme Lembaga Negara (DPD)",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dalam pembahasan sebuah RUU yang berkaitan dengan pengelolaan wilayah pesisir dan otonomi daerah, DPD menyampaikan usulan serta pandangan tertulis. Seorang ASN diminta menjelaskan kedudukan usulan tersebut dalam proses pembentukan undang-undang. Penjelasan yang paling tepat menurut UUD NRI Tahun 1945 adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "DPD dapat mengajukan RUU dan ikut membahas RUU yang berkaitan dengan otonomi daerah serta hubungan pusat dan daerah sesuai mekanisme undang-undang",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "DPD berwenang memutuskan sendiri RUU yang berkaitan dengan daerah tanpa keterlibatan DPR dalam pengambilan keputusan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "usulan DPD hanya bersifat imbauan sehingga tidak memiliki kedudukan apa pun dalam pembahasan RUU tersebut bersama Dewan Perwakilan Rakyat dan Presiden",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "DPD hanya berwenang mengawasi pelaksanaan undang-undang dan tidak dapat mengajukan atau ikut membahas rancangan undang-undang",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "usulan DPD harus disampaikan melalui Presiden karena lembaga itu termasuk kekuasaan eksekutif dalam sistem ketatanegaraan",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Dewan Perwakilan Daerah berwenang mengajukan dan ikut membahas rancangan undang-undang yang berkaitan dengan otonomi daerah serta hubungan pusat dan daerah.",
+      "rationale": "Pasal 22D ayat (1) dan ayat (2) UUD NRI Tahun 1945 menegaskan bahwa Dewan Perwakilan Daerah dapat mengajukan kepada Dewan Perwakilan Rakyat rancangan undang-undang yang berkaitan dengan otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran serta penggabungan daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta perimbangan keuangan pusat dan daerah, dan ikut membahas rancangan undang-undang tersebut dengan tata cara yang diatur undang-undang. Persetujuan bersama atas rancangan undang-undang berada pada Dewan Perwakilan Rakyat dan Presiden, sedangkan pertimbangan Dewan Perwakilan Daerah atas pemilihan anggota Badan Pemeriksa Keuangan didasarkan pada Pasal 23F ayat (1).",
+      "optionRationales": {
+        "A": "Pasal 22D UUD NRI Tahun 1945 memberi kewenangan mengajukan dan ikut membahas RUU bidang tertentu sesuai mekanisme undang-undang.",
+        "B": "DPD tidak memiliki kewenangan memutuskan sendiri; keputusan berada pada DPR bersama Presiden.",
+        "C": "Usulan Dewan Perwakilan Daerah memiliki kedudukan konstitusional dalam pembahasan RUU bidang tertentu, bukan sekadar imbauan.",
+        "D": "Kewenangan DPD tidak terbatas pada pengawasan, tetapi juga pengajuan dan pembahasan RUU bidang tertentu.",
+        "E": "DPD adalah lembaga legislatif, bukan pemegang kekuasaan eksekutif."
+      },
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 22D ayat (1) dan ayat (2) serta Pasal 23F ayat (1)",
+        "UU No. 17 Tahun 2014 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah",
+        "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022 tentang Pembentukan Peraturan Perundang-Undangan"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema hak konstitusional warga dan mekanisme lembaga negara; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "00c08c718b34a17931a1f2c5384e72cf4cedb1cd767a7024f45f61b44d1c289e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q023",
+    "questionVersion": 1,
+    "displayOrder": 23,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus – Asas Materi Muatan Peraturan Daerah",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah kabupaten menyusun rancangan peraturan daerah tentang pelestarian bahasa daerah. Salah satu pasalnya mewajibkan seluruh dokumen resmi pemerintahan daerah ditulis dalam bahasa daerah dan menyatakan dokumen berbahasa Indonesia tidak sah jika tidak disertai terjemahan bahasa daerah. Beberapa pihak berpendapat ketentuan itu sah karena bahasa daerah merupakan kekayaan budaya bangsa yang harus dilindungi. Kajian yang paling tepat menurut UUD NRI Tahun 1945 dan asas materi muatan peraturan perundang-undangan adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "bahasa Indonesia wajib digunakan dalam dokumen resmi negara, sedangkan terjemahan bahasa daerah dapat disediakan sebagai pendamping tanpa membatalkan keabsahannya",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "pasal tersebut sah karena otonomi daerah memberi kewenangan penuh kepada pemerintah kabupaten untuk mengatur sendiri bahasa pengantar pemerintahan di seluruh wilayah administrasinya",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "pasal tersebut sah karena pengaturan bahasa daerah termasuk materi muatan yang dapat diatur dalam peraturan daerah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "pasal tersebut sah karena pelestarian bahasa daerah merupakan bagian dari semangat Bhinneka Tunggal Ika yang harus diutamakan",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "pasal tersebut tidak bermasalah sepanjang diterapkan hanya pada dokumen internal dan tidak dipublikasikan kepada masyarakat luas",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Kewajiban berbahasa daerah dalam dokumen resmi tidak boleh menghapus keabsahan dokumen berbahasa Indonesia, karena bahasa Indonesia berkedudukan sebagai bahasa negara.",
+      "rationale": "Pasal 36 UUD NRI Tahun 1945 menetapkan bahasa Indonesia sebagai bahasa negara, dan UU No. 24 Tahun 2009 Pasal 27 mengatur bahwa bahasa Indonesia wajib digunakan dalam dokumen resmi negara dan pemerintahan. Pelestarian bahasa daerah tetap penting sebagai kekayaan budaya, tetapi tidak dapat diwujudkan dengan menyatakan dokumen berbahasa Indonesia tidak sah. Pasal 6 ayat (1) huruf e UU No. 12 Tahun 2011 sebagaimana diubah dengan UU No. 13 Tahun 2022 menuntut materi muatan peraturan daerah selaras dengan asas kenusantaraan dan tidak bertentangan dengan peraturan yang lebih tinggi, sehingga pasal tersebut perlu dirumuskan ulang dengan tetap menyediakan terjemahan bahasa daerah sebagai pendamping.",
+      "optionRationales": {
+        "A": "Bahasa Indonesia wajib dipakai dalam dokumen resmi negara, sementara terjemahan bahasa daerah tetap dapat disediakan sebagai pendamping.",
+        "B": "Otonomi daerah tidak memberi kewenangan mengesampingkan kedudukan bahasa Indonesia sebagai bahasa negara.",
+        "C": "Kewenangan membentuk peraturan daerah tidak menghapus pertentangan pasal tersebut dengan kedudukan bahasa Indonesia sebagai bahasa negara.",
+        "D": "Pelestarian bahasa daerah tidak dapat dijadikan dasar menghapus keabsahan dokumen berbahasa Indonesia.",
+        "E": "Ruang lingkup internal tidak menghapus pertentangan norma dengan kedudukan bahasa negara."
+      },
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 36",
+        "UU No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan Pasal 27",
+        "Penjelasan Pasal 6 ayat (1) huruf e UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-Undangan sebagaimana diubah dengan UU No. 13 Tahun 2022"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema hak konstitusional warga dan mekanisme lembaga negara; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "6e8085ac088ade422722261e70e7898d870796f5c7087072c1ebce1b3c526371",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q024",
+    "questionVersion": 1,
+    "displayOrder": 24,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus – Keutuhan NKRI",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN di kabupaten perbatasan menemukan selebaran yang menyerukan pemisahan wilayah dari Negara Kesatuan Republik Indonesia dengan alasan ketimpangan pembangunan. Sebagian warga yang membaca selebaran itu mulai memperdebatkan gagasan tersebut di ruang publik. Tindakan yang paling mencerminkan pengamalan nilai NKRI dan Pancasila adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menghapus seluruh selebaran dan melarang warga membahas persoalan pembangunan di wilayah tersebut",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menegaskan bahwa bentuk Negara Kesatuan Republik Indonesia tidak dapat diubah, memfasilitasi penyaluran aspirasi pembangunan melalui mekanisme resmi, dan mengoordinasikan pelaporan potensi gangguan keamanan",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "membiarkan perdebatan berlangsung agar aspirasi warga tersalurkan secara bebas tanpa keterlibatan pemerintah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menyerahkan seluruh penanganan kepada aparat keamanan tanpa upaya penjelasan kepada warga mengenai kedudukan NKRI",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mendukung tuntutan pemisahan sebagai bentuk penyaluran kekecewaan atas ketimpangan pembangunan yang nyata terjadi",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Keutuhan NKRI ditegaskan, sementara aspirasi ketimpangan pembangunan disalurkan melalui mekanisme resmi agar akar persoalan tertangani.",
+      "rationale": "Pasal 1 ayat (1) UUD NRI Tahun 1945 menetapkan Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik, dan Pasal 37 ayat (5) menegaskan bahwa bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan. Pancasila serta semangat Bhinneka Tunggal Ika memperkuat komitmen tersebut. Karena itu ASN wajib menegaskan keutuhan negara, sekaligus menyalurkan aspirasi ketimpangan pembangunan melalui forum musyawarah perencanaan pembangunan dan Dewan Perwakilan Rakyat Daerah, serta melaporkan potensi gangguan keamanan kepada instansi berwenang. Pelaporan tertuju pada indikasi konkret berupa seruan pemisahan wilayah, bukan pada kritik pembangunan yang sah dan tetap dilindungi kebebasan berpendapat.",
+      "optionRationales": {
+        "A": "Pelarangan pembahasan pembangunan menutup penyaluran aspirasi yang sah dan tidak menyelesaikan akar persoalan.",
+        "B": "Penegasan keutuhan NKRI disertai fasilitasi aspirasi melalui jalur resmi menjawab akar masalah tanpa mengabaikan keamanan.",
+        "C": "Pembiaran terhadap seruan pemisahan mengabaikan kewajiban menjaga keutuhan negara.",
+        "D": "Penanganan keamanan tetap perlu disertai penjelasan dan pendekatan persuasif kepada warga.",
+        "E": "Dukungan terhadap pemisahan bertentangan dengan kesepakatan bangsa dan ketentuan konstitusi."
+      },
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 1 ayat (1) dan Pasal 37 ayat (5)",
+        "UU No. 43 Tahun 2008 tentang Wilayah Negara",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema hak konstitusional warga dan mekanisme lembaga negara; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "91914fb0afda69ca64b73c20c9187b0aef1d011782d4c5d937d2e1e6d0e67c4d",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q025",
+    "questionVersion": 1,
+    "displayOrder": 25,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia – Penulisan Bilangan, Mata Uang, dan Persen",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang penyunting naskah memeriksa penulisan bilangan, lambang mata uang, dan lambang persen pada draf laporan hasil pemeriksaan. Penulisan yang paling tepat sesuai EYD Edisi V adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Realisasi belanja modal mencapai Rp 1.250.000.000 atau 87,5 % dari pagu anggaran belanja daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Realisasi belanja modal mencapai Rp. 1.250.000.000,00 atau 87,5 persen dari pagu anggaran belanja daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Realisasi belanja modal mencapai Rp1,250,000,000.00 atau 87,5 persen dari pagu anggaran belanja daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Realisasi belanja modal mencapai Rp1.250.000.000,- atau 87,5 persen dari pagu anggaran belanja daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Realisasi belanja modal mencapai Rp1.250.000.000,00 atau 87,5% dari pagu anggaran belanja daerah.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "EYD Edisi V mengatur penulisan Rp tanpa titik dan tanpa spasi, pemisah ribuan berupa titik, desimal berupa koma, serta lambang persen yang ditulis rapat pada angka.",
+      "rationale": "EYD Edisi V mengatur bahwa lambang mata uang rupiah ditulis Rp tanpa tanda titik dan langsung diikuti angka tanpa spasi, misalnya Rp1.250.000.000,00. Bilangan ribuan dipisahkan dengan tanda titik dan bagian desimal ditulis setelah tanda koma. Lambang persen ditulis rapat mengikuti angka tanpa spasi, misalnya 87,5%. Penulisan Rp. atau Rp dengan spasi, pemakaian tanda (,-), serta spasi sebelum lambang persen merupakan bentuk yang tidak sesuai kaidah.",
+      "optionRationales": {
+        "A": "Terdapat spasi antara Rp dan angka serta spasi sebelum lambang persen, padahal keduanya ditulis rapat.",
+        "B": "Lambang rupiah ditulis Rp tanpa tanda titik dan diikuti angka tanpa spasi, sehingga penulisan Rp. tidak tepat.",
+        "C": "Pemisah ribuan dan tanda desimal tertukar; kaidah Indonesia memakai titik untuk ribuan dan koma untuk desimal.",
+        "D": "Penulisan bilangan diakhiri tanda koma dan tanda hubung (,-) tidak dikenal dalam kaidah penulisan angka.",
+        "E": "Lambang Rp ditulis tanpa titik dan tanpa spasi, ribuan dipisah titik, desimal memakai koma, dan lambang persen ditulis rapat pada angka."
+      },
+      "references": [
+        "EYD Edisi V, kaidah penulisan angka dan bilangan serta lambang mata uang",
+        "EYD Edisi V, kaidah penulisan lambang persen dan tanda desimal",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema EYD Edisi V pada laporan audit dan kajian kebijakan; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "b65af1b13a93de8796823da0d2796d63305da311a4fee95d6e7613f7d2b77405",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q026",
+    "questionVersion": 1,
+    "displayOrder": 26,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia – Kalimat Efektif",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang analis menyusun ringkasan eksekutif kajian kebijakan pengendalian pencemaran udara perkotaan. Kalimat yang paling efektif dan sesuai kaidah bahasa Indonesia untuk digunakan dalam ringkasan tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Kualitas udara di kawasan perkotaan perlu diperbaiki, hal ini disebabkan karena pengujian emisi kendaraan bermotor masih belum diperketat.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Dalam rangka untuk memperbaiki kualitas udara, maka perlu dilakukan pengetatan pengujian emisi kendaraan bermotor oleh pemerintah daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Perlu adanya suatu tindakan pengetatan terhadap pengujian emisi kendaraan bermotor yang mana bertujuan untuk memperbaiki kualitas udara.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Pemerintah daerah perlu memperketat pengujian emisi kendaraan bermotor agar kualitas udara di kawasan perkotaan membaik.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Pengujian emisi kendaraan bermotor diperketat oleh pemerintah daerah supaya kualitas udara yang ada di perkotaan menjadi lebih membaik.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Kalimat efektif memiliki subjek dan predikat yang jelas, tidak memuat kata mubazir, serta menggunakan penghubung secara tepat.",
+      "rationale": "Kalimat efektif menuntut kejelasan unsur subjek dan predikat, kesejajaran bentuk, serta penghindaran kata mubazir seperti perlu adanya suatu, dalam rangka untuk, yang ada, dan bentuk bertingkat lebih membaik. Pemakaian yang mana juga menyimpang dari kaidah karena menimbulkan pemborosan makna. Kalimat yang paling layak dipakai dalam ringkasan eksekutif kajian kebijakan adalah kalimat yang memiliki subjek dan predikat jelas, tanpa kata mubazir, serta hubungan sebab-tujuan yang lugas.",
+      "optionRationales": {
+        "A": "Dua klausa mandiri digabung hanya dengan tanda koma, dan bentuk disebabkan karena menumpuk penanda sebab.",
+        "B": "Frasa dalam rangka untuk dan maka merupakan bentuk yang berlebihan dalam satu kalimat.",
+        "C": "Terdapat kata mubazir (perlu adanya suatu) dan pemakaian yang mana yang tidak diperlukan.",
+        "D": "Kalimat memiliki subjek dan predikat yang jelas, tanpa kata mubazir, serta hubungan sebab-tujuan yang lugas.",
+        "E": "Frasa yang ada dan bentuk lebih membaik merupakan pemborosan makna yang tidak sesuai kaidah."
+      },
+      "references": [
+        "Kaidah kalimat efektif dalam penulisan laporan pemerintahan",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema EYD Edisi V pada laporan audit dan kajian kebijakan; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "7e15b1fd87c327d5732761283ec303dc3013a17664460308a1e8689d6fe9bd56",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q027",
+    "questionVersion": 1,
+    "displayOrder": 27,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia – Penalaran Paragraf",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Cermati paragraf rumpang dalam kajian kebijakan energi berikut! \"Pemerintah daerah menargetkan peningkatan bauran energi terbarukan dalam lima tahun. Namun, kapasitas jaringan listrik setempat belum dirancang untuk menampung pasokan dari pembangkit yang bersifat intermiten seperti surya dan angin. Tanpa penyesuaian jaringan dan penyediaan penyimpanan energi, penambahan kapasitas pembangkit terbarukan berpotensi tidak terserap secara optimal. ( ... )\" Kalimat yang paling tepat untuk melengkapi paragraf tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Oleh karena itu, pengembangan energi terbarukan perlu disertai penguatan jaringan dan pembangunan penyimpanan energi.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Namun, jumlah pelanggan listrik di daerah tersebut terus bertambah setiap tahun.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Akibatnya, seluruh pembangkit berbasis bahan bakar fosil harus dihentikan pada tahun yang sama.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Selain itu, harga listrik di daerah tersebut sebaiknya dinaikkan agar konsumsi masyarakat berkurang.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Dengan demikian, pembangkit berbasis energi terbarukan sebaiknya tidak dibangun di daerah tersebut.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Kalimat pelengkap paragraf harus merupakan simpulan yang berpijak pada uraian sebelumnya, yaitu kebutuhan penguatan jaringan dan penyimpanan energi.",
+      "rationale": "Paragraf tersebut menguraikan satu persoalan pokok, yakni kesiapan jaringan dan penyimpanan energi yang belum memadai untuk menampung pasokan pembangkit intermiten. Kalimat pelengkap yang tepat harus menyimpulkan implikasi persoalan itu, yaitu pengembangan energi terbarukan perlu disertai penguatan jaringan dan pembangunan penyimpanan energi. Pilihan lain menyimpang dari pokok persoalan karena bertentangan dengan target kebijakan, tidak berkaitan, hanya menambah fakta baru, atau menyimpulkan hal yang berlebihan.",
+      "optionRationales": {
+        "A": "Simpulan ini merupakan implikasi langsung dari permasalahan jaringan dan penyimpanan yang diuraikan sebelumnya.",
+        "B": "Kalimat ini hanya menambah fakta baru dan tidak menyimpulkan permasalahan yang diuraikan.",
+        "C": "Simpulan ini berlebihan dan tidak didukung oleh uraian pada kalimat-kalimat sebelumnya.",
+        "D": "Kenaikan harga listrik tidak berkaitan dengan persoalan kapasitas jaringan dan penyimpanan energi.",
+        "E": "Simpulan ini bertentangan dengan target peningkatan bauran energi terbarukan yang dinyatakan pada kalimat pertama."
+      },
+      "references": [
+        "Kaidah pengembangan paragraf yang padu dan berkesinambungan",
+        "UU No. 30 Tahun 2007 tentang Energi sebagai rujukan substansi kajian"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema EYD Edisi V pada laporan audit dan kajian kebijakan; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "78b557cf5116339cf5ff480f1673dcdebfddeaf1945c6bc1f8a565890a947368",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q028",
+    "questionVersion": 1,
+    "displayOrder": 28,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia – Pemakaian Huruf Kapital",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang penyunting memeriksa pemakaian huruf kapital pada draf laporan hasil audit dan kajian kebijakan. Penulisan yang paling tepat sesuai EYD Edisi V adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Rapat dihadiri oleh gubernur Sulawesi Utara beserta para kepala dinas.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Gubernur sulawesi utara membuka rapat koordinasi pengelolaan wilayah pesisir.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Ketua Badan Pemeriksa Keuangan menyampaikan ikhtisar hasil pemeriksaan semester kepada Dewan Perwakilan Rakyat.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "Kajian tersebut merujuk pada undang-undang Nomor 32 Tahun 2009 tentang perlindungan dan pengelolaan lingkungan hidup.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Laporan hasil audit disampaikan kepada badan pemeriksa keuangan pada akhir semester.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Huruf kapital dipakai pada huruf pertama setiap unsur nama lembaga, nama geografi, nama jabatan yang merujuk instansi tertentu, dan unsur nama peraturan perundang-undangan.",
+      "rationale": "EYD Edisi V mengatur bahwa huruf kapital dipakai pada huruf pertama unsur nama lembaga, badan, organisasi, dan nama geografi. Nama jabatan dan pangkat juga ditulis dengan huruf kapital apabila diikuti nama orang, dipakai sebagai pengganti nama orang tertentu, atau merujuk pada nama instansi. Pada nama peraturan perundang-undangan, huruf kapital dipakai pada huruf pertama setiap unsur, kecuali kata tugas yang tidak berada pada posisi awal. Pilihan yang menerapkan seluruh kaidah tersebut secara tepat adalah penulisan yang memakai jabatan Ketua Badan Pemeriksa Keuangan dan nama lembaga negara secara lengkap.",
+      "optionRationales": {
+        "A": "Kata gubernur yang diikuti nama daerah ditulis dengan huruf kapital pada huruf awalnya.",
+        "B": "Nama geografi berupa nama provinsi wajib ditulis dengan huruf kapital pada setiap unsurnya.",
+        "C": "Nama jabatan yang diikuti nama instansi serta nama lembaga negara ditulis dengan huruf kapital yang tepat.",
+        "D": "Setiap unsur nama undang-undang ditulis dengan huruf kapital pada huruf awalnya, kecuali kata tugas yang tidak berada pada posisi awal.",
+        "E": "Nama lembaga negara ditulis dengan huruf kapital pada setiap unsurnya, sehingga badan pemeriksa keuangan tidak tepat."
+      },
+      "references": [
+        "EYD Edisi V, kaidah pemakaian huruf kapital",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema EYD Edisi V pada laporan audit dan kajian kebijakan; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "505efe0530cf3a191fb2b39e6efcaec21281e885de42b252ae42e66128bc0226",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q029",
+    "questionVersion": 1,
+    "displayOrder": 29,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia – Penulisan Judul Laporan",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang penyunting memeriksa penulisan judul laporan hasil audit dan kajian kebijakan yang akan dicetak pada halaman sampul. Manakah penulisan judul laporan yang sesuai dengan EYD Edisi V?",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Laporan Hasil Audit Kinerja atas Pengelolaan Dana Bantuan Sosial di Kabupaten Sukamaju",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "laporan hasil audit kinerja atas pengelolaan dana bantuan sosial di Kabupaten Sukamaju",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Laporan hasil audit Kinerja atas Pengelolaan dana bantuan sosial di Kabupaten Sukamaju",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Kajian Kebijakan Tentang Percepatan Transisi Energi Terbarukan Untuk Daerah Kepulauan Terpencil",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Laporan Hasil Audit Kinerja Atas Pengelolaan Dana Bantuan Sosial Di Kabupaten Sukamaju",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Dalam judul, huruf kapital dipakai pada huruf pertama setiap kata, kecuali kata tugas seperti atas, di, tentang, dan untuk yang ditulis dengan huruf kecil.",
+      "rationale": "EYD Edisi V menetapkan bahwa huruf kapital dipakai sebagai huruf pertama setiap kata, termasuk kata ulang sempurna, di dalam judul buku, karangan, dan artikel, kecuali kata tugas seperti di, ke, dari, dan, yang, untuk, atas, dan tentang yang tidak terletak pada posisi awal. Judul juga tidak ditulis seluruhnya dengan huruf kecil dan kapitalisasinya tidak boleh tidak konsisten. Pilihan yang memenuhi seluruh ketentuan tersebut sehingga paling tepat untuk dicetak pada halaman sampul laporan adalah judul yang hanya mengapitalkan huruf pertama setiap kata inti.",
+      "optionRationales": {
+        "A": "Huruf kapital dipakai pada huruf pertama setiap kata inti, sedangkan kata tugas atas dan di ditulis dengan huruf kecil.",
+        "B": "Huruf awal judul dan beberapa kata utama masih ditulis dengan huruf kecil.",
+        "C": "Pemakaian huruf kapital tidak konsisten karena sebagian kata inti ditulis dengan huruf kecil.",
+        "D": "Kata tugas tentang dan untuk ditulis dengan huruf kapital, padahal seharusnya huruf kecil.",
+        "E": "Kata tugas atas dan di ditulis dengan huruf kapital, padahal kata tugas dalam judul ditulis dengan huruf kecil."
+      },
+      "references": [
+        "EYD Edisi V, kaidah penulisan judul dan pemakaian huruf kapital",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema EYD Edisi V pada laporan audit dan kajian kebijakan; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "ad278b95d2932c526fe35c5b93c61093a46973def0a3b5712270e9c37cea6a51",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p4-q030",
+    "questionVersion": 1,
+    "displayOrder": 30,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia – Kalimat Sumbang dalam Paragraf",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Cermati paragraf berikut dalam sebuah kajian kebijakan! \"(1) Pemerintah daerah mendorong percepatan transisi energi melalui pemanfaatan energi surya di fasilitas publik. (2) Instalasi panel surya di atap gedung dinas terbukti menurunkan biaya listrik bulanan. (3) Selain itu, program tersebut mengurangi ketergantungan pada pasokan listrik dari luar daerah. (4) Perawatan berkala tetap diperlukan agar kinerja panel surya tersebut bertahan lama. (5) Sejumlah negara di Eropa telah lama mengembangkan pembangkit tenaga angin lepas pantai berkapasitas besar. (6) Dengan demikian, pemanfaatan energi terbarukan di fasilitas publik merupakan langkah strategis yang perlu diperluas.\" Kalimat yang tidak mendukung gagasan utama paragraf tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "kalimat (2)",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "kalimat (4)",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "kalimat (3)",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "kalimat (5)",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "kalimat (1)",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Kalimat (5) membahas pembangkit tenaga angin lepas pantai di Eropa sehingga tidak mendukung gagasan utama tentang pemanfaatan energi surya di fasilitas publik.",
+      "rationale": "Paragraf tersebut berpijak pada satu gagasan utama, yaitu pemanfaatan energi terbarukan berupa energi surya di fasilitas publik beserta manfaat dan keberlanjutannya. Kalimat (1) menyatakan gagasan utama, kalimat (2) dan (3) memberi bukti manfaat, sedangkan kalimat (4) membahas keberlanjutan program melalui perawatan berkala. Kalimat (5) berpindah pokok bahasan ke pengembangan energi angin lepas pantai di Eropa sehingga merupakan kalimat sumbang yang mengganggu kepaduan paragraf dan sebaiknya dihilangkan atau dipindahkan ke bagian lain.",
+      "optionRationales": {
+        "A": "Kalimat (2) memberikan bukti manfaat program sehingga memperkuat gagasan utama.",
+        "B": "Kalimat (4) masih berkaitan dengan keberlanjutan program yang sedang dibahas.",
+        "C": "Kalimat (3) menambah alasan pendukung berupa berkurangnya ketergantungan pasokan listrik.",
+        "D": "Kalimat (5) membahas pengembangan energi angin lepas pantai di Eropa yang berada di luar pokok bahasan paragraf.",
+        "E": "Kalimat (1) memuat gagasan utama paragraf sehingga jelas mendukung pokok bahasan."
+      },
+      "references": [
+        "Kaidah kepaduan paragraf dan penghindaran kalimat sumbang",
+        "UU No. 30 Tahun 2007 tentang Energi sebagai rujukan substansi kajian"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Item TWK orisinal Paket 4 (skd-2026-p4) dengan tema EYD Edisi V pada laporan audit dan kajian kebijakan; selaras KepmenPANRB No. 674 Tahun 2026 dan PermenPANRB No. 18 Tahun 2026."
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p4-twk",
+      "reviewedAt": "2026-12-12T03:15:00Z",
+      "notes": "Naskah 100% orisinal hasil penyusunan mandiri; telah diperiksa bebas duplikasi terhadap Paket 1, Paket 2, dan Paket 3."
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:25:00Z",
+      "dedupNormalizedHash": "3873c6199f1337e436c2ffed0e20bef9511ff98ec466623d0b7a32d34afd926b",
+      "defects": []
+    }
+  }
+]
