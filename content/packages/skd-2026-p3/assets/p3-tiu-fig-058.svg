@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="265" viewBox="0 0 640 265" role="img" aria-label="Diagram serial figural: empat kotak bernomor 1 sampai 4 dan satu kotak bertanda tanya di baris atas, lima kotak pilihan A sampai E di baris bawah; setiap kotak memuat segi enam dan bulan sabit kecil pada posisi serta isian tertentu">
+  <rect width="640" height="265" fill="#FFFFFF"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+    <!-- Baris 1: serial 1..4 + tanda tanya -->
+    <g transform="translate(66, 30)">
+      <rect x="0" y="0" width="84" height="84" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <polygon points="42,16 64.5,29 64.5,55 42,68 19.5,55 19.5,29" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 7,-18.73 A 20,20 0 1,0 7,18.73 A 20,20 0 0,1 7,-18.73 Z" transform="translate(42,34) rotate(90) scale(0.7)" fill="#174C40"/>
+    </g>
+    <text x="108" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#4E5E57">1</text>
+
+    <g transform="translate(172, 30)">
+      <rect x="0" y="0" width="84" height="84" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <polygon points="42,16 64.5,29 64.5,55 42,68 19.5,55 19.5,29" fill="#9DB0A8" stroke="#1C2B26" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 7,-18.73 A 20,20 0 1,0 7,18.73 A 20,20 0 0,1 7,-18.73 Z" transform="translate(50,42) rotate(180) scale(0.7)" fill="#174C40"/>
+    </g>
+    <text x="214" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#4E5E57">2</text>
+
+    <g transform="translate(278, 30)">
+      <rect x="0" y="0" width="84" height="84" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <polygon points="42,16 64.5,29 64.5,55 42,68 19.5,55 19.5,29" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 7,-18.73 A 20,20 0 1,0 7,18.73 A 20,20 0 0,1 7,-18.73 Z" transform="translate(42,50) rotate(270) scale(0.7)" fill="#174C40"/>
+    </g>
+    <text x="320" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#4E5E57">3</text>
+
+    <g transform="translate(384, 30)">
+      <rect x="0" y="0" width="84" height="84" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <polygon points="42,16 64.5,29 64.5,55 42,68 19.5,55 19.5,29" fill="#9DB0A8" stroke="#1C2B26" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 7,-18.73 A 20,20 0 1,0 7,18.73 A 20,20 0 0,1 7,-18.73 Z" transform="translate(34,42) rotate(0) scale(0.7)" fill="#174C40"/>
+    </g>
+    <text x="426" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#4E5E57">4</text>
+
+    <g transform="translate(490, 30)">
+      <rect x="0" y="0" width="84" height="84" rx="6" fill="#E6EFEA" stroke="#174C40" stroke-width="2.2" stroke-dasharray="5 3"/>
+      <text x="42" y="55" text-anchor="middle" font-size="32" font-weight="700" fill="#174C40">?</text>
+    </g>
+
+    <line x1="20" y1="142" x2="620" y2="142" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Baris 2: pilihan A..E -->
+    <g transform="translate(66, 150)">
+      <rect x="0" y="0" width="84" height="84" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <polygon points="42,16 64.5,29 64.5,55 42,68 19.5,55 19.5,29" fill="#9DB0A8" stroke="#1C2B26" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 7,-18.73 A 20,20 0 1,0 7,18.73 A 20,20 0 0,1 7,-18.73 Z" transform="translate(42,34) rotate(90) scale(0.7)" fill="#174C40"/>
+      <text x="42" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">A</text>
+    </g>
+    <g transform="translate(172, 150)">
+      <rect x="0" y="0" width="84" height="84" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <polygon points="42,16 64.5,29 64.5,55 42,68 19.5,55 19.5,29" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 7,-18.73 A 20,20 0 1,0 7,18.73 A 20,20 0 0,1 7,-18.73 Z" transform="translate(50,42) rotate(180) scale(0.7)" fill="#174C40"/>
+      <text x="42" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">B</text>
+    </g>
+    <g transform="translate(278, 150)">
+      <rect x="0" y="0" width="84" height="84" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <polygon points="42,16 64.5,29 64.5,55 42,68 19.5,55 19.5,29" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 7,-18.73 A 20,20 0 1,0 7,18.73 A 20,20 0 0,1 7,-18.73 Z" transform="translate(42,50) rotate(270) scale(0.7)" fill="#174C40"/>
+      <text x="42" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">C</text>
+    </g>
+    <g transform="translate(384, 150)">
+      <rect x="0" y="0" width="84" height="84" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <polygon points="42,16 64.5,29 64.5,55 42,68 19.5,55 19.5,29" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 7,-18.73 A 20,20 0 1,0 7,18.73 A 20,20 0 0,1 7,-18.73 Z" transform="translate(34,42) rotate(0) scale(0.7)" fill="#174C40"/>
+      <text x="42" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">D</text>
+    </g>
+    <g transform="translate(490, 150)">
+      <rect x="0" y="0" width="84" height="84" rx="6" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.5"/>
+      <polygon points="42,16 64.5,29 64.5,55 42,68 19.5,55 19.5,29" fill="#FFFFFF" stroke="#1C2B26" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 7,-18.73 A 20,20 0 1,0 7,18.73 A 20,20 0 0,1 7,-18.73 Z" transform="translate(42,34) rotate(90) scale(0.7)" fill="#174C40"/>
+      <text x="42" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2B26">E</text>
+    </g>
+
+  </g>
+</svg>

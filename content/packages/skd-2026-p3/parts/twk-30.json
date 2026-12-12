@@ -1,0 +1,2439 @@
+[
+  {
+    "id": "skd-2026-p3-q001",
+    "questionVersion": 1,
+    "displayOrder": 1,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Pemerintah sebuah kabupaten menerima tawaran kemitraan dari jaringan ritel global yang bersedia membangun pusat distribusi bernilai besar, tetapi mensyaratkan penangguhan program kemitraan dengan usaha mikro setempat karena dinilai belum mampu memenuhi standar pasokan. Rapat dinas terbelah antara menerima tawaran tersebut dan menolaknya secara mutlak. Sikap yang paling mencerminkan nasionalisme ekonomi Indonesia adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menerima kemitraan tersebut dan menjadwalkan pemasok lokal baru pada tahun ketiga, setelah kapasitas usaha mikro dinilai memadai.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menolak syarat penangguhan, tetapi membuka kemitraan tanpa program pendampingan bagi usaha mikro agar investasi segera berjalan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "merundingkan penghapusan syarat penangguhan dan menawarkan skema pasokan bertahap bagi usaha mikro setempat.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "menerima kemitraan apa adanya dan mengalihkan pendampingan usaha mikro kepada kementerian di tingkat pusat.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menolak seluruh tawaran kemitraan dan memprioritaskan penumbuhan usaha mikro melalui anggaran daerah saja.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Nasionalisme ekonomi mewujudkan kemitraan yang memberdayakan usaha rakyat, tanpa menutup diri dari kerja sama maupun menangguhkan pembinaan usaha mikro.",
+      "rationale": "Pasal 33 ayat (1) UUD NRI Tahun 1945 menyusun perekonomian sebagai usaha bersama berdasarkan asas kekeluargaan, sedangkan ayat (4) mengarahkan perekonomian nasional pada kemandirian serta keseimbangan kemajuan dan kesatuan ekonomi nasional. Kerja sama dengan penanam modal asing tidak dilarang; yang dituntut adalah seleksi kemitraan agar kapasitas usaha rakyat tetap tumbuh. Lampiran pembagian urusan pemerintahan UU No. 23 Tahun 2014 tentang Pemerintahan Daerah menempatkan pemberdayaan usaha mikro pada kabupaten/kota, usaha kecil pada provinsi, dan usaha menengah pada pemerintah pusat, sehingga tanggung jawab kabupaten atas usaha mikro melekat pada kewenangannya. Karena itu sikap yang tepat adalah merundingkan penghapusan syarat penangguhan disertai skema pasokan bertahap. Menunda pemasok lokal, menerima syarat penangguhan, atau menolak seluruh investasi sama-sama melemahkan kapasitas usaha rakyat. Penolakan atas syarat penangguhan pada satu program tidak dengan sendirinya berarti penolakan konstitusional terhadap penanaman modal.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 33 ayat (1) dan ayat (4)",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah beserta lampiran pembagian urusan pemerintahan",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: kedaulatan ekonomi daerah dan UMKM lokal"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "7b9267bc28a4d2c4ee32e74c3bec7fb0a67d9e0970741f6f4530ac0ef32765fd",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q002",
+    "questionVersion": 1,
+    "displayOrder": 2,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah kabupaten menyusun kalender wisata budaya yang memuat festival dari enam suku yang bermukim di wilayahnya. Kelompok adat yang jumlah warganya paling sedikit diberi ruang menampilkan ritualnya secara utuh sesuai tata caranya sendiri setelah memperoleh persetujuan komunitas pemilik tradisi, tanpa dipersingkat atau disesuaikan demi kebutuhan panggung wisata. Kebijakan tersebut paling tepat mencerminkan nasionalisme yang ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menempatkan daya tarik wisata sebagai pertimbangan utama dalam mengemas tradisi daerah agar kunjungan wisatawan dan pendapatan asli daerah meningkat.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menghargai tradisi daerah sepanjang tradisi itu dapat dikemas menjadi pertunjukan yang menarik bagi wisatawan yang datang berkunjung.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menyederhanakan pertunjukan agar mudah dipromosikan kepada wisatawan tanpa mengurangi makna ritual yang diyakini warganya.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "membatasi ritual adat hanya untuk kalangan internal pemilik tradisi agar kesakralannya tidak terganggu kepentingan wisata.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menghargai keberagaman budaya sebagai kekayaan bangsa sekaligus mengakui jati diri setiap kelompok tanpa menyeragamkannya.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Nasionalisme yang sehat merawat keberagaman budaya dan menghormati jati diri setiap kelompok, termasuk tata cara ritual yang disetujui komunitas pemiliknya.",
+      "rationale": "Pasal 32 ayat (1) UUD NRI Tahun 1945 memuat jaminan kebebasan masyarakat memelihara dan mengembangkan nilai-nilai budayanya, sedangkan ayat (2) secara khusus menegaskan negara menghormati bahasa daerah sebagai bagian kebudayaan nasional; kedua hal itu perlu dibedakan. Pasal 36A UUD NRI Tahun 1945 menempatkan semboyan Bhinneka Tunggal Ika pada Lambang Negara, dan UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan Pasal 4 dan Pasal 5 menempatkan pelindungan tradisi, termasuk ritus, sebagai kewajiban negara bersama masyarakat dengan memperhatikan persetujuan komunitas pendukungnya. Memberi ruang setara kepada kelompok adat minoritas untuk menampilkan tradisinya secara utuh merupakan pengakuan atas keberagaman sebagai kekayaan bangsa, bukan pemuas daya tarik wisata atau penyeragaman atas nama kepraktisan panggung.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 32 ayat (1) dan ayat (2) serta Pasal 36A",
+        "UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan Pasal 4 dan Pasal 5",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: keragaman budaya Nusantara"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "8d24c987005da93532788a0f5cb01b61644e5411bf20972577a8ff319f9cb0e4",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q003",
+    "questionVersion": 1,
+    "displayOrder": 3,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Beberapa pemerintah provinsi mengusulkan agar kewenangan mengelola kawasan hutan dan perizinan tambang dialihkan sepenuhnya kepada daerah dengan mendasarkan pada Pasal 18 UUD NRI Tahun 1945 tentang otonomi seluas-luasnya. Pemerintah pusat menolak sebagian usulan karena menyangkut kepentingan lintas provinsi dan daya dukung lingkungan nasional. Penyelesaian yang paling selaras dengan nasionalisme dalam kerangka Negara Kesatuan Republik Indonesia adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menyepakati koordinasi pelaksanaan dalam batas undang-undang dan mengajukan perubahan kewenangan melalui jalur legislasi bila diperlukan.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "memenuhi seluruh usulan daerah karena otonomi seluas-luasnya dianggap memberi hak mengatur kawasan hutan dan perizinan tambang tanpa batas dari pusat.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menarik kembali seluruh kewenangan pengelolaan sumber daya alam ke pemerintah pusat agar kebijakan berlaku seragam di semua daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menyerahkan sengketa kewenangan kepada lembaga arbitrase internasional agar putusannya dianggap netral oleh kedua pihak.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "membiarkan daerah menjalankan kewenangan itu tanpa payung hukum agar konflik pusat dan daerah tidak berkepanjangan.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Nasionalisme dalam negara kesatuan menuntut koordinasi pelaksanaan kewenangan dalam batas undang-undang, bukan penyeragaman maupun penyerahan kewenangan tanpa dasar.",
+      "rationale": "Pasal 18 ayat (5) UUD NRI Tahun 1945 menegaskan pemerintahan daerah menjalankan otonomi seluas-luasnya dengan kewajiban membantu pemerintah pusat, sedangkan Pasal 18A mengarahkan hubungan pusat dan daerah diatur dengan memperhatikan kekhususan dan keragaman daerah dalam kerangka Negara Kesatuan Republik Indonesia. UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 9 membagi urusan pemerintahan menjadi urusan absolut, urusan konkuren, dan urusan pemerintahan umum, sementara Pasal 13 dan Pasal 14 merinci pembagian urusan konkuren antara pusat, provinsi, dan kabupaten/kota. Musyawarah pusat dan daerah tidak dengan sendirinya menetapkan pembagian kewenangan karena pembagian itu ditentukan peraturan perundang-undangan; forum tersebut menyepakati koordinasi pelaksanaan dan menyalurkan usulan perubahan melalui jalur legislasi. Karena itu arbitrase internasional dan pelaksanaan kewenangan tanpa payung hukum tidak tepat, sedangkan penyeragaman kebijakan mengabaikan keragaman daerah.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 18 ayat (5) dan Pasal 18A",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 9, Pasal 13, dan Pasal 14",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: otonomi dan pemerintahan daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "13310ac9206ade7b14e15491e189ff9c9b4ed00604e71c062b20664432f0f233",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q004",
+    "questionVersion": 1,
+    "displayOrder": 4,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang kepala dinas pendidikan kabupaten mengusulkan pengalihan sebagian pagu perjalanan dinas instansinya untuk menambah ruang kelas dan menyediakan angkutan antar-jemput bagi pelajar SMP dari kampung terpencil yang selama ini rawan putus sekolah. Usulan itu dijalankan setelah perubahan anggaran disetujui sesuai prosedur. Langkah tersebut merupakan wujud nasionalisme di bidang pendidikan karena ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menunjukkan kemampuan dinas menghemat anggaran agar target penyerapan anggaran daerah pada tahun berjalan tetap tercapai meski layanan berkurang.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menarik dukungan warga di kampung terpencil menjelang penyusunan rencana kerja pemerintah daerah berikutnya agar usulan mudah disetujui.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menyerahkan sebagian tanggung jawab penyelenggaraan pendidikan dasar kepada keluarga dan masyarakat di kampung terpencil itu.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menegaskan bahwa mencerdaskan kehidupan bangsa adalah tanggung jawab negara yang menuntut keberpihakan anggaran demi pemerataan akses belajar.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "mengalihkan kewajiban pemerintah provinsi atas jenjang pendidikan menengah kepada pemerintah kabupaten tanpa dasar hukum.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Nasionalisme di bidang pendidikan tampak pada keberpihakan negara terhadap pemerataan akses belajar, dengan perubahan anggaran yang tetap mengikuti prosedur.",
+      "rationale": "Alinea keempat Pembukaan UUD NRI Tahun 1945 menyatakan salah satu tujuan negara adalah mencerdaskan kehidupan bangsa, sedangkan Pasal 31 ayat (1) dan ayat (2) menegaskan setiap warga negara berhak mendapat pendidikan dan wajib mengikuti pendidikan dasar yang dibiayai negara. UU No. 20 Tahun 2003 tentang Sistem Pendidikan Nasional menempatkan pendidikan sebagai tanggung jawab bersama pemerintah, pemerintah daerah, dan masyarakat. Lampiran pembagian urusan pemerintahan UU No. 23 Tahun 2014 tentang Pemerintahan Daerah menempatkan pendidikan dasar, yang mencakup sekolah menengah pertama, pada kewenangan kabupaten/kota, sedangkan pendidikan menengah pada provinsi. Karena itu pengalihan pagu perjalanan dinas untuk menambah ruang kelas dan angkutan pelajar SMP merupakan pengamalan tanggung jawab konstitusional kabupaten atas pendidikan dasar setelah perubahan anggaran disetujui sesuai prosedur, bukan upaya mengejar target penyerapan anggaran, menarik dukungan warga, atau mengalihkan tanggung jawab kepada keluarga.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 alinea keempat Pembukaan serta Pasal 31 ayat (1) dan ayat (2)",
+        "UU No. 20 Tahun 2003 tentang Sistem Pendidikan Nasional",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah beserta lampiran pembagian urusan pemerintahan",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: layanan pendidikan publik daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "3ed9f5d8613fed1c58a4d129ac0165adab07d057a0a321413e82b0560cf7b9f6",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q005",
+    "questionVersion": 1,
+    "displayOrder": 5,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Ketika sebuah rumah sakit daerah mengalami lonjakan pasien, muncul usulan agar pelayanan diutamakan bagi warga yang berdomisili di kabupaten itu, sedangkan pasien rujukan dari kabupaten tetangga diminta menunggu tanpa batas waktu yang jelas. Dari perspektif nasionalisme Indonesia, sikap yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "mengutamakan warga setempat karena rumah sakit dibiayai anggaran pendapatan dan belanja daerah kabupaten tersebut.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "melayani setiap pasien menurut tingkat kegawatan tanpa membedakan domisili.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "menerima pasien luar daerah hanya setelah warga setempat seluruhnya memperoleh pelayanan dan masih tersisa kuota.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menerapkan tarif berlipat bagi pasien luar daerah sebagai bentuk kewajaran pembiayaan layanan rujukan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menyerahkan penentuan prioritas pasien kepada pihak penjamin biaya layanan sesuai urutan rujukan yang masuk.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Nasionalisme menolak sikap kedaerahan yang meminggirkan sesama warga negara dalam pelayanan kesehatan dan menempatkan kegawatan medis sebagai penentu prioritas.",
+      "rationale": "Pasal 28H ayat (1) UUD NRI Tahun 1945 menjamin setiap orang berhak memperoleh pelayanan kesehatan, dan Pasal 34 ayat (3) menegaskan negara bertanggung jawab atas penyediaan fasilitas pelayanan kesehatan yang layak. UU No. 17 Tahun 2023 tentang Kesehatan menempatkan pelayanan kesehatan sebagai hak setiap pasien tanpa diskriminasi. Ketentuan peralihan UU tersebut, khususnya Pasal 189 ayat (1) huruf b dan huruf c, menegaskan bahwa pengaturan lama mengenai upaya kesehatan dan fasilitas pelayanan kesehatan tetap berlaku sepanjang tidak bertentangan dengan UU No. 17 Tahun 2023, setelah UU No. 36 Tahun 2009 dicabut melalui Pasal 454. Semangat kebangsaan memperkuat prinsip tersebut: daerah boleh mengatur tata kelola dan rujukan layanan, tetapi tidak boleh menjadikan domisili sebagai alasan menunda pertolongan yang dibutuhkan sesama warga negara, apalagi membebani tarif berlipat atau menyerahkan prioritas medis kepada pertimbangan pembiayaan.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 28H ayat (1) dan Pasal 34 ayat (3)",
+        "UU No. 17 Tahun 2023 tentang Kesehatan Pasal 189 ayat (1) huruf b dan huruf c serta Pasal 454",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: layanan kesehatan publik antardaerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "eebbc08d8f6f82381b81cc63ed6033615d23eec246331e91ba647e4706ba0c90",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q006",
+    "questionVersion": 1,
+    "displayOrder": 6,
+    "section": "TWK",
+    "topicCode": "twk_nasionalisme",
+    "subtopicLabel": "Nasionalisme",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah kabupaten menolak memutakhirkan data kependudukan warganya dalam program penataan data terpadu dengan alasan otonomi daerah memberi hak mengatur rumah tangga sendiri. Pemerintah provinsi menjelaskan bahwa pemerintah pusat menetapkan standar nasional data kependudukan dan kabupaten bertugas memutakhirkan data warganya. Sikap yang paling tepat untuk menjaga persatuan dalam kerangka Negara Kesatuan Republik Indonesia adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menahan pelaksanaan pemutakhiran data sampai seluruh kebutuhan anggaran daerah dipenuhi pemerintah pusat lebih dahulu.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "mengajukan pemekaran provinsi baru agar kabupaten terbebas dari kewajiban mengikuti standar data nasional tersebut.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "membiarkan program berjalan tanpa dukungan data dari pemerintah desa karena pendataan bukan kewenangan kabupaten.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menjalankan pemutakhiran sesuai kewenangan kabupaten dan standar nasional sambil mengusulkan penyesuaian teknis.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "menggalang penolakan warga melalui petisi agar kebijakan nasional tentang data kependudukan ditinjau ulang.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Daerah wajib menjalankan urusan konkuren yang dibagi dengan pusat menurut standar nasional, sambil menyalurkan usulan penyesuaian teknis melalui forum pemerintahan.",
+      "rationale": "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 9 sampai Pasal 12 membagi urusan pemerintahan menjadi urusan absolut, urusan konkuren, dan urusan pemerintahan umum. Urusan absolut yang sepenuhnya menjadi kewenangan pemerintah pusat meliputi politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama. Administrasi kependudukan termasuk urusan konkuren wajib di luar pelayanan dasar, sebagaimana tercantum pada Pasal 12 ayat (2) huruf f, sehingga kabupaten tetap wajib melaksanakannya bersama provinsi dan pusat, bukan urusan yang boleh ditolak dengan alasan otonomi. UU No. 23 Tahun 2006 tentang Administrasi Kependudukan sebagaimana diubah dengan UU No. 24 Tahun 2013, khususnya Pasal 58, menempatkan penyelenggaraan administrasi kependudukan sebagai tanggung jawab pemerintah, pemerintah provinsi, dan pemerintah kabupaten/kota sesuai kewenangan masing-masing. Nasionalisme di sini tampil sebagai pelaksanaan pembagian kewenangan secara taat, dengan penyesuaian teknis tetap dimusyawarahkan melalui forum pemerintahan.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 18 ayat (5)",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 9 sampai Pasal 12 khususnya Pasal 12 ayat (2) huruf f",
+        "UU No. 23 Tahun 2006 tentang Administrasi Kependudukan sebagaimana diubah dengan UU No. 24 Tahun 2013 Pasal 58",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: otonomi daerah dan kepatuhan pada kebijakan nasional"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "6b97f029aab36bd392d5bceb55f3331c353fbe2991c2fa81b26ec909bb66d91f",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q007",
+    "questionVersion": 1,
+    "displayOrder": 7,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang pejabat di dinas pendidikan kabupaten mengetahui bahwa perusahaan pemenang lelang pengadaan buku pelajaran dimiliki oleh kakak iparnya. Ia tidak duduk dalam tim penilai teknis, tetapi ia diminta menandatangani berita acara penetapan pemenang dan belum melakukannya ketika keputusan itu akan segera ditetapkan. Menurut nilai integritas dan kewajiban ASN dalam UU No. 20 Tahun 2023, tindakan yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menandatangani berita acara karena penilaian teknis dilakukan pihak lain yang tidak memiliki hubungan keluarga dengan pemenang lelang.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "meminta kakak iparnya menarik perusahaannya dari proses lelang agar persoalan konflik kepentingan dianggap selesai.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "membiarkan proses berjalan dan menjelaskan hubungan keluarga itu hanya jika ada pihak yang menanyakan keabsahan hasil lelang.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "meminta bagian keuntungan kepada perusahaan tersebut sebagai kompensasi atas kelancaran proses pengadaan barang.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "melaporkan potensi konflik kepentingan kepada atasan dan pengawas internal, lalu meminta digantikan sebagai penandatangan.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "ASN wajib mengelola konflik kepentingan secara terbuka dan menarik diri dari kewenangan menandatangani keputusan yang dipengaruhi hubungan pribadi.",
+      "rationale": "UU No. 20 Tahun 2023 tentang ASN menempatkan netralitas sebagai asas penyelenggaraan kebijakan dan manajemen ASN pada Pasal 2 serta kewajiban ASN pada Pasal 24, sedangkan integritas tinggi merupakan bagian perilaku akuntabel yang diatur pada Pasal 3 ayat (2) huruf b, Pasal 4 ayat (2) huruf b, dan Pasal 24 ayat (1) huruf b sampai huruf c. Karena kewenangan menandatangani berita acara penetapan pemenang merupakan bagian dari rantai pengambilan keputusan yang mengikat, hubungan keluarga dengan pemenang menimbulkan benturan kepentingan meskipun penilaian teknis dilakukan pihak lain. UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan Pasal 42 dan Pasal 43 mengatur bahwa pejabat yang berwenang harus menguji ada tidaknya benturan kepentingan, dan kewenangan itu dapat diambil alih oleh atasan atau pejabat lain yang berwenang. Karena itu melaporkan potensi konflik kepentingan dan meminta digantikan sebelum keputusan ditetapkan adalah tindakan yang dapat dipertanggungjawabkan, berbeda dari menandatangani demi kelancaran proses atau menyelesaikan persoalan secara diam-diam.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 20 Tahun 2023 tentang ASN Pasal 2, Pasal 3 ayat (2) huruf b, Pasal 4 ayat (2) huruf b, dan Pasal 24 ayat (1) huruf b–c",
+        "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan Pasal 42 dan Pasal 43",
+        "Kode Etik dan Kode Perilaku ASN",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: integritas pengadaan layanan pendidikan daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "cc88790d411ad3456d7f9b44c375685a607725b8cc5140eaad2d5a756c039dc1",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q008",
+    "questionVersion": 1,
+    "displayOrder": 8,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Setiap awal tahun anggaran, sebuah kabupaten menerbitkan ringkasan APBD berbahasa sederhana yang memuat rincian program per kecamatan, disertai jadwal musyawarah terbuka dan kanal pengaduan warga atas pelaksanaan anggaran. Kebijakan tersebut paling tepat mencerminkan integritas penyelenggara pemerintahan daerah karena ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menunaikan kewajiban administratif semata agar pemerintah daerah terhindar dari sanksi dan teguran pengawas keuangan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menarik simpati warga agar usulan anggaran pada tahun berikutnya mudah disetujui oleh dewan perwakilan rakyat daerah tanpa perdebatan panjang.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "membuka pengelolaan anggaran kepada publik sehingga pengawasan masyarakat turut menekan peluang penyalahgunaan wewenang.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "memudahkan pejabat daerah memilih program yang paling menguntungkan kepentingan pribadi dan kelompoknya sendiri.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "memindahkan seluruh tanggung jawab pengawasan anggaran dari pemerintah daerah kepada warga dan kelompok masyarakat.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Integritas pengelolaan keuangan daerah tumbuh dari keterbukaan anggaran yang memungkinkan pengawasan publik berjalan.",
+      "rationale": "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik mewajibkan badan publik menyediakan informasi yang berkaitan dengan kepentingan publik, termasuk laporan keuangan sebagaimana diatur pada Pasal 9 ayat (2) huruf c, dengan tetap menghormati pengecualian informasi yang diatur pada Pasal 17. UU No. 20 Tahun 2023 tentang ASN menuntut ASN bersikap jujur, akuntabel, dan transparan. Keterbukaan anggaran bukan sekadar pemenuhan formalitas administratif, melainkan instrumen pengendalian sosial yang mempersempit ruang penyalahgunaan wewenang. Sebaliknya, menyerahkan seluruh pengawasan kepada masyarakat juga tidak tepat karena pengawasan internal pemerintahan tetap menjadi tanggung jawab penyelenggara negara.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik Pasal 9 ayat (2) huruf c dan Pasal 17",
+        "UU No. 20 Tahun 2023 tentang ASN Pasal 3 ayat (2) huruf b, Pasal 4 ayat (2) huruf b, dan Pasal 24 ayat (1) huruf b–c",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: transparansi anggaran daerah dan APBD"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "84b74c8f880f3a81fd9d9f1e19c4e20a0a24bceb6066b565b298f00c3012640f",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q009",
+    "questionVersion": 1,
+    "displayOrder": 9,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang petugas administrasi rumah sakit daerah diperintahkan atasannya mengubah status kelas perawatan seorang pasien dan memalsukan data layanan pada berkas penjaminan agar klaim dapat dibayar lebih besar, padahal kondisi medis pasien tidak memenuhi kriteria kenaikan kelas. Atasan menjanjikan bagian dari selisih klaim tersebut. Tindakan yang paling mencerminkan integritas ASN menurut UU No. 20 Tahun 2023 adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menolak perintah, menyampaikan keberatan tertulis, dan melaporkan dugaan kecurangan klaim sesuai prosedur.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "melaksanakan perintah itu karena kewajiban bawahan adalah menaati atasan yang bertanggung jawab atas pelayanan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "melakukan perubahan kelas perawatan hanya jika pasien atau keluarganya menyatakan menyetujui pengajuan klaim itu.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "melaporkan dugaan kecurangan tersebut setelah menerima bagian dari selisih klaim sebagai bukti keterlibatan atasan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "meminta pemindahan ke unit lain agar tidak lagi menerima perintah perubahan data perawatan pasien.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "ASN wajib menolak perintah yang melanggar ketentuan dan menyampaikan dugaan kecurangan klaim melalui prosedur pengawasan yang berlaku.",
+      "rationale": "UU No. 20 Tahun 2023 tentang ASN menuntut ASN menjalankan tugas secara jujur, akuntabel, dan berintegritas serta tidak menyalahgunakan wewenang maupun menerima pemberian yang berkaitan dengan jabatannya, sedangkan jalur pelaporan pengawasan diatur dalam ketentuan pengawasan internal instansi, bukan dalam undang-undang tersebut. Perintah atasan tidak menghapus tanggung jawab petugas karena perintah yang melanggar ketentuan tidak wajib dilaksanakan. Pemalsuan data layanan demi memperbesar klaim merupakan dugaan kecurangan dalam pelaksanaan program jaminan kesehatan, sehingga ruang rujukannya adalah Permenkes No. 16 Tahun 2019 tentang pencegahan dan penanganan kecurangan serta ketentuan penjaminan kesehatan yang berlaku. UU No. 24 Tahun 2011 tentang BPJS Pasal 10 huruf f mengatur tugas pembiayaan manfaat, bukan perumusan unsur pidana, dan persetujuan pasien tidak menghapus sifat melanggar ketentuan dari perbuatan itu.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 20 Tahun 2023 tentang ASN Pasal 3 ayat (2) huruf b, Pasal 4 ayat (2) huruf b, dan Pasal 24 ayat (1) huruf b–c",
+        "UU No. 24 Tahun 2011 tentang Badan Penyelenggara Jaminan Sosial Pasal 10 huruf f",
+        "Permenkes No. 16 Tahun 2019 tentang Pencegahan dan Penanganan Kecurangan (Fraud) dalam Pelaksanaan Program Jaminan Kesehatan",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: integritas layanan kesehatan publik"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "5977d3ed5aa16a6bd3b5dd3cf4ec4e71ae0c96ba99f8e4cf3aa99bfc434bb32f",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q010",
+    "questionVersion": 1,
+    "displayOrder": 10,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Menjelang pelaksanaan Sistem Penerimaan Murid Baru (SPMB) 2026, seorang staf dinas pendidikan menerima daftar nama titipan dari sejumlah pejabat daerah agar anak mereka diterima di sekolah favorit pada jalur domisili meskipun domisilinya tidak berada dalam wilayah sekolah tersebut. Ia diminta memproses daftar itu tanpa dokumen pendukung. Sikap yang paling mencerminkan integritas ASN adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "memenuhi permintaan itu secara diam-diam demi menjaga hubungan baik dengan pejabat daerah dan kelancaran pembiayaan kegiatan dinas kabupaten.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "memproses pendaftaran jalur domisili sesuai ketentuan tanpa pengecualian, lalu melaporkan permintaan titipan kepada inspektorat daerah.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "memenuhi satu permintaan saja sebagai bentuk toleransi dan menolak permintaan titipan lainnya dari pejabat daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "menangguhkan seluruh proses penerimaan murid sampai permintaan titipan itu dicabut oleh pejabat yang mengirim daftar.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menyebarkan daftar titipan itu ke media sosial agar publik menekan dinas pendidikan menarik permintaan tersebut.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Integritas ASN tampak pada keberanian menolak intervensi pada jalur penerimaan yang diatur ketentuan dan melaporkannya melalui saluran resmi.",
+      "rationale": "UU No. 20 Tahun 2023 tentang ASN mewajibkan ASN menjalankan tugas secara jujur, adil, dan bebas dari pengaruh pihak lain serta menjaga kode etik dan kode perilakunya. Sistem Penerimaan Murid Baru 2026 mengenal jalur domisili dengan syarat wilayah tempat tinggal yang harus dibuktikan dokumen pendukung, sehingga memproses titipan tanpa dokumen pada jalur tersebut menyimpang dari ketentuan penerimaan murid. UU No. 20 Tahun 2003 tentang Sistem Pendidikan Nasional menegaskan layanan pendidikan diselenggarakan secara berkeadilan dan tanpa diskriminasi sebagai prinsip pemerataan, bukan sebagai pengatur rincian jalur penerimaan. Menangguhkan seluruh proses justru merugikan calon murid lain yang tidak bersalah, sedangkan menyebarkan daftar titipan ke media sosial sebelum melapor tidak mengikuti prosedur pengaduan dan berpotensi melanggar pelindungan data pribadi.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 20 Tahun 2023 tentang ASN Pasal 3 ayat (2) huruf b, Pasal 4 ayat (2) huruf b, dan Pasal 24 ayat (1) huruf b–c",
+        "Ketentuan Sistem Penerimaan Murid Baru Tahun 2026 mengenai jalur domisili",
+        "UU No. 20 Tahun 2003 tentang Sistem Pendidikan Nasional",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: integritas layanan pendidikan publik daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "992b06da1ba6c7e63f08e25b20a19cd255b78caa7d8233996292cb004293950d",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q011",
+    "questionVersion": 1,
+    "displayOrder": 11,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Kepala sebuah puskesmas meminta bendahara pengeluaran membayar rekreasi pegawai dari uang persediaan dana bantuan operasional kesehatan, padahal rekreasi itu tidak tercantum dalam rencana kegiatan dan anggaran yang sah. Seluruh pegawai menyetujui usulan itu karena dananya dinilai telah tersedia. Sebagai bendahara pengeluaran yang memahami integritas pengelolaan keuangan publik, tindakan yang paling tepat adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "melaksanakan permintaan karena seluruh pegawai menyetujui dan dana bantuan operasional itu telah tersedia di rekening.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "melaksanakan permintaan tetapi mencatat pengeluaran itu sebagai biaya rapat koordinasi peningkatan kinerja puskesmas.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "memindahkan dana dari pos anggaran lain agar penggunaan untuk rekreasi pegawai tampak wajar dalam laporan keuangan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "diam saja karena tanggung jawab hukum berada pada kepala puskesmas selaku pengguna anggaran dan pengguna barang.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "menolak pembayaran di luar rencana sah dan melaporkan permintaan itu kepada pengawas internal.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Bendahara pengeluaran wajib menguji dan menolak pembayaran di luar peruntukan serta melaporkan tekanan untuk menyimpang dari ketentuan.",
+      "rationale": "UU No. 17 Tahun 2003 tentang Keuangan Negara Pasal 3 menegaskan keuangan negara dikelola secara tertib, taat pada peraturan perundang-undangan, efisien, dan dapat dipertanggungjawabkan, sedangkan UU No. 1 Tahun 2004 tentang Perbendaharaan Negara Pasal 21 ayat (3) sampai ayat (5) mengatur kewenangan bendahara pengeluaran untuk meneliti kelengkapan perintah pembayaran dan menolak pembayaran yang tidak memenuhi ketentuan. Persetujuan seluruh pegawai tidak mengubah peruntukan anggaran, karena rekreasi pegawai yang tidak tercantum dalam rencana kegiatan dan anggaran yang sah bukan belanja yang boleh dibiayai dana bantuan operasional kesehatan. Menutupi pengeluaran dengan pencatatan palsu justru memperberat pelanggaran. Sikap diam juga tidak melepaskan tanggung jawab bendahara, meskipun menyamakan sikap diam dengan melakukan pembayaran tidak tepat karena yang menentukan adalah apakah pembayaran benar-benar dilakukan.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 17 Tahun 2003 tentang Keuangan Negara Pasal 3",
+        "UU No. 1 Tahun 2004 tentang Perbendaharaan Negara Pasal 21 ayat (3)–(5)",
+        "UU No. 20 Tahun 2023 tentang ASN Pasal 3 ayat (2) huruf b dan Pasal 24 ayat (1) huruf b–c"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: integritas pengelolaan anggaran layanan kesehatan daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "4c66a06dac5f71f9f3da356009cf0e8bdd836f5fff6abc97612f9aab0867c69f",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q012",
+    "questionVersion": 1,
+    "displayOrder": 12,
+    "section": "TWK",
+    "topicCode": "twk_integritas",
+    "subtopicLabel": "Integritas",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN pendamping kecamatan menemukan bahwa operator desa mengubah data penerima bantuan sosial tanpa berita acara verifikasi dan tanpa musyawarah desa, sehingga sejumlah warga mampu termasuk keluarga perangkat desa tercatat sebagai penerima sementara beberapa warga miskin terhapus dari daftar. Tindakan yang paling mencerminkan integritas ASN adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "memperbaiki data secara diam-diam agar bantuan kembali tepat sasaran tanpa melaporkan siapa yang mengubahnya.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "menuruti keadaan karena perangkat desa dianggap memiliki kewenangan penuh menetapkan daftar penerima bantuan di wilayahnya sendiri.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menunggu audit tahunan agar temuan itu muncul melalui mekanisme resmi tanpa melaporkan lebih dahulu kepada pengawas.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "mengamankan jejak perubahan, melaporkan temuan secara terbatas, dan mengusulkan koreksi melalui verifikasi pejabat berwenang.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "mengunggah tangkapan layar data penerima bantuan ke media sosial agar warga mengetahui kejanggalan data tersebut.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Integritas menuntut jejak perubahan data diamankan, temuan dilaporkan secara terbatas kepada pejabat berwenang, dan koreksi data melalui verifikasi faktual.",
+      "rationale": "UU No. 20 Tahun 2023 tentang ASN mewajibkan ASN menjaga integritas dan akuntabilitas serta tidak menyalahgunakan kewenangan maupun data yang dikelolanya. Operator desa belum tentu berkedudukan sebagai ASN dan tidak dengan sendirinya berwenang mengubah data penerima bantuan, sehingga perbaikan data harus melalui verifikasi pejabat yang berwenang beserta musyawarah desa. UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi mendukung pembatasan akses dan pengamanan jejak pengolahan data, bukan penyebaran data penerima kepada publik maupun penyusunan rantai pelaporan tersendiri. Memperbaiki data tanpa melaporkan penyimpangannya menghapus akuntabilitas dan membuka peluang pengulangan.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 20 Tahun 2023 tentang ASN Pasal 3 ayat (2) huruf b, Pasal 4 ayat (2) huruf b, dan Pasal 24 ayat (1) huruf b–c",
+        "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 9 sampai Pasal 12",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: integritas pengelolaan bantuan sosial daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "becca9c3c491b6068ab16ffc86ce2b5f6b727006ffdad7a4a98e88a0fd66c82f",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q013",
+    "questionVersion": 1,
+    "displayOrder": 13,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah dinas pendidikan kabupaten mewajibkan setiap SMP binaannya menyelenggarakan kegiatan berkala yang memadukan pemahaman Pancasila dengan pengabdian nyata kepada warga, seperti kerja bakti perbaikan fasilitas umum, penanaman pohon di bantaran sungai, dan pendampingan belajar anak dari keluarga prasejahtera. Berdasarkan UU No. 23 Tahun 2019 tentang PSDN, kegiatan tersebut paling tepat menggambarkan ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "pelatihan dasar kemiliteran wajib bagi pelajar untuk menyiapkan komponen cadangan pertahanan negara sejak usia sekolah menengah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "pemenuhan beban kerja guru di luar jam mengajar sebagai bukti kedisiplinan aparatur di lingkungan sekolah negeri.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "pembinaan kesadaran bela negara pada ranah pendidikan yang menumbuhkan kecintaan pada tanah air melalui pengabdian.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "persiapan awal bagi pelajar yang kelak mengikuti wajib militer setelah menyelesaikan pendidikan menengah atas.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "kegiatan pengganti ujian sekolah yang dihapus dari kurikulum agar nilai peserta didik tetap terisi.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Bela negara pada ranah pendidikan menumbuhkan kesadaran kebangsaan melalui pengabdian nyata, bukan melalui pelatihan militer bagi pelajar.",
+      "rationale": "Pasal 27 ayat (3) UUD NRI Tahun 1945 menegaskan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Pasal 30 ayat (1) dan ayat (2) UUD NRI Tahun 1945 menegaskan usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta, dengan Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia sebagai kekuatan utama serta rakyat sebagai kekuatan pendukung. UU No. 3 Tahun 2002 tentang Pertahanan Negara Pasal 9 ayat (2) menyebutkan keikutsertaan warga negara dalam upaya bela negara diselenggarakan melalui pendidikan kewarganegaraan, pelatihan dasar kemiliteran secara wajib, pengabdian sebagai prajurit TNI, dan pengabdian sesuai profesi. UU No. 23 Tahun 2019 tentang PSDN Pasal 6 sampai Pasal 8 menempatkan pembinaan kesadaran bela negara pada ranah pendidikan sebagai bagian pendidikan kewarganegaraan, dan SMP sebagai jenjang pendidikan dasar berada pada kewenangan kabupaten. Kegiatan sekolah yang memadukan pemahaman Pancasila dengan pengabdian sosial karena itu merupakan pendidikan kewarganegaraan, bukan pelatihan militer bagi pelajar.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 27 ayat (3) serta Pasal 30 ayat (1) dan ayat (2)",
+        "UU No. 3 Tahun 2002 tentang Pertahanan Negara Pasal 9 ayat (2)",
+        "UU No. 23 Tahun 2019 tentang PSDN Pasal 6 sampai Pasal 8",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: bela negara pada layanan pendidikan publik"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "b9b9c626195d351f5036da83e7df5b70091778dcd66082dd598e08a32fae585f",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q014",
+    "questionVersion": 1,
+    "displayOrder": 14,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang ASN di dinas koperasi dan usaha kecil membina perajin lokal agar memperoleh sertifikasi mutu, memasarkan produk melalui kanal digital, dan masuk ke rantai pasok pengadaan barang pemerintah daerah. Bahan baku perajin tersedia dari sumber daya alam di daerah sendiri, sementara sebagian kebutuhan selama ini masih dipenuhi produk impor. Dari perspektif bela negara menghadapi ancaman nonmiliter, pembinaan tersebut bermakna ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "memperkuat kemandirian ekonomi rakyat sehingga ketergantungan pasokan dari luar negeri berkurang.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "menaikkan pendapatan asli daerah sebagai sumber pembiayaan pembangunan daerah semata.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "melindungi usaha perajin tertentu dari persaingan pasar agar harga produk lokal dapat dinaikkan secara bertahap.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "memenuhi target kinerja tahunan dinas yang membidangi koperasi dan usaha kecil di kabupaten.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "mengalihkan tugas pengamanan ekonomi daerah kepada aparat keamanan dan penegak hukum.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Bela negara nonmiliter di bidang ekonomi diwujudkan dengan memperkuat kapasitas usaha rakyat sehingga ketergantungan pasokan luar berkurang.",
+      "rationale": "UU No. 23 Tahun 2019 tentang PSDN Pasal 4 memuat kategori dan rumusan umum ancaman nonmiliter, sedangkan penerapan pada sektor ekonomi dalam contoh ini merupakan penilaian penulis: ketergantungan pasokan pada satu pihak luar dapat melemahkan ketahanan ekonomi daerah. Pasal 27 ayat (3) UUD NRI Tahun 1945 menempatkan ikut serta dalam pembelaan negara sebagai hak dan kewajiban warga negara, sedangkan Pasal 30 ayat (1) dan ayat (2) UUD NRI Tahun 1945 menempatkan rakyat sebagai kekuatan pendukung dalam sistem pertahanan dan keamanan rakyat semesta. Pasal 33 ayat (4) UUD NRI Tahun 1945 mengarahkan perekonomian nasional pada kemandirian. Karena bahan baku perajin dapat dipenuhi dari sumber daya alam daerah sendiri, sertifikasi mutu, pemasaran digital, dan akses pengadaan pemerintah memperkuat daya saing produk dalam negeri sekaligus mengurangi kerentanan pasokan. Melindungi usaha dari persaingan tanpa pembinaan mutu justru melemahkan daya saing, dan pengamanan ekonomi bukan tugas aparat keamanan semata.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 23 Tahun 2019 tentang PSDN Pasal 4",
+        "UUD NRI Tahun 1945 Pasal 27 ayat (3), Pasal 30 ayat (1) dan ayat (2), serta Pasal 33 ayat (4)",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: kedaulatan ekonomi dan UMKM lokal"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "4f014c5968c880b1ba460b9f1fabdcc11ee0b415f56074d7c5229486d384da3e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q015",
+    "questionVersion": 1,
+    "displayOrder": 15,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Di sebuah kabupaten, generasi muda semakin jarang menggunakan bahasa daerah dan meninggalkan kesenian tradisional karena dianggap kuno, sementara konten budaya dari luar negeri mendominasi ruang digital mereka. Dinas kebudayaan menyusun program berbasis komunitas: sanggar di sekolah, kanal digital berbahasa daerah, dan perekaman cerita para tetua. Dalam kerangka bela negara menghadapi ancaman nonmiliter, program tersebut berfungsi sebagai ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "sarana menaikkan kunjungan wisatawan dan pendapatan asli daerah dari sektor pariwisata budaya di kabupaten tersebut.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "upaya merawat ketahanan sosial-budaya bangsa dengan menjaga jati diri dan pewarisan budaya antargenerasi.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "pemenuhan kewajiban administratif pelestarian yang diamanatkan peraturan daerah semata.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "langkah menutup rapat akses masyarakat terhadap semua bentuk budaya asing yang masuk.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "kegiatan seremonial yang tidak berkaitan dengan ketahanan nasional maupun identitas daerah.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Ancaman nonmiliter mencakup pengikisan jati diri budaya, sehingga pelestarian bahasa dan kesenian daerah menjadi bagian bela negara.",
+      "rationale": "UU No. 23 Tahun 2019 tentang PSDN menempatkan ancaman nonmiliter sebagai tantangan yang dihadapi dengan kekuatan seluruh komponen bangsa; pergeseran nilai dan identitas budaya merupakan penerapan kategori tersebut pada kasus ini. Pasal 32 ayat (1) UUD NRI Tahun 1945 mengamanatkan negara memajukan kebudayaan nasional, sedangkan ayat (2) mengatur penghormatan terhadap bahasa daerah, dan UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan Pasal 5 menempatkan pelindungan serta pembinaan kebudayaan sebagai kewajiban negara dan masyarakat. Risiko yang dihadapi bukan kehadiran budaya asing, melainkan terputusnya pewarisan bahasa dan kesenian antargenerasi. Program berbasis komunitas yang melibatkan para tetua menjaga warisan budaya takbenda tetap hidup sehingga identitas lokal tidak punah, dan karena itu program tersebut bukan sekadar kegiatan seremonial maupun pemenuhan administrasi.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 23 Tahun 2019 tentang PSDN",
+        "UUD NRI Tahun 1945 Pasal 32 ayat (1) dan ayat (2)",
+        "UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan Pasal 5",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: keragaman budaya Nusantara sebagai ketahanan budaya"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "9b4592303a7380b31a349ad1e6fc8a995708a13cfe395d5252e752b52cceb530",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q016",
+    "questionVersion": 1,
+    "displayOrder": 16,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah rumah sakit daerah mengalami kelangkaan obat esensial karena seluruh bahan bakunya berasal dari satu negara pemasok dan terjadi gangguan distribusi global. Dinas kesehatan mengusulkan kemitraan riset dengan perguruan tinggi serta industri farmasi dalam negeri untuk memproduksi bahan baku obat prioritas, disertai penyusunan cadangan penyangga daerah. Langkah tersebut relevan dengan bela negara karena ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "membuka sumber pendapatan baru bagi rumah sakit daerah melalui kerja sama riset dengan industri farmasi.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "mengalihkan tanggung jawab penyediaan obat esensial kepada masyarakat dan industri swasta di daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menghentikan seluruh kerja sama internasional di bidang kesehatan agar pasokan dalam negeri mandiri.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "memindahkan kewajiban pemerintah pusat atas obat esensial kepada pemerintah daerah dan perguruan tinggi.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "memperkuat kemandirian rantai pasok farmasi sebagai bagian pertahanan nonmiliter.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Kemandirian rantai pasok farmasi merupakan bagian bela negara nonmiliter untuk menjaga keberlangsungan layanan dasar negara.",
+      "rationale": "UU No. 23 Tahun 2019 tentang PSDN Pasal 4 memuat kategori dan rumusan umum ancaman nonmiliter, sedangkan ketergantungan pasokan obat pada satu negara pemasok merupakan penerapan kategori itu pada sektor kesehatan. UU No. 17 Tahun 2023 tentang Kesehatan Pasal 326 ayat (1) dan ayat (2) mengarahkan upaya kemandirian serta penguatan rantai pasok farmasi nasional, termasuk bahan baku obat, sehingga ketersediaan obat tidak sepenuhnya bergantung pada pasokan luar. Pasal 27 ayat (3) UUD NRI Tahun 1945 menempatkan ikut serta dalam pembelaan negara sebagai hak dan kewajiban setiap warga negara, sedangkan Pasal 34 ayat (3) UUD NRI Tahun 1945 menegaskan negara bertanggung jawab menyediakan fasilitas pelayanan kesehatan yang layak. Kemitraan riset dengan perguruan tinggi dan industri dalam negeri membangun kapasitas nasional, bukan menutup kerja sama internasional atau memindahkan tanggung jawab negara kepada daerah dan masyarakat.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 23 Tahun 2019 tentang PSDN Pasal 4",
+        "UU No. 17 Tahun 2023 tentang Kesehatan Pasal 326 ayat (1) dan ayat (2)",
+        "UUD NRI Tahun 1945 Pasal 27 ayat (3) dan Pasal 34 ayat (3)"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: kedaulatan sektor kesehatan daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "9e35cabeb962114ce5ad163be56c641e4bb888c841451da9d32a0531447233c0",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q017",
+    "questionVersion": 1,
+    "displayOrder": 17,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang pelaku usaha kecil di sebuah kabupaten secara tertib melaporkan omzet usahanya, membayar pajak dan retribusi daerah tepat waktu, serta mengurus izin usaha sesuai ketentuan meskipun usahanya baru berkembang. Dalam kerangka bela negara, perilaku tersebut bermakna ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "ketaatan yang muncul semata-mata karena takut dikenai sanksi administrasi perpajakan daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "cara mempercepat pengurusan izin usaha di dinas terkait dengan menunjukkan kepatuhan administrasi.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "memenuhi kewajiban perpajakan sesuai ketentuan sehingga turut menopang pembiayaan negara.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "upaya menarik perhatian pemerintah daerah agar memperoleh bantuan modal bagi usaha kecilnya.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "kewajiban yang hanya dibebankan kepada pengusaha berskala besar dan badan usaha milik negara.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Memenuhi kewajiban perpajakan sesuai ketentuan menopang pembiayaan penyelenggaraan negara sehingga bernilai bela negara.",
+      "rationale": "Pasal 23A UUD NRI Tahun 1945 menegaskan pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang, sehingga tidak semua warga negara terutang pajak dan kewajiban itu timbul dari ketentuan yang berlaku bagi masing-masing wajib pajak. Pasal 27 ayat (3) UUD NRI Tahun 1945 menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Secara nilai, ketertiban memenuhi kewajiban perpajakan menopang pembiayaan pertahanan, pendidikan, kesehatan, dan infrastruktur sehingga merupakan bentuk keikutsertaan dalam bela negara; pajak tidak perlu dipaksakan menjadi salah satu jalur formal Pasal 9 ayat (2) UU No. 3 Tahun 2002 tentang Pertahanan Negara. Kewajiban itu berlaku bagi setiap wajib pajak, bukan hanya pengusaha besar, dan kepatuhan semata untuk menghindari sanksi bukan dasar yang tepat.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 23A dan Pasal 27 ayat (3)",
+        "UU No. 3 Tahun 2002 tentang Pertahanan Negara",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: kedaulatan ekonomi daerah dan UMKM lokal"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "e3d072e4bed9820933b0402d3a69d518325812368a4dc60d190edd5d1e202e0b",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q018",
+    "questionVersion": 1,
+    "displayOrder": 18,
+    "section": "TWK",
+    "topicCode": "twk_bela_negara",
+    "subtopicLabel": "Bela Negara",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah kabupaten membandingkan dua skema penyaluran cadangan pangan daerah ketika satu desa terisolasi karena jalan penghubung rusak. Skema pertama menyerahkan seluruh penyaluran kepada satu pengelola kecamatan dengan satu titik distribusi, sedangkan skema kedua menetapkan titik penyaluran di desa tetangga terdekat dengan memanfaatkan lumbung desa setempat. Dalam kerangka bela negara menghadapi ancaman nonmiliter, cara kerja sama antardesa yang paling tepat untuk menjaga akses pangan warga desa terisolasi adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "memanfaatkan lumbung desa tetangga sebagai titik penyaluran sementara melalui kesepakatan antardesa.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "menggantikan seluruh peran lembaga pangan nasional dalam pengadaan cadangan pangan kabupaten.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "menutup rapat pintu impor pangan daerah dalam segala keadaan agar produksi lokal terserap.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "memenuhi indikator kinerja tahunan dinas yang membidangi pertanian tanpa menilai akses warga desa terisolasi.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "meningkatkan volume ekspor pangan daerah sebesar-besarnya untuk menambah devisa kabupaten.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Ketahanan pangan daerah dibangun dengan kerja sama antardesa yang menjaga akses warga, termasuk ketika satu desa terisolasi.",
+      "rationale": "Pasal 33 ayat (3) UUD NRI Tahun 1945 menegaskan bumi, air, dan kekayaan alam yang terkandung di dalamnya dikuasai negara dan dipergunakan untuk sebesar-besarnya kemakmuran rakyat. UU No. 18 Tahun 2012 tentang Pangan Pasal 23 mengatur cadangan pangan pemerintah daerah sebagai instrumen menjaga ketersediaan dan keterjangkauan pangan bagi warga. UU No. 23 Tahun 2019 tentang PSDN memuat kategori dan rumusan umum ancaman nonmiliter, sedangkan daftar gangguan pasokan pangan pada kasus ini merupakan penerapan kategori tersebut oleh penulis, bukan daftar yang dinisbatkan kepada undang-undang itu. Karena kebutuhan pokok warga desa terisolasi harus tetap terjangkau, skema penyaluran yang mengandalkan lumbung desa tetangga melalui kesepakatan antardesa lebih menjamin akses pangan daripada satu titik distribusi kecamatan, penutupan impor secara mutlak, atau orientasi ekspor semata.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 18 Tahun 2012 tentang Pangan Pasal 23",
+        "UU No. 23 Tahun 2019 tentang PSDN Pasal 4",
+        "UUD NRI Tahun 1945 Pasal 33 ayat (3)",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: kedaulatan ekonomi dan ketahanan pangan daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "9fe6bc8698900fe07010ebbe556117b94f41adb2eb62e90a640fcfe009ebd62b",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q019",
+    "questionVersion": 1,
+    "displayOrder": 19,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah kabupaten menyusun rancangan Peraturan Daerah tentang pelestarian nilai gotong royong dalam penyelenggaraan pemerintahan desa. Dalam rapat penyusunan, seorang peserta berpendapat bahwa Peraturan Daerah cukup bersumber pada peraturan yang lebih tinggi saja tanpa perlu merujuk pada nilai-nilai dasar negara. Menurut UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022, pernyataan yang paling tepat mengenai kedudukan Pancasila dalam pembentukan peraturan perundang-undangan adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "pancasila hanya menjadi rujukan bagian pembukaan undang-undang dan tidak mengikat materi pasal dalam peraturan daerah kabupaten.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "pancasila berkedudukan setara dengan Peraturan Presiden dalam hierarki peraturan perundang-undangan yang berlaku.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "pancasila dapat dikesampingkan apabila daerah memiliki kearifan lokal yang berbeda dengan nilai dasar negara.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "pancasila adalah sumber segala sumber hukum negara sehingga materi muatan peraturan daerah tidak boleh bertentangan dengannya.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "pancasila hanya mengikat lembaga negara di tingkat pusat dan tidak mengikat pemerintah daerah dalam menyusun peraturan.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Pancasila adalah sumber segala sumber hukum sehingga mengikat seluruh peraturan perundang-undangan, termasuk Peraturan Daerah.",
+      "rationale": "UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan sebagaimana diubah dengan UU No. 13 Tahun 2022 Pasal 2 menempatkan Pancasila sebagai sumber segala sumber hukum negara, sejalan dengan kedudukannya dalam Pembukaan UUD NRI Tahun 1945. Pasal 5 undang-undang tersebut mengatur asas pembentukan peraturan, seperti kejelasan tujuan dan keterbukaan, sedangkan Pasal 6 mengatur asas materi muatan, seperti pengayoman dan kemanusiaan. Karena itu Peraturan Daerah pun harus selaras dengan nilai Pancasila. Kearifan lokal diakui sebagai kekayaan daerah, tetapi tidak dapat dijadikan alasan menyimpang dari nilai dasar negara, dan kewajiban ini berlaku bagi seluruh penyelenggara negara, baik di pusat maupun di daerah.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022 tentang Pembentukan Peraturan Perundang-undangan Pasal 2, Pasal 5, dan Pasal 6",
+        "UUD NRI Tahun 1945 Pembukaan alinea keempat",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: naskah peraturan daerah dan empat konsensus kebangsaan"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "36a84988e62ed05de006f0343752b66bd6fcdf27d2120fe993efdf8ad40f5fec",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q020",
+    "questionVersion": 1,
+    "displayOrder": 20,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Pemerintah pusat bersama pemerintah provinsi membangun pusat layanan kesehatan dan sekolah berasrama di sebuah pulau kecil terdepan yang berbatasan langsung dengan negara tetangga, meskipun biaya per penerima manfaat jauh lebih tinggi daripada membangun fasilitas serupa di kota. Kebijakan tersebut paling tepat mencerminkan wujud Negara Kesatuan Republik Indonesia karena ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "pembangunan di pulau terdepan semata-mata ditujukan untuk kepentingan pertahanan militer dan penjagaan garis perbatasan negara.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "anggaran daerah terdepan lebih besar sehingga harus segera diserap pada tahun berjalan agar tidak menjadi sisa lebih anggaran.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "fasilitas tersebut akan menjadi objek wisata baru bagi warga kota dan menambah pendapatan asli daerah setempat.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "pemerintah daerah berwenang menentukan sendiri lokasi pembangunan tanpa koordinasi dengan pemerintah pusat maupun provinsi.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "negara hadir sampai titik terluar wilayah demi menjaga keutuhan wilayah dan keadilan bagi seluruh warga.",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "Kehadiran negara di titik terluar wilayah menegaskan karakter NKRI yang mengutamakan keutuhan wilayah dan keadilan bagi seluruh warga.",
+      "rationale": "Pasal 25A UUD NRI Tahun 1945 menegaskan Negara Kesatuan Republik Indonesia adalah negara kepulauan yang berciri nusantara dengan wilayah dan batas-batas yang ditetapkan dengan undang-undang. Status lokasi terluar tidak dengan sendirinya menjadikan suatu daerah berstatus khusus atau istimewa, sehingga dasar hukumnya tidak terletak pada pengakuan kekhususan daerah. UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 361 mengatur koordinasi pengelolaan kawasan perbatasan antara pemerintah pusat, provinsi, dan kabupaten/kota. Pembangunan sarana dasar di pulau terdepan bukan semata urusan pertahanan militer, melainkan perwujudan keadilan sosial yang menjangkau seluruh wilayah negara, dan penyelenggaraannya tetap menuntut koordinasi pusat dan daerah.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 25A",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 361",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: NKRI dan pembangunan daerah terdepan"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "238e1e92a5e4326e6771848825ef7f53baad5ac7523a69276818b712bf4c05f3",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q021",
+    "questionVersion": 1,
+    "displayOrder": 21,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Dua desa yang dihuni kelompok etnis berbeda berselisih mengenai batas tanah ulayat. Warga masing-masing desa bersikeras mempertahankan klaim berdasarkan riwayat leluhur, dan ketegangan mulai meningkat. Pemerintah kabupaten menempuh penyelesaian melalui musyawarah yang melibatkan tokoh adat kedua desa, perangkat kecamatan, serta pemetaan partisipatif batas wilayah. Penyelesaian tersebut paling tepat mencerminkan nilai Bhinneka Tunggal Ika karena ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "menyeragamkan aturan batas tanah dengan meniadakan hukum adat kedua desa agar sengketa segera selesai.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "musyawarah yang menghargai keberadaan kedua kelompok sehingga perbedaan disatukan tanpa meniadakan identitas.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "membiarkan kedua desa menyelesaikan sendiri perselisihan agar pemerintah kabupaten tidak dianggap memihak salah satu pihak.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "memenangkan klaim desa yang jumlah warganya lebih banyak tanpa musyawarah dengan tokoh adat kedua desa.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "memindahkan seluruh warga salah satu desa ke lokasi baru agar batas wilayah menjadi jelas dan pasti.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Bhinneka Tunggal Ika menuntut penyelesaian perbedaan melalui musyawarah yang mengakui keberadaan setiap kelompok.",
+      "rationale": "Pasal 36A UUD NRI Tahun 1945 menegaskan Lambang Negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika, yang bermakna berbeda-beda tetapi tetap satu. Pasal 18B ayat (2) UUD NRI Tahun 1945 mengakui kesatuan masyarakat hukum adat beserta hak tradisionalnya sepanjang masih hidup, sesuai dengan perkembangan masyarakat, dan sesuai dengan prinsip Negara Kesatuan Republik Indonesia, serta pengakuannya diatur dalam undang-undang. UU No. 23 Tahun 2014 tentang Pemerintahan Daerah membedakan pemeliharaan ketertiban umum pada Pasal 12 ayat (1) huruf e dari penanganan konflik sosial pada Pasal 25(1) huruf d. Pemetaan partisipatif dalam kasus ini merupakan bahan musyawarah, bukan putusan tentang hak atas tanah. Karena itu musyawarah yang melibatkan tokoh adat merawat keragaman sekaligus menjaga persatuan, sedangkan penyeragaman, pembiaran, atau pemindahan warga meniadakan hak dan memperbesar perpecahan.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 36A dan Pasal 18B ayat (2)",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 12 ayat (1) huruf e dan Pasal 25(1) huruf d",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: keragaman budaya dan kerukunan antardesa"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "e193070ea0f4a9f38c78e0168b0d723820adf5587e965394c8ca4fe5a6144eb8",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q022",
+    "questionVersion": 1,
+    "displayOrder": 22,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang anggota dewan di sebuah kabupaten menyatakan dalam rapat bahwa tugas Dewan Perwakilan Rakyat Daerah hanya memberikan persetujuan atas rancangan anggaran pendapatan dan belanja daerah, sehingga pertanyaan warga mengenai pelaksanaan program pembangunan bukan bagian dari tugas dewan. Pernyataan yang paling tepat mengenai kedudukan dan fungsi Dewan Perwakilan Rakyat Daerah berdasarkan UUD NRI Tahun 1945 dan UU No. 23 Tahun 2014 tentang Pemerintahan Daerah adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "dewan Perwakilan Rakyat Daerah menjalankan fungsi pembentukan Peraturan Daerah, fungsi anggaran, dan fungsi pengawasan.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "dewan Perwakilan Rakyat Daerah hanya menjalankan fungsi anggaran karena fungsi legislasi dilaksanakan pemerintah daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "dewan Perwakilan Rakyat Daerah berkedudukan sebagai bagian dari pemerintah daerah sehingga tidak dapat mengawasi kepala daerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "dewan Perwakilan Rakyat Daerah menjalankan fungsi pengawasan hanya apabila diminta oleh pemerintah pusat atau gubernur.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "dewan Perwakilan Rakyat Daerah berwenang memberhentikan kepala daerah tanpa proses hukum sebagai fungsi pengawasan.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Dewan Perwakilan Rakyat Daerah menjalankan tiga fungsi utama, yaitu pembentukan Peraturan Daerah, fungsi anggaran, dan fungsi pengawasan.",
+      "rationale": "Pasal 18 ayat (3) UUD NRI Tahun 1945 menyatakan pemerintahan daerah provinsi, kabupaten, dan kota memiliki Dewan Perwakilan Rakyat Daerah yang anggota-anggotanya dipilih melalui pemilihan umum. UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 149 menetapkan tiga fungsi Dewan Perwakilan Rakyat Daerah, yaitu pembentukan Peraturan Daerah Kabupaten/Kota, anggaran, dan pengawasan, sedangkan Pasal 153 mengarahkan pengawasan pada pelaksanaan Peraturan Daerah dan ketentuan lain mengenai anggaran pendapatan dan belanja daerah. Pertanyaan warga mengenai pelaksanaan program pembangunan karena itu berada pada ranah fungsi pengawasan terhadap pelaksanaan Peraturan Daerah dan anggaran, bukan di luar tugas dewan. Pengawasan itu tidak menghapus kedudukan kepala daerah sebagai pemegang kekuasaan pemerintahan daerah, dan pemberhentian kepala daerah hanya dapat dilakukan melalui mekanisme hukum, bukan atas kehendak dewan semata.",
+      "optionRationales": null,
+      "references": [
+        "UUD NRI Tahun 1945 Pasal 18 ayat (3)",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah Pasal 149 dan Pasal 153",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: pemerintahan daerah pasca-amandemen UUD NRI 1945"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "07bf2a922eb897c0073035ade6fc68f9db83343a6917a1e90e9a90d0fa3a469c",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q023",
+    "questionVersion": 1,
+    "displayOrder": 23,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah kabupaten menyusun rencana pembangunan tahunan melalui forum musyawarah yang diikuti wakil warga dari setiap desa. Usulan warga dibahas bersama dinas teknis dan dewan, perbedaan pendapat diselesaikan dengan mencari titik temu, dan keputusan bersama diambil melalui kesepakatan forum. Praktik tersebut paling tepat mencerminkan pengamalan Pancasila terutama pada sila ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "pertama, karena perencanaan pembangunan berpijak pada nilai ketuhanan dan kejujuran seluruh aparatur pemerintah daerah",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "kedua, karena musyawarah menegaskan kemanusiaan yang adil dan beradab bagi seluruh warga di setiap desa",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "keempat, karena keputusan bersama diambil melalui musyawarah yang mengutamakan hikmat kebijaksanaan",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "ketiga, karena kesepakatan yang dicapai menegaskan persatuan seluruh desa dalam wilayah kabupaten tersebut",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "kelima, karena hasil perencanaan dijamin mewujudkan keadilan sosial bagi seluruh rakyat di daerah itu",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Musyawarah perencanaan pembangunan adalah pengamalan sila keempat, yaitu kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan.",
+      "rationale": "Sila keempat Pancasila menuntut pengambilan keputusan publik melalui musyawarah yang mengikutsertakan rakyat dan dapat dipertanggungjawabkan, sesuai dengan Pembukaan UUD NRI Tahun 1945 alinea keempat. UU No. 25 Tahun 2004 tentang Sistem Perencanaan Pembangunan Nasional Pasal 22 menempatkan musyawarah perencanaan pembangunan sebagai forum penyelarasan usulan masyarakat dengan prioritas daerah, sedangkan UU No. 23 Tahun 2014 tentang Pemerintahan Daerah menempatkan forum itu sebagai bagian penyelenggaraan pemerintahan daerah. Sila kelima memang menekankan hasil yang berkeadilan, tetapi penanda utama pada kasus tersebut adalah mekanisme pengambilan keputusan melalui musyawarah yang mengutamakan hikmat kebijaksanaan, bukan hal lain yang menyertai proses itu.",
+      "optionRationales": null,
+      "references": [
+        "Pancasila sila keempat dan UUD NRI Tahun 1945 Pembukaan alinea keempat",
+        "UU No. 25 Tahun 2004 tentang Sistem Perencanaan Pembangunan Nasional Pasal 22",
+        "UU No. 23 Tahun 2014 tentang Pemerintahan Daerah"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: musyawarah perencanaan pembangunan daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "e8aea9cd8715214275f1e1989eecec3df014d8a271bcfd105952652968419f65",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q024",
+    "questionVersion": 1,
+    "displayOrder": 24,
+    "section": "TWK",
+    "topicCode": "twk_empat_konsensus",
+    "subtopicLabel": "Empat Konsensus Kebangsaan",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Sebuah kabupaten menyusun rancangan Peraturan Daerah tentang retribusi pelayanan persampahan. Sekelompok warga pengguna layanan yang terdampak meminta ikut memberi masukan, tetapi panitia menyatakan bahwa penyusunan peraturan adalah kewenangan pemerintah daerah dan dewan sehingga masyarakat tidak perlu dilibatkan. Berdasarkan UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022, pernyataan yang paling tepat mengenai permintaan kelompok warga tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "masyarakat hanya boleh memberi masukan setelah peraturan daerah ditetapkan dan diundangkan dalam lembaran daerah kabupaten.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "warga terdampak berhak memberi masukan lisan dan/atau tertulis pada setiap tahap sebagai bahan pertimbangan pembentuk peraturan.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "masyarakat dapat dilibatkan hanya jika diundang secara resmi oleh pimpinan dewan perwakilan rakyat daerah kabupaten.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "partisipasi masyarakat dinilai bersifat sukarela bagi pemerintah daerah sehingga permintaan kelompok warga itu sah untuk ditolak tanpa penjelasan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "masukan masyarakat hanya diperlukan untuk peraturan yang menyangkut anggaran pendapatan dan belanja daerah kabupaten.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022 menjamin hak warga terdampak memberi masukan dalam pembentukan peraturan perundang-undangan.",
+      "rationale": "UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan sebagaimana diubah dengan UU No. 13 Tahun 2022 Pasal 96 ayat (1) sampai ayat (3) menyatakan masyarakat berhak memberikan masukan secara lisan dan/atau tertulis dalam setiap tahap pembentukan peraturan perundang-undangan, dan pembentuk peraturan wajib memfasilitasi serta menindaklanjuti masukan tersebut. Hak itu berbeda dari kewajiban menerima usul: masukan wajib didengar dan dipertimbangkan, tetapi tidak setiap usul harus diadopsi menjadi norma. Pasal 96 ayat (7) dan ayat (8) menggunakan kata dapat untuk penjelasan mengenai hasil pembahasan masukan, sehingga tidak ada kewajiban menindaklanjuti setiap usul dalam forum tertentu. Karena itu alasan bahwa penyusunan peraturan sepenuhnya kewenangan pemerintah daerah dan dewan tidak dapat dipertahankan.",
+      "optionRationales": null,
+      "references": [
+        "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022 tentang Pembentukan Peraturan Perundang-undangan Pasal 96 ayat (1)–(3) dan ayat (7)–(8)",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: partisipasi warga dalam penyusunan peraturan daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "581af1d30f7c7ba81f8de319476460036ceffbf73a0afe3e197f662e79bf4269",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q025",
+    "questionVersion": 1,
+    "displayOrder": 25,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang staf tata usaha menyusun surat undangan rapat koordinasi bagi para kepala sekolah di lingkungan dinas pendidikan kabupaten. Kalimat penutup surat yang paling tepat sesuai kaidah bahasa Indonesia dan etika naskah dinas pemerintah daerah adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Atas perhatiannya kami ucapkan terima kasih banyak-banyak sekali atas kehadirannya.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "Demikian dulu surat ini kami buat, harap maklum apa adanya.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Sekian dulu ya, nanti kami hubungi lagi kalau ada perubahan jadwal rapat.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Atas perhatian dan kehadiran Bapak/Ibu, kami sampaikan terima kasih.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "Kami tunggu kehadiran Bapak/Ibu, jangan lupa datang tepat waktu ke aula dinas.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Penutup surat dinas menggunakan ragam resmi, baku, ringkas, dan santun.",
+      "rationale": "EYD Edisi V mengatur ejaan dan pemilihan bentuk baku, sehingga bentuk seperti terima kasih banyak-banyak dan pengulangan yang mubazir tidak sesuai kaidah ragam resmi. Kesantunan penutup surat dinas tidak bersumber pada larangan eksplisit atas frasa tertentu, melainkan pada tuntutan ragam surat resmi yang ringkas, jelas, dan menghormati penerima surat, sebagaimana diatur dalam pedoman tata naskah dinas pemerintah daerah, antara lain Permendagri No. 1 Tahun 2023. Kalimat Atas perhatian dan kehadiran Bapak/Ibu, kami sampaikan terima kasih memenuhi ketiga tuntutan itu, sedangkan ragam tidak resmi, pengulangan mubazir, dan kalimat yang bersifat memerintah tidak layak dipakai dalam surat-menyurat dinas.",
+      "optionRationales": null,
+      "references": [
+        "EYD Edisi V kaidah penulisan kata dan ragam resmi",
+        "Permendagri No. 1 Tahun 2023 tentang Tata Naskah Dinas di Lingkungan Pemerintah Daerah",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: naskah dinas pemerintah daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "8a17a2258e4a2db2767c6011f9ea2a7482265faca8ec3faf4554d8d16cd1f626",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q026",
+    "questionVersion": 1,
+    "displayOrder": 26,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Cermati kalimat tidak efektif dalam draf laporan dinas berikut!\n\"Adapun berkas-berkas persyaratan yang mana harus dilengkapi oleh para pemohon adalah bertujuan agar supaya proses penerbitan izin menjadi lebih cepat.\"\n\nPerbaikan yang paling tepat agar kalimat tersebut menjadi kalimat efektif adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Para pemohon harus melengkapi berkas persyaratan agar proses penerbitan izin menjadi lebih cepat.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "B",
+        "text": "Adapun berkas persyaratan yang harus dilengkapi pemohon adalah bertujuan supaya proses penerbitan izin lebih cepat.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "Adapun berkas-berkas persyaratan yang dilengkapi para pemohon bertujuan agar supaya proses penerbitan izin cepat.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "Berkas persyaratan harus dilengkapi oleh para pemohon adalah agar supaya proses penerbitan izin menjadi lebih cepat.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "Untuk melengkapi berkas-berkas persyaratan yang mana, maka proses penerbitan izin menjadi lebih cepat.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Kalimat efektif menghindari kata mubazir sehingga pelaku dan predikatnya jelas dan maksudnya langsung dipahami.",
+      "rationale": "Pedoman kalimat efektif Badan Bahasa menuntut pelaku dan predikat yang jelas serta penghindaran kemubaziran, bukan mensyaratkan setiap kalimat memiliki keterangan. Bentuk yang mana, rangkaian adapun ... adalah bertujuan, dan agar supaya merupakan pemborosan kata yang mengaburkan makna sekaligus menutupi pelaku tindakan dalam kalimat tersebut. Kalimat Para pemohon harus melengkapi berkas persyaratan agar proses penerbitan izin menjadi lebih cepat menempatkan pelaku dan predikat secara tegas serta memakai konjungsi tujuan yang baku, sehingga maksudnya tersampaikan tanpa pengulangan yang tidak perlu.",
+      "optionRationales": null,
+      "references": [
+        "Badan Bahasa, buku penyuluhan Kalimat, kaidah kalimat efektif",
+        "EYD Edisi V kaidah penulisan kata",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: penyuntingan naskah dinas pemerintah daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "e37b181b210fe0fc1df6044937070dab96a5cfc05874a90caa30b67d2d02673a",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q027",
+    "questionVersion": 1,
+    "displayOrder": 27,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang penyunting naskah dinas memeriksa penulisan bentuk terikat dan kata depan pada draf laporan kerja sama antardaerah berikut.\n(1) kerja sama antarkabupaten\n(2) pasca bencana\n(3) di kantor kecamatan\n(4) antar kota\n\nPenulisan yang sesuai dengan kaidah EYD Edisi V adalah nomor ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "(1) dan (4)",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "(2) dan (3)",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "(2) dan (4)",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "(3) dan (4)",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "(1) dan (3)",
+        "image": null,
+        "points": 5
+      }
+    ],
+    "explanation": {
+      "summary": "EYD Edisi V menuliskan bentuk terikat seperti antar- dan pasca- serangkai, sedangkan kata depan di ditulis terpisah.",
+      "rationale": "EYD Edisi V mengatur bahwa bentuk terikat antar- dan pasca- ditulis serangkai dengan kata yang mengikutinya, sehingga bentuk yang benar adalah antarkabupaten dan pascabencana, bukan antar kabupaten atau pasca bencana. Sebaliknya, kata depan di yang menyatakan tempat ditulis terpisah dari kata yang mengikutinya, seperti pada frasa di kantor kecamatan, berbeda dari awalan di- yang ditulis serangkai seperti pada kata disampaikan. Dengan demikian penulisan yang sesuai kaidah adalah nomor (1) dan (3), sedangkan nomor (4) perlu diperbaiki menjadi antarkota. Ketepatan penulisan ini penting dalam naskah dinas karena kesalahan bentuk dapat menimbulkan tafsir berbeda atas maksud surat dan menurunkan kewibawaan dokumen resmi.",
+      "optionRationales": null,
+      "references": [
+        "EYD Edisi V kaidah penulisan bentuk terikat",
+        "EYD Edisi V kaidah penulisan kata depan",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: EYD Edisi V pada naskah dinas pemerintah daerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "3b5e7425fb1681261f3a2b69d99f889561491883a5ae7bbfff4fbafc38f72f30",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q028",
+    "questionVersion": 1,
+    "displayOrder": 28,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "sulit",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Bacalah paragraf berikut dengan saksama!\n\"Pemerintah daerah di berbagai wilayah berlomba meningkatkan mutu layanan pendidikan, tetapi capaiannya sangat timpang. Kabupaten dengan kapasitas fiskal tinggi mampu menyediakan sekolah berfasilitas lengkap dan guru berkompetensi baik, sementara kabupaten dengan pendapatan asli daerah rendah masih kekurangan ruang kelas dan tenaga pengajar. Transfer ke daerah membantu menutup sebagian kesenjangan itu, tetapi besarnya kebutuhan setiap daerah berbeda sehingga dampaknya tidak seragam. Tanpa penajaman sasaran alokasi, kebijakan pemerataan berisiko hanya memperbaiki daerah yang keadaannya sudah lebih baik.\"\n\nIde pokok paragraf tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "kabupaten dengan kapasitas fiskal tinggi selalu memiliki sekolah berfasilitas lengkap dan guru berkompetensi baik.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "mutu layanan pendidikan antardaerah masih timpang sehingga alokasi bantuan perlu lebih tepat sasaran.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "C",
+        "text": "transfer ke daerah merupakan satu-satunya cara menutup kesenjangan mutu pendidikan antardaerah.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "semua daerah mengalami kekurangan ruang kelas dan tenaga pengajar meski kapasitas fiskalnya berbeda.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "kebijakan pemerataan pendidikan sebaiknya dihentikan karena tidak berdampak pada daerah mana pun.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Ide pokok adalah inti pembicaraan seluruh paragraf, bukan salah satu kalimat penjelasnya.",
+      "rationale": "Kalimat pertama paragraf menyatakan peningkatan mutu layanan pendidikan antardaerah masih timpang, kalimat kedua dan ketiga menjelaskan sebabnya berupa perbedaan kapasitas fiskal serta belum seragamnya dampak transfer ke daerah, dan kalimat terakhir menyebut risiko alokasi yang tidak tepat sasaran. Rangkaian bukti kalimat itu menunjukkan bahwa inti pembicaraan paragraf adalah ketimpangan mutu layanan pendidikan antardaerah beserta persoalan ketepatan sasaran alokasi. Pilihan lain tidak didukung kalimat mana pun dalam paragraf: ada yang mengangkat satu kalimat penjelas menjadi gagasan utama, ada yang melebih-lebihkan peran transfer ke daerah, dan ada yang menambahkan simpulan yang tidak dinyatakan bacaan.",
+      "optionRationales": null,
+      "references": [
+        "Badan Bahasa, buku penyuluhan Kalimat, kaidah keterbacaan paragraf",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: layanan pendidikan publik antardaerah"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "91693431c41ffe68f2951d6c67f5e5fb744fb22f3ae70a34d53628ad1e2e41e2",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q029",
+    "questionVersion": 1,
+    "displayOrder": 29,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "sedang",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Cermati paragraf berikut!\n\"Sejumlah kabupaten mulai membuka data penerimaan dan belanja daerah melalui portal yang dapat diakses warga. Di daerah yang portalnya rutin dimutakhirkan dan disertai penjelasan ringkas, pertanyaan warga pada forum musyawarah berkurang karena informasi dasar sudah tersedia. Sebaliknya, di daerah yang hanya mengunggah dokumen sekali setahun tanpa penjelasan, warga tetap merasa tidak memperoleh gambaran penggunaan anggaran meskipun dokumennya tersedia. Pelibatan warga dalam membaca data juga menentukan: daerah yang menyelenggarakan kelas literasi anggaran melaporkan kualitas masukan warga yang lebih tajam.\"\n\nSimpulan yang paling tepat berdasarkan isi paragraf tersebut adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "setiap daerah wajib mengunggah dokumen anggaran setiap hari agar warga merasa puas dengan keterbukaan informasi itu.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "warga tidak mampu memahami anggaran daerah tanpa bantuan pemerintah pusat dan pendampingan dari lembaga swadaya masyarakat.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "keterbukaan anggaran bermanfaat bagi partisipasi warga bila data mutakhir, penjelasan jelas, dan warga mampu membaca data.",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "D",
+        "text": "portal anggaran daerah tidak berpengaruh terhadap partisipasi warga dalam forum musyawarah pembangunan kecamatan.",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "E",
+        "text": "kelas literasi anggaran hanya diperlukan di daerah dengan kapasitas fiskal tinggi dan anggaran daerah yang besar.",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Simpulan harus mencakup keseluruhan isi paragraf, bukan menambahkan tuntutan atau membalik maknanya.",
+      "rationale": "Paragraf membandingkan dua keadaan: daerah yang memutakhirkan data disertai penjelasan ringkas mengalami berkurangnya pertanyaan warga, sedangkan daerah yang hanya mengunggah dokumen sekali setahun tanpa penjelasan tidak memperoleh manfaat serupa. Kalimat terakhir menambahkan faktor kemampuan warga membaca data melalui kelas literasi anggaran. Simpulan yang tepat karena itu harus merangkum ketiga unsur yang dibuktikan kalimat-kalimat paragraf tersebut, yaitu kemutakhiran data, kejelasan penjelasan, dan kemampuan warga membaca data. Pilihan lain tidak didukung bacaan: ada yang menambah kewajiban yang tidak dinyatakan, ada yang menyimpang dari isi kalimat, dan ada yang mengangkat satu contoh menjadi kesimpulan menyeluruh.",
+      "optionRationales": null,
+      "references": [
+        "Badan Bahasa, buku penyuluhan Kalimat, kaidah penyimpulan paragraf",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: transparansi anggaran daerah dan APBD"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "89c7e66220b37a5d511d863811d568caee2ff1c9e32488899cbc9de1cd231d8e",
+      "defects": []
+    }
+  },
+  {
+    "id": "skd-2026-p3-q030",
+    "questionVersion": 1,
+    "displayOrder": 30,
+    "section": "TWK",
+    "topicCode": "twk_bahasa_indonesia",
+    "subtopicLabel": "Bahasa Indonesia",
+    "difficulty": "mudah",
+    "mathFormat": "plain",
+    "stimulusGroupId": null,
+    "stem": "Seorang staf menyunting naskah dinas dan menemukan beberapa kata yang perlu diseragamkan penulisannya. Kelompok kata yang seluruhnya baku menurut KBBI dan EYD Edisi V adalah ....",
+    "stemImages": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "frekwensi, jadwal, ijin, silahkan, praktek",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "B",
+        "text": "frekuensi, jadual, izin, silahkan, praktek",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "C",
+        "text": "frekwensi, jadual, ijin, silakan, praktik",
+        "image": null,
+        "points": 0
+      },
+      {
+        "key": "D",
+        "text": "frekuensi, jadwal, izin, silakan, praktik",
+        "image": null,
+        "points": 5
+      },
+      {
+        "key": "E",
+        "text": "frekuensi, jadwal, ijin, silakan, praktek",
+        "image": null,
+        "points": 0
+      }
+    ],
+    "explanation": {
+      "summary": "Kata baku dalam naskah dinas mengikuti bentuk yang tercantum dalam KBBI dan kaidah EYD Edisi V.",
+      "rationale": "KBBI menjadi acuan leksikal bentuk baku, sehingga kelompok kata yang seluruhnya baku adalah frekuensi, jadwal, izin, silakan, dan praktik. Bentuk frekwensi, jadual, ijin, silahkan, dan praktek merupakan varian yang tidak termasuk bentuk baku pada kamus resmi tersebut. EYD Edisi V menghendaki ragam resmi memakai bentuk baku agar naskah dinas memiliki keseragaman, ketepatan makna, dan kewibawaan sebagai dokumen resmi negara. Penyuntingan naskah dinas menuntut pemeriksaan setiap kata pada kamus resmi, bukan sekadar menyesuaikan diri dengan kebiasaan penutur di lingkungan kerja.",
+      "optionRationales": null,
+      "references": [
+        "KBBI sebagai rujukan bentuk baku",
+        "EYD Edisi V kaidah penulisan kata",
+        "KepmenPANRB No. 674 Tahun 2026 Lampiran I huruf F"
+      ],
+      "images": []
+    },
+    "provenance": {
+      "originType": "original_authored",
+      "sourceFile": null,
+      "sourceSha256": null,
+      "sourcePage": null,
+      "sourceQuestionNumber": null,
+      "referenceNotes": "Original 2026 TWK item for Paket 3, thematic seed: penyeragaman kata baku pada naskah dinas"
+    },
+    "publicationEligibility": {
+      "status": "cleared_original",
+      "licenseBasis": "original_work",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reviewedBy": "author-p3-twk",
+      "reviewedAt": "2026-12-12T03:05:00Z",
+      "notes": "100% original authored item"
+    },
+    "qualityReview": {
+      "status": "approved",
+      "kisiKisi2026Aligned": true,
+      "factCheckedBy": "gpt-6.3-astra-review+deepseek-fix",
+      "factCheckedAt": "2026-12-12T04:15:00Z",
+      "dedupNormalizedHash": "57ea5b45665fcf063217cd2f5102637aa6f290a02ec27a68047c6a08df8e6776",
+      "defects": []
+    }
+  }
+]
