@@ -2,6 +2,7 @@ import { redirect } from "react-router";
 import { auth } from "~/lib/auth.server";
 import { isGuestRequest } from "~/lib/guest.server";
 import { errorJson, sanitizeReturnTo } from "~/lib/http.server";
+import { ServiceError } from "~/services/errors.server";
 
 export type AuthSession = NonNullable<
   Awaited<ReturnType<typeof auth.api.getSession>>
@@ -76,6 +77,64 @@ export async function requireApiUser(
       "SIGN_IN_REQUIRED",
       "Silakan masuk terlebih dahulu."
     );
+  }
+  return session;
+}
+
+/**
+ * Administrative allow-list. `ADMIN_EMAILS` is a comma-separated list matched
+ * case-insensitively; when it is unset/blank the local development & test
+ * environments grant admin to every signed-in user, and production denies.
+ */
+export function isAdminUser(email: string): boolean {
+  const configured = (process.env.ADMIN_EMAILS ?? "")
+    .split(",")
+    .map((entry) => entry.trim().toLowerCase())
+    .filter((entry) => entry.length > 0);
+
+  const normalizedEmail = email.trim().toLowerCase();
+  if (configured.length > 0) {
+    return configured.includes(normalizedEmail);
+  }
+
+  return (
+    process.env.ALLOW_DEV_LOGIN === "true" || process.env.NODE_ENV === "test"
+  );
+}
+
+/**
+ * Page guard for admin screens: redirects unauthenticated visitors to
+ * `/masuk?next=...` and rejects authenticated non-admins with a 403.
+ */
+export async function requireAdminPageUser(
+  request: Request
+): Promise<AuthSession> {
+  const session = await requirePageUser(request);
+  if (!isAdminUser(session.user.email)) {
+    throw new Response(
+      "Akses ditolak. Halaman ini khusus administrator.",
+      {
+        status: 403,
+        headers: {
+          "Content-Type": "text/plain; charset=utf-8",
+          "Cache-Control": "private, no-store",
+        },
+      }
+    );
+  }
+  return session;
+}
+
+/**
+ * API guard for admin endpoints: 401 for unauthenticated callers, 403 for
+ * authenticated non-admins.
+ */
+export async function requireAdminApiUser(
+  request: Request
+): Promise<AuthSession> {
+  const session = await requireApiUser(request);
+  if (!isAdminUser(session.user.email)) {
+    throw new ServiceError(403, "FORBIDDEN", "Akses khusus administrator.");
   }
   return session;
 }

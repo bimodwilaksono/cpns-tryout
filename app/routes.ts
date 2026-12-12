@@ -30,6 +30,15 @@ export default [
   ),
   route("api/results/:attemptId/pdf", "routes/api.results.$attemptId.pdf.ts"),
   route("api/assets/:assetId", "routes/api.assets.$assetId.ts"),
+  route("api/admin/packages", "routes/api.admin.packages.ts"),
+  route(
+    "api/admin/packages/:packageVersionId",
+    "routes/api.admin.packages.$packageVersionId.ts"
+  ),
+  route(
+    "api/admin/packages/:packageVersionId/export",
+    "routes/api.admin.packages.$packageVersionId.export.ts"
+  ),
   route("tryout/tamu", "routes/tryout.tamu.tsx"),
   route("tryout/:attemptId", "routes/tryout.$attemptId.tsx"),
   route(
@@ -41,5 +50,6 @@ export default [
     route("paket/:packageKey", "routes/_app.paket.$packageKey.tsx"),
     route("riwayat", "routes/_app.riwayat._index.tsx"),
     route("riwayat/:attemptId/hasil", "routes/_app.riwayat.$attemptId.hasil.tsx"),
+    route("admin/paket", "routes/_app.admin.paket.tsx"),
   ]),
 ] satisfies RouteConfig;

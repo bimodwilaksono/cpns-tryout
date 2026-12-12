@@ -4,18 +4,20 @@ import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { ChevronDown, Info, LogIn, LogOut } from "lucide-react";
 import type { Route } from "./+types/_app";
 import { authClient } from "~/lib/auth-client";
-import { requirePageViewer } from "~/lib/session.server";
+import { isAdminUser, requirePageViewer } from "~/lib/session.server";
 
 export async function loader({ request }: Route.LoaderArgs) {
   const viewer = await requirePageViewer(request);
   if (viewer.kind === "guest") {
     return {
       isGuest: true as const,
+      isAdmin: false,
       user: null,
     };
   }
   return {
     isGuest: false as const,
+    isAdmin: isAdminUser(viewer.user.email),
     user: {
       id: viewer.user.id,
       name: viewer.user.name,
@@ -26,7 +28,7 @@ export async function loader({ request }: Route.LoaderArgs) {
 }
 
 export default function AppShellLayout({ loaderData }: Route.ComponentProps) {
-  const { isGuest, user } = loaderData;
+  const { isGuest, isAdmin, user } = loaderData;
   const navigate = useNavigate();
   const [signingOut, setSigningOut] = useState(false);
 
@@ -85,6 +87,20 @@ export default function AppShellLayout({ loaderData }: Route.ComponentProps) {
               >
                 Riwayat
               </NavLink>
+              {isAdmin && (
+                <NavLink
+                  to="/admin/paket"
+                  className={({ isActive }) =>
+                    `relative py-1 text-sm font-medium transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-[2.5px] after:bg-[var(--accent-coral)] ${
+                      isActive
+                        ? "text-white"
+                        : "text-[var(--brand-navy-ink)] hover:text-white after:content-none"
+                    }`
+                  }
+                >
+                  Bank Soal
+                </NavLink>
+              )}
             </nav>
           </div>
 
