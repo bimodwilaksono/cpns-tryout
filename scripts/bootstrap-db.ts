@@ -5,7 +5,17 @@ import { createDb } from "../app/db";
 import { seedRules2026 } from "./seed-rules-2026";
 import { publishPackage } from "./publish-package";
 
-const PACKAGE_PATH = "content/packages/skd-2026-p1/package.v1.0.0.json";
+const PACKAGES_ROOT = path.resolve("content/packages");
+
+function listPackageFiles(): string[] {
+  if (!fs.existsSync(PACKAGES_ROOT)) return [];
+  return fs
+    .readdirSync(PACKAGES_ROOT, { withFileTypes: true })
+    .filter((d) => d.isDirectory())
+    .map((d) => path.join(PACKAGES_ROOT, d.name, "package.v1.0.0.json"))
+    .filter((p) => fs.existsSync(p))
+    .sort();
+}
 
 async function main() {
   const { db, pool } = createDb();
@@ -16,9 +26,14 @@ async function main() {
     await seedRules2026(db);
     console.log("[bootstrap] rules seeded");
 
-    const pkg = JSON.parse(fs.readFileSync(path.resolve(PACKAGE_PATH), "utf-8"));
-    const res = await publishPackage(db, pkg, { assetsBaseDir: process.cwd() });
-    console.log(`[bootstrap] package ${res.status} (${res.packageVersionId})`);
+    const packageFiles = listPackageFiles();
+    for (const filePath of packageFiles) {
+      const pkg = JSON.parse(fs.readFileSync(filePath, "utf-8"));
+      const res = await publishPackage(db, pkg, { assetsBaseDir: process.cwd() });
+      console.log(
+        `[bootstrap] ${pkg.package.packageId} ${res.status} (${res.packageVersionId})`
+      );
+    }
   } finally {
     await pool.end();
   }

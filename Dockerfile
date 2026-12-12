@@ -14,11 +14,11 @@ WORKDIR /app
 ENV NODE_ENV=production \
     PORT=3000 \
     APP_TIMEZONE=Asia/Jakarta \
-    PRIVATE_ASSETS_DIR=/app/content/packages/skd-2026-p1/assets
+    PRIVATE_ASSETS_DIR=/app/content
 COPY --from=deps /app/node_modules ./node_modules
 COPY --from=build /app/build ./build
 COPY drizzle ./drizzle
-COPY content/packages/skd-2026-p1 ./content/packages/skd-2026-p1
+COPY content ./content
 COPY scripts ./scripts
 COPY app ./app
 COPY package.json tsconfig.json ./

@@ -7,16 +7,19 @@ const DEFAULT_PACKAGE_DIR = path.resolve(
   "content/packages/skd-2026-p1"
 );
 
-function buildPackageMetadata() {
+function buildPackageMetadata(opts: {
+  packageId: string;
+  title: string;
+  description: string;
+}) {
   return {
     $schema: "https://tryoutcpns.local/schemas/skd-package.v1.json",
     schemaVersion: "1.0.0",
     package: {
-      packageId: "skd-2026-p1",
+      packageId: opts.packageId,
       version: "1.0.0",
-      title: "Simulasi SKD CPNS 2026 — Paket 1",
-      description:
-        "Paket simulasi lengkap 110 soal sesuai KepmenPANRB Nomor 674 Tahun 2026.",
+      title: opts.title,
+      description: opts.description,
       language: "id" as const,
       status: "published" as const,
       regulationRef: {
@@ -122,12 +125,32 @@ function readPartQuestions(partPath: string): PackageQuestion[] {
 function main(): void {
   const args = process.argv.slice(2);
   let pkgDir = DEFAULT_PACKAGE_DIR;
+  let packageId: string | undefined;
+  let title: string | undefined;
+  let description: string | undefined;
 
   for (let i = 0; i < args.length; i++) {
     if (args[i] === "--dir" && args[i + 1]) {
       pkgDir = path.resolve(args[++i]);
+    } else if (args[i] === "--package-id" && args[i + 1]) {
+      packageId = args[++i];
+    } else if (args[i] === "--title" && args[i + 1]) {
+      title = args[++i];
+    } else if (args[i] === "--description" && args[i + 1]) {
+      description = args[++i];
     }
   }
+
+  const resolvedPackageId = packageId ?? path.basename(pkgDir);
+  const pkgNumMatch = resolvedPackageId.match(/p(\d+)$/i);
+  const resolvedTitle =
+    title ??
+    (pkgNumMatch
+      ? `Simulasi SKD CPNS 2026 — Paket ${pkgNumMatch[1]}`
+      : `Simulasi SKD CPNS 2026 — ${resolvedPackageId}`);
+  const resolvedDescription =
+    description ??
+    "Paket simulasi lengkap 110 soal sesuai KepmenPANRB Nomor 674 Tahun 2026.";
 
   const partsDir = path.join(pkgDir, "parts");
   const twk = readPartQuestions(path.join(partsDir, "twk-30.json"));
@@ -140,7 +163,11 @@ function main(): void {
   }));
 
   const assembled = {
-    ...buildPackageMetadata(),
+    ...buildPackageMetadata({
+      packageId: resolvedPackageId,
+      title: resolvedTitle,
+      description: resolvedDescription,
+    }),
     questions: combined,
   };
 
