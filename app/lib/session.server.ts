@@ -2,8 +2,11 @@ import { redirect } from "react-router";
 import { auth } from "~/lib/auth.server";
 import { isGuestRequest } from "~/lib/guest.server";
 import { errorJson, sanitizeReturnTo } from "~/lib/http.server";
+import { createLogger } from "~/lib/logger.server";
 import { loadDotEnvIfNeeded } from "~/lib/s3.server";
 import { ServiceError } from "~/services/errors.server";
+
+const log = createLogger("auth");
 
 export type AuthSession = NonNullable<
   Awaited<ReturnType<typeof auth.api.getSession>>
@@ -113,6 +116,8 @@ export async function requireAdminPageUser(
 ): Promise<AuthSession> {
   const session = await requirePageUser(request);
   if (!isAdminUser(session.user.email)) {
+    // No userId, email or pathname: only the surface that rejected the caller.
+    log.warn("auth.admin_forbidden", { surface: "page" });
     throw new Response(
       "Akses ditolak. Halaman ini khusus administrator.",
       {
@@ -136,6 +141,8 @@ export async function requireAdminApiUser(
 ): Promise<AuthSession> {
   const session = await requireApiUser(request);
   if (!isAdminUser(session.user.email)) {
+    // No userId, email or pathname (see requireAdminPageUser).
+    log.warn("auth.admin_forbidden", { surface: "api" });
     throw new ServiceError(403, "FORBIDDEN", "Akses khusus administrator.");
   }
   return session;

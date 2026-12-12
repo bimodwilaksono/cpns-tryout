@@ -23,8 +23,11 @@ import {
   isS3Configured,
   putS3Object,
 } from "~/lib/s3.server";
+import { createLogger } from "~/lib/logger.server";
 import { ServiceError } from "~/services/errors.server";
 import { publishPackage } from "../../scripts/publish-package";
+
+const log = createLogger("admin.packages");
 
 const UUID_REGEX =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -199,6 +202,13 @@ export async function setPackageVersionStatus(
     .where(eq(packageVersion.id, packageVersionId))
     .returning();
 
+  log.info("package.status_updated", {
+    packageVersionId: updated.id,
+    packageKey: updated.packageKey,
+    semver: updated.semver,
+    status: updated.status,
+  });
+
   const countsByVersion = await loadSectionCounts(db, [updated.id]);
 
   return toAdminRow(updated, countsByVersion.get(updated.id) ?? emptySectionCounts());
@@ -312,10 +322,10 @@ async function loadAssetTextFromRow(
         }
       }
     } catch (err) {
-      console.error(
-        `exportPackageBundle: RustFS GET failed for '${row.storageKey}', falling back.`,
-        err
-      );
+      log.error("package.admin.asset_fetch_failed", {
+        storageKey: row.storageKey,
+        error: err,
+      });
     }
   }
 
@@ -673,6 +683,12 @@ export async function exportPackageBundle(
   const validation = validatePackageData(bundle, { allowSyntheticQuotas });
 
   if (validation.valid && validation.data) {
+    log.info("package.exported", {
+      packageVersionId,
+      packageKey: bundle.package.packageId,
+      version: bundle.package.version,
+      questionCount: bundle.questions.length,
+    });
     return validation.data;
   }
 
@@ -689,9 +705,12 @@ export async function exportPackageBundle(
   });
 
   if (draftValidation.valid && draftValidation.data) {
-    console.warn(
-      `exportPackageBundle: package_version ${version.id} is '${version.status}' but its questions lack publishable evidence; exporting as a draft bundle. (${validation.errors[0] ?? "invalid"})`
-    );
+    log.warn("package.export_draft_fallback", {
+      packageVersionId: version.id,
+      packageKey: version.packageKey,
+      semver: version.semver,
+      status: version.status,
+    });
     return draftValidation.data;
   }
 
@@ -719,17 +738,20 @@ async function warnOnUnknownRuleProfiles(
   const knownCodes = new Set(known.map((row) => row.code));
 
   if (knownCodes.size === 0) {
-    console.warn(
-      `[package-admin] No rule_profile rows for exam year ${examYear}; importing bundle '${bundle.package.packageId}' without threshold validation.`
-    );
+    log.warn("package.admin.no_rule_profiles", {
+      examYear,
+      packageKey: bundle.package.packageId,
+    });
     return;
   }
 
   for (const profile of bundle.package.thresholdProfiles) {
     if (!knownCodes.has(profile.id)) {
-      console.warn(
-        `[package-admin] Bundle '${bundle.package.packageId}' references unknown threshold profile '${profile.id}' for ${examYear}.`
-      );
+      log.warn("package.admin.unknown_threshold_profile", {
+        packageKey: bundle.package.packageId,
+        profileId: profile.id,
+        examYear,
+      });
     }
   }
 }
@@ -812,9 +834,19 @@ export async function importPackageBundle(
         contentType: "application/json; charset=utf-8",
       });
     } catch (err) {
-      console.warn("[package-admin] S3 bundle upload skipped:", err);
+      log.warn("package.s3_bundle_upload_skipped", {
+        packageVersionId: res.packageVersionId,
+        error: err,
+      });
     }
   }
+
+  log.info("package.imported", {
+    packageVersionId: res.packageVersionId,
+    packageId: res.packageId,
+    version: res.version,
+    status: res.status,
+  });
 
   return res;
 }

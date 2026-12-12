@@ -4,6 +4,9 @@ import { getDb } from "~/db";
 import { handleApiError, parseJsonBody } from "~/lib/api-errors.server";
 import { isGuestRequest, startGuestAttempt } from "~/lib/guest.server";
 import { assertSameOrigin, errorJson, privateJson } from "~/lib/http.server";
+import { createLogger } from "~/lib/logger.server";
+
+const log = createLogger("guest");
 
 const startGuestSchema = z.object({
   packageKey: z.string().trim().min(1).max(120),
@@ -28,6 +31,12 @@ export async function action({ request }: Route.ActionArgs) {
     const rawBody = await parseJsonBody(request);
     const parsed = startGuestSchema.parse(rawBody);
     const started = await startGuestAttempt(getDb(), parsed);
+
+    log.info("guest.preview_started", {
+      packageKey: parsed.packageKey,
+      ruleProfileCode: parsed.ruleProfileCode,
+      itemCount: started.attempt.items.length,
+    });
 
     return privateJson(started, { status: 200 });
   } catch (err) {

@@ -23,6 +23,9 @@ import {
   type SectionCode,
 } from "./scoring.server";
 import { serializeActiveAttempt, type AttemptView } from "./serializers.server";
+import { createLogger } from "~/lib/logger.server";
+
+const log = createLogger("attempts");
 
 export type ClockFn = () => Promise<Date>;
 
@@ -870,6 +873,12 @@ export async function startAttempt(
   if (outcome.kind === "throw") {
     throw outcome.error;
   }
+  log.info("attempt.started", {
+    attemptId: outcome.result.attempt.id,
+    packageKey: input.packageKey,
+    ruleProfileCode: input.ruleProfileCode,
+    reused: outcome.result.statusCode === 200,
+  });
   return outcome.result;
 }
 
@@ -1317,6 +1326,10 @@ export async function submitAttempt(
   if (outcome.kind === "throw") {
     throw outcome.error;
   }
+  log.info("attempt.submitted", {
+    attemptId: outcome.result.attemptId,
+    reason: outcome.result.reason,
+  });
   return outcome.result;
 }
 
@@ -1326,7 +1339,7 @@ export async function sweepExpiredAttempts(
 ): Promise<number> {
   const batchSize = options.batchSize ?? 50;
 
-  return await db.transaction(async (tx) => {
+  const finalized = await db.transaction(async (tx) => {
     const now = await getServerNow(tx, options.clock);
 
     const dueRows = await tx
@@ -1350,4 +1363,9 @@ export async function sweepExpiredAttempts(
 
     return finalizedCount;
   });
+
+  if (finalized > 0) {
+    log.info("attempt.expired_sweep", { finalized });
+  }
+  return finalized;
 }

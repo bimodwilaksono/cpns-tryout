@@ -4,6 +4,9 @@ import { getDb } from "~/db";
 import { handleApiError, parseJsonBody } from "~/lib/api-errors.server";
 import { gradeGuestAttempt, isGuestRequest } from "~/lib/guest.server";
 import { assertSameOrigin, errorJson, privateJson } from "~/lib/http.server";
+import { createLogger } from "~/lib/logger.server";
+
+const log = createLogger("guest");
 
 const gradeGuestSchema = z.object({
   guestToken: z.string().min(10).max(8000),
@@ -36,6 +39,11 @@ export async function action({ request }: Route.ActionArgs) {
     const rawBody = await parseJsonBody(request);
     const parsed = gradeGuestSchema.parse(rawBody);
     const graded = await gradeGuestAttempt(getDb(), parsed);
+
+    // No score: it is exam content, and it is already in the response body.
+    log.info("guest.preview_graded", {
+      packageKey: graded.summary.packageKey,
+    });
 
     return privateJson(graded, { status: 200 });
   } catch (err) {

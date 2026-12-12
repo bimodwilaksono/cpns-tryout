@@ -4,7 +4,10 @@ import { getDb } from "~/db";
 import { handleApiError, parseJsonBody } from "~/lib/api-errors.server";
 import { gradeGuestAttempt, isGuestRequest } from "~/lib/guest.server";
 import { assertSameOrigin, errorJson } from "~/lib/http.server";
+import { createLogger } from "~/lib/logger.server";
 import { generateResultPdfBuffer } from "~/services/pdf.server";
+
+const log = createLogger("guest");
 
 const guestPdfSchema = z.object({
   guestToken: z.string().min(10).max(8000),
@@ -38,6 +41,11 @@ export async function action({ request }: Route.ActionArgs) {
     const parsed = guestPdfSchema.parse(rawBody);
     const { summary } = await gradeGuestAttempt(getDb(), parsed);
     const pdfBuffer = await generateResultPdfBuffer(summary);
+
+    log.info("guest.pdf_generated", {
+      packageKey: summary.packageKey,
+      bytes: pdfBuffer.length,
+    });
 
     return new Response(new Uint8Array(pdfBuffer), {
       status: 200,
