@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
-import { eq, inArray } from "drizzle-orm";
+import { eq, inArray, or } from "drizzle-orm";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 
@@ -13,8 +13,12 @@ process.env.DATABASE_URL = TEST_DB_URL;
 process.env.NODE_ENV = "test";
 process.env.BETTER_AUTH_URL = "http://localhost:5173";
 
-import { closeDb, getDb } from "../app/db";
-import {
+// Application modules must be imported dynamically AFTER the env vars above:
+// ES-module imports are hoisted, so a static import here would evaluate
+// `app/db` (and better-auth) before `DATABASE_URL` points at the test
+// database, binding the pool to whatever `process.env` held at startup.
+const { closeDb, getDb } = await import("../app/db");
+const {
   asset,
   attempt,
   attemptAnswer,
@@ -27,22 +31,34 @@ import {
   questionVersion,
   session,
   user,
-} from "../app/db/schema";
-import { createTestSessionForUser } from "../app/lib/session.server";
-import { loader as healthLoader } from "../app/routes/api.health";
-import { loader as packagesLoader } from "../app/routes/api.packages";
-import { action as attemptsAction } from "../app/routes/api.attempts";
-import { loader as activeAttemptLoader } from "../app/routes/api.attempts.active";
-import { loader as attemptByIdLoader } from "../app/routes/api.attempts.$attemptId";
-import { action as saveAnswerAction } from "../app/routes/api.attempts.$attemptId.answers.$questionId";
-import { action as submitAttemptAction } from "../app/routes/api.attempts.$attemptId.submit";
-import { loader as resultsLoader } from "../app/routes/api.results";
-import { loader as resultByIdLoader } from "../app/routes/api.results.$attemptId";
-import { loader as reviewLoader } from "../app/routes/api.results.$attemptId.review";
-import { loader as pdfLoader } from "../app/routes/api.results.$attemptId.pdf";
-import { loader as assetLoader } from "../app/routes/api.assets.$assetId";
-import { seedRules2026 } from "../scripts/seed-rules-2026";
-import { publishPackage } from "../scripts/publish-package";
+} = await import("../app/db/schema");
+const { createTestSessionForUser } = await import("../app/lib/session.server");
+const { loader: healthLoader } = await import("../app/routes/api.health");
+const { loader: packagesLoader } = await import("../app/routes/api.packages");
+const { action: attemptsAction } = await import("../app/routes/api.attempts");
+const { loader: activeAttemptLoader } = await import(
+  "../app/routes/api.attempts.active"
+);
+const { loader: attemptByIdLoader } = await import(
+  "../app/routes/api.attempts.$attemptId"
+);
+const { action: saveAnswerAction } = await import(
+  "../app/routes/api.attempts.$attemptId.answers.$questionId"
+);
+const { action: submitAttemptAction } = await import(
+  "../app/routes/api.attempts.$attemptId.submit"
+);
+const { loader: resultsLoader } = await import("../app/routes/api.results");
+const { loader: resultByIdLoader } = await import(
+  "../app/routes/api.results.$attemptId"
+);
+const { loader: reviewLoader } = await import(
+  "../app/routes/api.results.$attemptId.review"
+);
+const { loader: pdfLoader } = await import("../app/routes/api.results.$attemptId.pdf");
+const { loader: assetLoader } = await import("../app/routes/api.assets.$assetId");
+const { seedRules2026 } = await import("../scripts/seed-rules-2026");
+const { publishPackage } = await import("../scripts/publish-package");
 
 const ORIGIN = "http://localhost:5173";
 
@@ -111,20 +127,25 @@ describe("Slice 3B+4B — Candidate Resource API Routes & Private Assets", () =>
     });
     createdPackageVersionId = published.packageVersionId;
 
-    // Seed one display_cleared SVG asset referencing an actual Package 1 SVG on disk
+    // Seed one display_cleared SVG asset referencing an actual Package 1 SVG on disk.
+    // The content hash is computed BEFORE querying: when bootstrap-db /
+    // publishPackage ran with S3 enabled, the row already exists under the
+    // content-addressed key `assets/sha256/<sha256>.svg` instead of the source
+    // path, so the lookup must match either key — otherwise the insert below
+    // violates `asset_sha256_unique`.
     const svgPath = "content/packages/skd-2026-p1/assets/tiu-fig-058.svg";
+    const sha256 = crypto
+      .createHash("sha256")
+      .update(fs.readFileSync(path.resolve(process.cwd(), svgPath)))
+      .digest("hex");
     const [existingAsset] = await db
       .select()
       .from(asset)
-      .where(eq(asset.storageKey, svgPath))
+      .where(or(eq(asset.storageKey, svgPath), eq(asset.sha256, sha256)))
       .limit(1);
     if (existingAsset) {
       createdAssetId = existingAsset.id;
     } else {
-      const sha256 = crypto
-        .createHash("sha256")
-        .update(fs.readFileSync(path.resolve(process.cwd(), svgPath)))
-        .digest("hex");
       const [inserted] = await db
         .insert(asset)
         .values({

@@ -267,6 +267,15 @@ interface BundleFixture {
   explanationImagePath: string;
 }
 
+/** Minimal shape of the bundle JSON archived in RustFS. */
+interface StoredBundleShape {
+  package: { packageId: string; version: string };
+  questions: Array<{
+    section: string;
+    stemImages: Array<{ svgContent?: string }>;
+  }>;
+}
+
 function buildSelfContainedBundle(opts: {
   packageKey: string;
   status?: "draft" | "published";
@@ -963,7 +972,7 @@ describe("Slice RustFS — S3 client, publisher & bundle admin service", () => {
     let s3Key = "";
     let assetId = "";
 
-    it("uploads the SVG to RustFS (path-style content-addressed key)", async () => {
+    it("uploads the SVG and the self-contained bundle to RustFS (path-style keys)", async () => {
       await withS3Env(async () => {
         const result = await importPackageBundle(db, {
           packageData: fixture.bundle,
@@ -993,10 +1002,35 @@ describe("Slice RustFS — S3 client, publisher & bundle admin service", () => {
       const putKeys = rustfs.requests
         .filter((req) => req.method === "PUT")
         .map((req) => req.pathname);
+
+      // 1. The content-addressed SVG object reached the object store.
       expect(putKeys).toContain(`/${S3_BUCKET}/${s3Key}`);
       expect(rustfs.objects.get(s3Key)?.body.toString("utf8")).toBe(
         fixture.stemSvg
       );
+
+      // 2. The self-contained bundle itself is archived next to it under
+      //    `bundles/<packageId>-v<version>.bundle.json`, so the exact JSON
+      //    that was imported can be rehydrated without Postgres.
+      const bundleKey = `bundles/${fixture.bundle.package.packageId}-v${fixture.bundle.package.version}.bundle.json`;
+      expect(putKeys).toContain(`/${S3_BUCKET}/${bundleKey}`);
+
+      const bundleObject = rustfs.objects.get(bundleKey);
+      expect(bundleObject).toBeDefined();
+      const storedBundle = JSON.parse(
+        bundleObject!.body.toString("utf8")
+      ) as StoredBundleShape;
+      expect(storedBundle.package.packageId).toBe(
+        fixture.bundle.package.packageId
+      );
+      expect(storedBundle.package.version).toBe("1.0.0");
+
+      // The archived copy is genuinely self-contained: inline SVG bytes
+      // survive the round-trip through the object store.
+      const storedTiu = storedBundle.questions.find(
+        (question) => question.section === "TIU"
+      );
+      expect(storedTiu?.stemImages[0]?.svgContent).toBe(fixture.stemSvg);
     });
 
     it("exports the bundle with svgContent re-fetched from RustFS", async () => {
