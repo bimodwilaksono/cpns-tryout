@@ -2,7 +2,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { and, asc, eq } from "drizzle-orm";
+import { and, asc, eq, sql } from "drizzle-orm";
 import { createDb, type AppDatabase } from "../app/db";
 import {
   asset,
@@ -12,20 +12,144 @@ import {
   questionVersion,
 } from "../app/db/schema";
 import {
+  findInlineAssetContent,
+  resolveAssetFileOnDisk,
   validatePackageData,
   type ImageAssetRef,
   type PackageQuestion,
   type SkdPackage,
   type ValidatePackageOptions,
 } from "../app/lib/package-schema";
+import { getS3Config, putS3Object, type S3Config } from "../app/lib/s3.server";
 
 export interface PublishPackageOptions extends ValidatePackageOptions {
   examYear?: number;
+  /**
+   * Explicit RustFS/S3 credentials. `undefined` (the default) reads the `S3_*`
+   * environment variables via `getS3Config()`; `null` disables S3 entirely,
+   * forcing byte storage into `asset.inline_content`.
+   */
+  s3Config?: S3Config | null;
 }
 
 export interface PublishPackageResult {
   packageVersionId: string;
   status: "created" | "idempotent_reuse";
+}
+
+function sha256Hex(data: Uint8Array | string): string {
+  return crypto.createHash("sha256").update(data).digest("hex");
+}
+
+/**
+ * Removes inline `svgContent` from image refs.
+ *
+ * Self-contained bundles carry raw SVG markup for transport only. Stripping it
+ * before fingerprinting and before writing `question_version.stem_images_json` /
+ * `explanation_images_json` keeps published JSONB lean AND guarantees that the
+ * same question imported from a bundle produces byte-identical fingerprints and
+ * JSONB rows as the same question imported from a disk-based package (so
+ * re-imports stay idempotent).
+ */
+export function stripInlineSvgContent<T extends ImageAssetRef>(
+  images: readonly T[]
+): T[] {
+  return images.map((img) => {
+    if (img.svgContent === undefined) return img;
+    const clone = { ...img };
+    delete (clone as { svgContent?: string }).svgContent;
+    return clone;
+  });
+}
+
+const MIME_EXTENSIONS: Record<ImageAssetRef["mimeType"], string> = {
+  "image/svg+xml": ".svg",
+  "image/png": ".png",
+  "image/webp": ".webp",
+};
+
+function resolveS3Key(sha256: string, img: ImageAssetRef): string {
+  const ext = path.extname(img.path).toLowerCase() || MIME_EXTENSIONS[img.mimeType];
+  return `assets/sha256/${sha256}${ext}`;
+}
+
+/**
+ * Returns the UTF-8 text form of `bytes` only when it round-trips exactly
+ * (`asset.inline_content` must reproduce the identical bytes on the way out).
+ */
+export function toInlineContent(bytes: Buffer): string | null {
+  const text = bytes.toString("utf8");
+  return Buffer.from(text, "utf8").equals(bytes) ? text : null;
+}
+
+export type AssetPayloadSource =
+  | "svgContent"
+  | "inlineAssetsByPath"
+  | "disk"
+  | "metadata";
+
+export interface ResolvedAssetPayload {
+  /** Raw bytes, or `null` when nothing resolvable was supplied. */
+  bytes: Buffer | null;
+  sha256: string;
+  source: AssetPayloadSource;
+  inlineContent: string | null;
+}
+
+/**
+ * Resolves the bytes for an image reference in priority order:
+ * 1. inline `img.svgContent` (self-contained bundle),
+ * 2. `options.inlineAssetsByPath` (multi-file bundle upload),
+ * 3. a real file under `options.assetsBaseDir` (disk-based content repo).
+ */
+export function resolveAssetPayload(
+  img: ImageAssetRef,
+  options: {
+    assetsBaseDir?: string;
+    inlineAssetsByPath?: Record<string, string>;
+  } = {}
+): ResolvedAssetPayload {
+  const fromText = (
+    raw: string,
+    source: AssetPayloadSource
+  ): ResolvedAssetPayload => {
+    const bytes = Buffer.from(raw, "utf8");
+    return {
+      bytes,
+      source,
+      sha256: sha256Hex(bytes),
+      inlineContent: toInlineContent(bytes),
+    };
+  };
+
+  if (typeof img.svgContent === "string" && img.svgContent.length > 0) {
+    return fromText(img.svgContent, "svgContent");
+  }
+
+  const inline = findInlineAssetContent(options.inlineAssetsByPath, img.path);
+  if (inline !== null) {
+    return fromText(inline, "inlineAssetsByPath");
+  }
+
+  const diskPath = resolveAssetFileOnDisk(options.assetsBaseDir, img.path);
+  if (diskPath) {
+    const bytes = fs.readFileSync(diskPath);
+    return {
+      bytes,
+      source: "disk",
+      sha256: sha256Hex(bytes),
+      inlineContent: toInlineContent(bytes),
+    };
+  }
+
+  // No bytes available (schema-only publish). Preserve the historical
+  // deterministic metadata hash and store no binary content.
+  return {
+    bytes: null,
+    source: "metadata",
+    sha256: sha256Hex(`${img.assetId}:${img.path}:${img.mimeType}`),
+    inlineContent: null,
+  };
 }
 
 function stableJson(value: unknown): string {
@@ -42,6 +166,38 @@ function stableJson(value: unknown): string {
     .join(",")}}`;
 }
 
+/**
+ * Canonical question projection shared by the package/question fingerprints.
+ * Inline `svgContent` is stripped here so bundle and disk imports converge.
+ */
+function canonicalQuestionForFingerprint(
+  q: PackageQuestion
+): Record<string, unknown> {
+  return {
+    id: q.id,
+    questionVersion: q.questionVersion,
+    section: q.section,
+    topicCode: q.topicCode,
+    subtopicLabel: q.subtopicLabel,
+    difficulty: q.difficulty,
+    mathFormat: q.mathFormat,
+    stimulusGroupId: q.stimulusGroupId ?? null,
+    stem: q.stem,
+    stemImages: stripInlineSvgContent(q.stemImages),
+    options: q.options.map((opt) => ({
+      ...opt,
+      image: opt.image ? stripInlineSvgContent([opt.image])[0] : null,
+    })),
+    explanation: {
+      ...q.explanation,
+      images: stripInlineSvgContent(q.explanation.images),
+    },
+    provenance: q.provenance,
+    publicationEligibilityStatus: q.publicationEligibility.status,
+    dedupNormalizedHash: q.qualityReview.dedupNormalizedHash,
+  };
+}
+
 function computePackageFingerprint(pkg: SkdPackage): string {
   const canonical = {
     package: {
@@ -55,22 +211,8 @@ function computePackageFingerprint(pkg: SkdPackage): string {
     questions: [...pkg.questions]
       .sort((a, b) => a.displayOrder - b.displayOrder)
       .map((q) => ({
-        id: q.id,
-        questionVersion: q.questionVersion,
         displayOrder: q.displayOrder,
-        section: q.section,
-        topicCode: q.topicCode,
-        subtopicLabel: q.subtopicLabel,
-        difficulty: q.difficulty,
-        mathFormat: q.mathFormat,
-        stimulusGroupId: q.stimulusGroupId ?? null,
-        stem: q.stem,
-        stemImages: q.stemImages,
-        options: q.options,
-        explanation: q.explanation,
-        provenance: q.provenance,
-        publicationEligibilityStatus: q.publicationEligibility.status,
-        dedupNormalizedHash: q.qualityReview.dedupNormalizedHash,
+        ...canonicalQuestionForFingerprint(q),
       })),
   };
   return crypto
@@ -82,43 +224,7 @@ function computePackageFingerprint(pkg: SkdPackage): string {
 function computeQuestionFingerprint(q: PackageQuestion): string {
   return crypto
     .createHash("sha256")
-    .update(
-      stableJson({
-        id: q.id,
-        questionVersion: q.questionVersion,
-        section: q.section,
-        topicCode: q.topicCode,
-        subtopicLabel: q.subtopicLabel,
-        difficulty: q.difficulty,
-        mathFormat: q.mathFormat,
-        stimulusGroupId: q.stimulusGroupId ?? null,
-        stem: q.stem,
-        stemImages: q.stemImages,
-        options: q.options,
-        explanation: q.explanation,
-        provenance: q.provenance,
-        publicationEligibilityStatus: q.publicationEligibility.status,
-        dedupNormalizedHash: q.qualityReview.dedupNormalizedHash,
-      })
-    )
-    .digest("hex");
-}
-
-function resolveAssetSha256(
-  img: ImageAssetRef,
-  assetsBaseDir?: string
-): string {
-  if (assetsBaseDir) {
-    const resolved = path.isAbsolute(img.path)
-      ? img.path
-      : path.resolve(assetsBaseDir, img.path);
-    if (fs.existsSync(resolved)) {
-      return crypto.createHash("sha256").update(fs.readFileSync(resolved)).digest("hex");
-    }
-  }
-  return crypto
-    .createHash("sha256")
-    .update(`${img.assetId}:${img.path}:${img.mimeType}`)
+    .update(stableJson(canonicalQuestionForFingerprint(q)))
     .digest("hex");
 }
 
@@ -138,6 +244,140 @@ export async function publishPackage(
   const examYear = options.examYear ?? 2026;
 
   return db.transaction(async (tx) => {
+    const s3Config: S3Config | null =
+      options.s3Config === undefined ? getS3Config() : (options.s3Config ?? null);
+
+    const uploadToS3 = async (
+      img: ImageAssetRef,
+      payload: ResolvedAssetPayload,
+      s3Key: string
+    ): Promise<boolean> => {
+      if (!s3Config || !payload.bytes) return false;
+      try {
+        await putS3Object({
+          key: s3Key,
+          body: payload.bytes,
+          contentType: img.mimeType,
+          config: s3Config,
+        });
+        return true;
+      } catch (err) {
+        // RustFS is optional infrastructure: never lose the package because the
+        // object store is unreachable — the bytes stay in `asset.inline_content`.
+        console.warn(
+          `[publish-package] RustFS upload failed for ${s3Key}; keeping asset bytes in Postgres: ${
+            err instanceof Error ? err.message : String(err)
+          }`
+        );
+        return false;
+      }
+    };
+
+    // Upserts an `asset` row (keyed by content hash) and returns its UUID.
+    const assetIdByStorageKey = new Map<string, string>();
+    const ensureAsset = async (
+      img: ImageAssetRef,
+      isCleared: boolean
+    ): Promise<string> => {
+      const cached = assetIdByStorageKey.get(img.path);
+      if (cached) return cached;
+
+      const payload = resolveAssetPayload(img, {
+        assetsBaseDir: options.assetsBaseDir,
+        inlineAssetsByPath: options.inlineAssetsByPath,
+      });
+      const s3Key = resolveS3Key(payload.sha256, img);
+      const rightsStatus = isCleared ? "display_cleared" : "restricted";
+      const rightsEvidence = `assetId:${img.assetId}`;
+
+      const [existingBySha] = await tx
+        .select()
+        .from(asset)
+        .where(eq(asset.sha256, payload.sha256))
+        .limit(1);
+
+      if (existingBySha) {
+        const patch: Partial<typeof asset.$inferInsert> = {
+          altText: img.altText,
+          width: img.width,
+          height: img.height,
+        };
+
+        // Backfill inline content for rows published before bundle support.
+        if (existingBySha.inlineContent === null && payload.inlineContent !== null) {
+          patch.inlineContent = payload.inlineContent;
+        }
+
+        // Promote an existing DB-backed row to RustFS once S3 is configured.
+        if (existingBySha.storageProvider !== "s3") {
+          if (await uploadToS3(img, payload, s3Key)) {
+            patch.storageProvider = "s3";
+            patch.storageKey = s3Key;
+          }
+        }
+
+        await tx.update(asset).set(patch).where(eq(asset.id, existingBySha.id));
+        assetIdByStorageKey.set(img.path, existingBySha.id);
+        return existingBySha.id;
+      }
+
+      const storedInS3 = await uploadToS3(img, payload, s3Key);
+
+      const [row] = await tx
+        .insert(asset)
+        .values({
+          sha256: payload.sha256,
+          // RustFS objects are content-addressed; DB-backed rows keep the
+          // human-readable source path so the legacy disk fallback still works.
+          storageKey: storedInS3 ? s3Key : img.path,
+          storageProvider: storedInS3 ? "s3" : "db",
+          inlineContent: payload.inlineContent,
+          mediaType: img.mimeType,
+          width: img.width,
+          height: img.height,
+          altText: img.altText,
+          rightsStatus,
+          rightsEvidence,
+        })
+        .onConflictDoUpdate({
+          target: asset.storageKey,
+          set: {
+            // Same path, changed bytes: refresh the hash + bytes, but never
+            // overwrite known-good content with an empty (metadata-only) payload.
+            sha256: payload.bytes ? payload.sha256 : sql`${asset.sha256}`,
+            storageProvider: storedInS3 ? "s3" : asset.storageProvider,
+            inlineContent:
+              payload.inlineContent !== null
+                ? payload.inlineContent
+                : sql`${asset.inlineContent}`,
+            altText: img.altText,
+            width: img.width,
+            height: img.height,
+          },
+        })
+        .returning({ id: asset.id });
+
+      assetIdByStorageKey.set(img.path, row.id);
+      return row.id;
+    };
+
+    const ensureQuestionAssets = async (q: PackageQuestion): Promise<void> => {
+      const isCleared =
+        q.publicationEligibility.status === "cleared_original" ||
+        q.publicationEligibility.status === "cleared_licensed";
+      for (const img of q.stemImages) {
+        await ensureAsset(img, isCleared);
+      }
+      for (const img of q.explanation.images) {
+        await ensureAsset(img, isCleared);
+      }
+      for (const opt of q.options) {
+        if (opt.image) {
+          await ensureAsset(opt.image, isCleared);
+        }
+      }
+    };
+
     const [existingPkg] = await tx
       .select()
       .from(packageVersion)
@@ -252,7 +492,7 @@ export async function publishPackage(
                 mathFormat: q.mathFormat,
                 stimulusGroupId: q.stimulusGroupId ?? null,
                 stem: q.stem,
-                stemImages: q.stemImages,
+                stemImages: stripInlineSvgContent(q.stemImages),
                 options: q.options.map((o) => ({
                   key: o.key,
                   text: o.text,
@@ -269,7 +509,7 @@ export async function publishPackage(
                   rationale: q.explanation.rationale,
                   optionRationales: q.explanation.optionRationales ?? null,
                   references: q.explanation.references,
-                  images: q.explanation.images,
+                  images: stripInlineSvgContent(q.explanation.images),
                 },
                 provenance: q.provenance,
                 publicationEligibilityStatus: q.publicationEligibility.status,
@@ -285,48 +525,19 @@ export async function publishPackage(
         );
       }
 
+      // Idempotent path still refreshes assets: this is what lets
+      // `npx tsx scripts/bootstrap-db.ts` backfill `inline_content` for
+      // already-published packages (e.g. Paket 1–5) and upload them to RustFS
+      // the moment S3 credentials appear, without republishing any version.
+      for (const q of pkg.questions) {
+        await ensureQuestionAssets(q);
+      }
+
       return {
         packageVersionId: existingPkg.id,
         status: "idempotent_reuse" as const,
       };
     }
-
-    // Helper to upsert an asset and return its UUID
-    const assetIdByStorageKey = new Map<string, string>();
-    const ensureAsset = async (
-      img: ImageAssetRef,
-      isCleared: boolean
-    ): Promise<string> => {
-      const cached = assetIdByStorageKey.get(img.path);
-      if (cached) return cached;
-
-      const sha256 = resolveAssetSha256(img, options.assetsBaseDir);
-      const rightsStatus = isCleared ? "display_cleared" : "restricted";
-      const [row] = await tx
-        .insert(asset)
-        .values({
-          sha256,
-          storageKey: img.path,
-          mediaType: img.mimeType,
-          width: img.width,
-          height: img.height,
-          altText: img.altText,
-          rightsStatus,
-          rightsEvidence: `assetId:${img.assetId}`,
-        })
-        .onConflictDoUpdate({
-          target: asset.storageKey,
-          set: {
-            altText: img.altText,
-            width: img.width,
-            height: img.height,
-          },
-        })
-        .returning({ id: asset.id });
-
-      assetIdByStorageKey.set(img.path, row.id);
-      return row.id;
-    };
 
     const [insertedPkg] = await tx
       .insert(packageVersion)
@@ -347,12 +558,7 @@ export async function publishPackage(
         q.publicationEligibility.status === "cleared_original" ||
         q.publicationEligibility.status === "cleared_licensed";
 
-      for (const img of q.stemImages) {
-        await ensureAsset(img, isCleared);
-      }
-      for (const img of q.explanation.images) {
-        await ensureAsset(img, isCleared);
-      }
+      await ensureQuestionAssets(q);
 
       const [existingQ] = await tx
         .select()
@@ -425,12 +631,15 @@ export async function publishPackage(
             mathFormat: q.mathFormat,
             stimulusGroupId: q.stimulusGroupId ?? null,
             stem: q.stem,
-            stemImagesJson: q.stemImages,
+            // Inline SVG source is never persisted: bytes live in `asset`
+            // (RustFS or `inline_content`), keeping JSONB lean and imports
+            // idempotent across bundle/disk sources.
+            stemImagesJson: stripInlineSvgContent(q.stemImages),
             explanationSummary: q.explanation.summary,
             explanationRationale: q.explanation.rationale,
             optionRationalesJson: q.explanation.optionRationales ?? null,
             explanationReferencesJson: q.explanation.references,
-            explanationImagesJson: q.explanation.images,
+            explanationImagesJson: stripInlineSvgContent(q.explanation.images),
             provenanceJson: q.provenance,
             publicationEligibilityStatus: q.publicationEligibility.status,
             dedupNormalizedHash: q.qualityReview.dedupNormalizedHash,

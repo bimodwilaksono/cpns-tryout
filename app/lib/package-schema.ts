@@ -53,15 +53,65 @@ function hasPlaceholderToken(text: string): boolean {
   return PLACEHOLDER_TOKENS.some((tok) => upper.includes(tok));
 }
 
-export const ImageAssetRefSchema = z.object({
-  assetId: z.string().min(1),
-  path: z.string().min(1),
-  mimeType: z.enum(["image/svg+xml", "image/png", "image/webp"]),
-  width: z.number().int().positive(),
-  height: z.number().int().positive(),
-  altText: z.string().trim().min(1, "altText must be non-empty"),
-  caption: z.string().nullable().optional(),
-});
+export const MAX_SVG_CONTENT_LENGTH = 512_000;
+
+/**
+ * Returns a human readable problem description when `svgContent` is not a
+ * plausibly-safe inline SVG document, or `null` when it is acceptable.
+ *
+ * Self-contained package bundles embed raw SVG markup, so a minimal safety
+ * gate is required: the payload must look like an `<svg>` document and must
+ * never carry executable `<script>` markup (SVG is served from our own origin
+ * as `image/svg+xml`, therefore inline scripts would run with our origin).
+ */
+export function validateSvgContent(svgContent: string): string | null {
+  const trimmed = svgContent.trim();
+  if (trimmed.length < 10) {
+    return "svgContent must be at least 10 characters of SVG markup";
+  }
+  if (svgContent.length > MAX_SVG_CONTENT_LENGTH) {
+    return `svgContent must be at most ${MAX_SVG_CONTENT_LENGTH} characters`;
+  }
+  if (!/<svg[\s>]/i.test(trimmed)) {
+    return "svgContent must contain an <svg> root element";
+  }
+  if (/<script[\s>]/i.test(svgContent)) {
+    return "svgContent must not contain <script> elements";
+  }
+  return null;
+}
+
+export const ImageAssetRefSchema = z
+  .object({
+    assetId: z.string().min(1),
+    path: z.string().min(1),
+    mimeType: z.enum(["image/svg+xml", "image/png", "image/webp"]),
+    width: z.number().int().positive(),
+    height: z.number().int().positive(),
+    altText: z.string().trim().min(1, "altText must be non-empty"),
+    caption: z.string().nullable().optional(),
+    /**
+     * Inline SVG source for self-contained package bundles. Never persisted to
+     * `question_version` JSONB (stripped by the publisher) — the bytes are
+     * resolved once into `asset.inline_content` / RustFS instead.
+     */
+    svgContent: z
+      .string()
+      .min(10)
+      .max(MAX_SVG_CONTENT_LENGTH)
+      .optional(),
+  })
+  .superRefine((img, ctx) => {
+    if (img.svgContent === undefined) return;
+    const problem = validateSvgContent(img.svgContent);
+    if (problem) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["svgContent"],
+        message: problem,
+      });
+    }
+  });
 
 export const QuestionOptionSchema = z
   .object({
@@ -273,12 +323,77 @@ export type ImageAssetRef = z.infer<typeof ImageAssetRefSchema>;
 export interface ValidatePackageOptions {
   allowSyntheticQuotas?: boolean;
   assetsBaseDir?: string;
+  /**
+   * Inline asset source keyed by the image `path` (or its basename), used by the
+   * multi-file bundle uploader (`package.json` + `*.svg`) so no file ever has to
+   * touch the server filesystem.
+   */
+  inlineAssetsByPath?: Record<string, string>;
 }
 
 export interface PackageValidationResult {
   valid: boolean;
   errors: string[];
   data?: SkdPackage;
+}
+
+function normalizeAssetPathKey(rawPath: string): string {
+  return rawPath.replace(/\\/g, "/").replace(/^\.\//, "");
+}
+
+/**
+ * Looks up inline asset bytes for an image path. Tolerates the three shapes a
+ * bundle uploader can produce: the exact `path`, a `./`-prefixed / backslash
+ * variant, or just the file basename.
+ */
+export function findInlineAssetContent(
+  inlineAssetsByPath: Record<string, string> | undefined,
+  assetPath: string
+): string | null {
+  if (!inlineAssetsByPath) return null;
+
+  const normalized = normalizeAssetPathKey(assetPath);
+  const basename = path.basename(normalized);
+  const candidates = [
+    assetPath,
+    normalized,
+    `./${normalized}`,
+    basename,
+    `./${basename}`,
+  ];
+
+  for (const candidate of candidates) {
+    const hit = inlineAssetsByPath[candidate];
+    if (typeof hit === "string" && hit.length > 0) return hit;
+  }
+
+  // Case-insensitive fallback (browsers may normalize casing of upload names).
+  const wanted = new Set(candidates.map((c) => c.toLowerCase()));
+  for (const [key, value] of Object.entries(inlineAssetsByPath)) {
+    if (typeof value !== "string" || value.length === 0) continue;
+    if (wanted.has(normalizeAssetPathKey(key).toLowerCase())) return value;
+  }
+
+  return null;
+}
+
+/**
+ * Resolves an image `path` to an existing regular file under `assetsBaseDir`
+ * (or an absolute path), returning `null` when unavailable.
+ */
+export function resolveAssetFileOnDisk(
+  assetsBaseDir: string | undefined,
+  assetPath: string
+): string | null {
+  if (!assetsBaseDir) return null;
+  const resolved = path.isAbsolute(assetPath)
+    ? assetPath
+    : path.resolve(assetsBaseDir, assetPath);
+  try {
+    return fs.statSync(resolved).isFile() ? resolved : null;
+  } catch {
+    return null;
+  }
 }
 
 export function validatePackageData(
@@ -391,16 +506,40 @@ export function validatePackageData(
     }
   }
 
-  // 3. Asset file existence check when assetsBaseDir is provided
-  if (options.assetsBaseDir) {
-    const baseDir = options.assetsBaseDir;
-    const checkAsset = (asset: ImageAssetRef, context: string) => {
-      const resolved = path.isAbsolute(asset.path)
-        ? asset.path
-        : path.resolve(baseDir, asset.path);
-      if (!fs.existsSync(resolved)) {
+  // 3. Asset resolvability check: an image is resolvable when it carries inline
+  //    `svgContent`, is present in `inlineAssetsByPath`, or resolves to a real
+  //    file under `assetsBaseDir`. The check only runs when the caller supplies
+  //    at least one resolution source, so schema-only validation (and packages
+  //    whose bytes are already stored in S3/`asset.inline_content`) is unchanged.
+  const hasAssetSource =
+    options.assetsBaseDir !== undefined ||
+    options.inlineAssetsByPath !== undefined;
+
+  if (hasAssetSource) {
+    const checkAsset = (assetRef: ImageAssetRef, context: string) => {
+      if (
+        typeof assetRef.svgContent === "string" &&
+        assetRef.svgContent.trim().length > 0
+      ) {
+        return;
+      }
+      if (findInlineAssetContent(options.inlineAssetsByPath, assetRef.path)) {
+        return;
+      }
+      if (resolveAssetFileOnDisk(options.assetsBaseDir, assetRef.path)) {
+        return;
+      }
+
+      if (options.assetsBaseDir !== undefined) {
+        const resolved = path.isAbsolute(assetRef.path)
+          ? assetRef.path
+          : path.resolve(options.assetsBaseDir, assetRef.path);
         errors.push(
-          `Missing asset file for ${context} (${asset.assetId}): ${resolved}`
+          `Missing asset file for ${context} (${assetRef.assetId}): ${resolved}`
+        );
+      } else {
+        errors.push(
+          `Missing asset for ${context} (${assetRef.assetId}): '${assetRef.path}' is not available via svgContent or inlineAssetsByPath`
         );
       }
     };

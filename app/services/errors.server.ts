@@ -8,7 +8,10 @@ export type ServiceErrorCode =
   | "ATTEMPT_COMPLETED"
   | "INVALID_SELECTION"
   | "IDEMPOTENCY_KEY_REUSED"
-  | "INVALID_GUEST_TOKEN";
+  | "INVALID_GUEST_TOKEN"
+  | "FORBIDDEN"
+  | "INVALID_PACKAGE_BUNDLE"
+  | "PACKAGE_EXPORT_FAILED";
 
 export class ServiceError extends Error {
   readonly status: number;
