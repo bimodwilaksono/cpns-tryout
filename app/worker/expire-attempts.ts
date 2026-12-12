@@ -1,34 +1,22 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createDb } from "../db";
+import { createLogger } from "../lib/logger.server";
+import { loadDotEnvIfNeeded } from "../lib/s3.server";
 import { sweepExpiredAttempts } from "../services/attempts.server";
 
 const DEFAULT_SWEEP_INTERVAL_MS = 30_000;
 
-function log(
-  level: "info" | "error",
-  event: string,
-  meta: Record<string, unknown> = {}
-) {
-  const entry = {
-    ts: new Date().toISOString(),
-    level,
-    worker: "expire-attempts",
-    event,
-    ...meta,
-  };
-  const line = JSON.stringify(entry);
-  if (level === "error") {
-    console.error(line);
-  } else {
-    console.log(line);
-  }
-}
+const log = createLogger("worker.expire-attempts", { worker: "expire-attempts" });
 
 export async function runExpireWorker(options?: {
   once?: boolean;
   intervalMs?: number;
 }): Promise<void> {
+  // Honors LOG_LEVEL (and the rest of `.env`) when run standalone via
+  // `npm run worker:expire`, not just under the app server.
+  loadDotEnvIfNeeded();
+
   const once = options?.once ?? process.argv.includes("--once");
   const intervalMs =
     options?.intervalMs ??
@@ -45,13 +33,14 @@ export async function runExpireWorker(options?: {
       clearTimeout(timer);
       timer = null;
     }
-    log("info", "shutdown_initiated", { signal });
+    log.info("shutdown_initiated", { signal });
     try {
       await pool.end();
-      log("info", "shutdown_complete", { signal });
+      log.info("shutdown_complete", { signal });
     } catch (err) {
-      log("error", "shutdown_error", {
-        error: err instanceof Error ? err.message : String(err),
+      log.error("shutdown_error", {
+        signal,
+        error: err,
       });
     }
     process.exit(0);
@@ -63,20 +52,18 @@ export async function runExpireWorker(options?: {
   const runSweep = async () => {
     try {
       const finalized = await sweepExpiredAttempts(db);
-      log("info", "sweep_complete", { finalized });
+      log.info("sweep_complete", { finalized });
     } catch (err) {
-      log("error", "sweep_error", {
-        error: err instanceof Error ? err.message : String(err),
-      });
+      log.error("sweep_error", { error: err });
     }
   };
 
-  log("info", "worker_started", { once, intervalMs });
+  log.info("worker_started", { once, intervalMs });
 
   if (once) {
     await runSweep();
     await pool.end();
-    log("info", "worker_once_complete");
+    log.info("worker_once_complete");
     return;
   }
 
@@ -99,9 +86,7 @@ const isMain =
 
 if (isMain) {
   runExpireWorker().catch((err) => {
-    log("error", "worker_fatal", {
-      error: err instanceof Error ? err.message : String(err),
-    });
+    log.error("worker_fatal", { error: err });
     process.exit(1);
   });
 }

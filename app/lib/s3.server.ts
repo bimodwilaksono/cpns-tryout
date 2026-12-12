@@ -1,6 +1,9 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { createLogger } from "~/lib/logger.server";
+
+const log = createLogger("s3");
 
 let dotEnvLoaded = false;
 
@@ -217,8 +220,17 @@ export async function putS3Object(params: {
   });
 
   if (!res.ok) {
-    const errText = await res.text().catch(() => "");
-    throw new Error(`RustFS/S3 PUT ${url.pathname} failed (${res.status}): ${errText}`);
+    // Log the object coordinates and status only — never the credentials that
+    // signed the request, the Authorization header, or the response body.
+    log.error("s3.put_failed", {
+      bucket: config.bucket,
+      key: params.key,
+      status: res.status,
+    });
+    // The upstream body is never embedded in the message: it is echoed back to
+    // callers and would leak endpoint detail into responses and logs.
+    await res.text().catch(() => "");
+    throw new Error(`S3 PUT failed with status ${res.status}`);
   }
 
   return { key: params.key, url: url.toString() };
@@ -247,8 +259,14 @@ export async function getS3Object(params: {
     return null;
   }
   if (!res.ok) {
-    const errText = await res.text().catch(() => "");
-    throw new Error(`RustFS/S3 GET ${url.pathname} failed (${res.status}): ${errText}`);
+    log.error("s3.get_failed", {
+      bucket: config.bucket,
+      key: params.key,
+      status: res.status,
+    });
+    // Never embed the upstream body in the thrown message (see putS3Object).
+    await res.text().catch(() => "");
+    throw new Error(`S3 GET failed with status ${res.status}`);
   }
 
   const buf = new Uint8Array(await res.arrayBuffer());

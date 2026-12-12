@@ -1,3 +1,7 @@
+import { createLogger } from "~/lib/logger.server";
+
+const log = createLogger("http");
+
 const MUTATING_METHODS = new Set(["POST", "PUT", "PATCH", "DELETE"]);
 
 function tryParseOrigin(value: string): string | null {
@@ -76,10 +80,21 @@ export function assertSameOrigin(request: Request): void {
     }
   }
 
+  // Never log the raw Origin/Referer value (or cookies) — only which header
+  // failed to prove same-origin. The request path is omitted too: its segments
+  // are attacker-controlled and can carry credentials or payload fragments.
+  const logRejectedOrigin = (header: "Origin" | "Referer" | "none"): void => {
+    log.warn("security.invalid_origin", {
+      method: request.method,
+      header,
+    });
+  };
+
   const originHeader = request.headers.get("Origin");
   if (originHeader !== null) {
     const parsedOrigin = tryParseOrigin(originHeader);
     if (!parsedOrigin || !allowedOrigins.has(parsedOrigin)) {
+      logRejectedOrigin("Origin");
       throw errorJson(
         403,
         "INVALID_ORIGIN",
@@ -93,6 +108,7 @@ export function assertSameOrigin(request: Request): void {
   if (refererHeader !== null) {
     const parsedRefererOrigin = tryParseOrigin(refererHeader);
     if (!parsedRefererOrigin || !allowedOrigins.has(parsedRefererOrigin)) {
+      logRejectedOrigin("Referer");
       throw errorJson(
         403,
         "INVALID_ORIGIN",
@@ -107,6 +123,7 @@ export function assertSameOrigin(request: Request): void {
     return;
   }
 
+  logRejectedOrigin("none");
   throw errorJson(
     403,
     "INVALID_ORIGIN",
