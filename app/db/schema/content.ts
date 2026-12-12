@@ -16,6 +16,8 @@ export const asset = pgTable("asset", {
   id: uuid("id").defaultRandom().primaryKey(),
   sha256: text("sha256").notNull().unique(),
   storageKey: text("storage_key").notNull().unique(),
+  storageProvider: text("storage_provider").notNull().default("db"),
+  inlineContent: text("inline_content"),
   mediaType: text("media_type").notNull(),
   width: integer("width"),
   height: integer("height"),
