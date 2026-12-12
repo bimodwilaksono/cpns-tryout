@@ -140,6 +140,14 @@ describe("Slice 3B+4B — Candidate Resource API Routes & Private Assets", () =>
       .where(or(eq(asset.storageKey, svgPath), eq(asset.sha256, sha256)))
       .limit(1);
     if (existingAsset) {
+      await db
+        .update(asset)
+        .set({
+          inlineContent: svgXml,
+          rightsStatus: "display_cleared",
+          rightsEvidence: "assetId:img-tiu-fig-058-stem",
+        })
+        .where(eq(asset.id, existingAsset.id));
       createdAssetId = existingAsset.id;
     } else {
       const [inserted] = await db
@@ -153,7 +161,7 @@ describe("Slice 3B+4B — Candidate Resource API Routes & Private Assets", () =>
           height: 280,
           altText: "Diagram serial figural",
           rightsStatus: "display_cleared",
-          rightsEvidence: "Original authored SVG",
+          rightsEvidence: "assetId:img-tiu-fig-058-stem",
         })
         .returning({ id: asset.id });
       createdAssetId = inserted.id;

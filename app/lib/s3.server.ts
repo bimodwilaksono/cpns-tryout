@@ -188,11 +188,14 @@ export function signAwsV4Request(params: {
   };
 }
 
+const DEFAULT_S3_TIMEOUT_MS = 30_000;
+
 export async function putS3Object(params: {
   key: string;
   body: Uint8Array | string;
   contentType: string;
   config?: S3Config | null;
+  timeoutMs?: number;
 }): Promise<{ key: string; url: string }> {
   const config = params.config ?? getS3Config();
   if (!config) {
@@ -217,6 +220,7 @@ export async function putS3Object(params: {
     method: "PUT",
     headers,
     body: payload,
+    signal: AbortSignal.timeout(params.timeoutMs ?? DEFAULT_S3_TIMEOUT_MS),
   });
 
   if (!res.ok) {
@@ -239,6 +243,7 @@ export async function putS3Object(params: {
 export async function getS3Object(params: {
   key: string;
   config?: S3Config | null;
+  timeoutMs?: number;
 }): Promise<{ bytes: Uint8Array; contentType: string | null } | null> {
   const config = params.config ?? getS3Config();
   if (!config) return null;
@@ -253,6 +258,7 @@ export async function getS3Object(params: {
   const res = await fetch(url.toString(), {
     method: "GET",
     headers,
+    signal: AbortSignal.timeout(params.timeoutMs ?? DEFAULT_S3_TIMEOUT_MS),
   });
 
   if (res.status === 404) {
