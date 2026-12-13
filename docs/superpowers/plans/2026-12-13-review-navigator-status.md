@@ -84,3 +84,25 @@ Report outcome rendering, symbols/accessible labels, active/flagged precedence, 
 - Executor reported two full-suite E2E failures reproduced on the baseline due to loose Paket 1 title selectors. These unrelated tests were not modified or rerun after the focused corrections.
 - Antislop changed-surface gate: outcome colors and non-color symbols PASS (unit and browser assertions); current/flagged state preservation PASS (browser clicks); contrast PASS (measured token pairs); mobile interaction PASS (390px dialog selection); accessibility PASS (scoped axe and preserved native button/focus semantics); source/build PASS. No full-app accessibility certification claimed.
 - Full unit/integration suite rerun before commit: 12 files, 176 tests passed. No deployment performed.
+
+## Palette correction (2026-12-13, follow-up)
+
+The user reported the red/green outcome colors as not colorblind-friendly. The design above is preserved as history; this section records the correction implemented locally.
+
+Final navigator palette (`STATE_TONE` only; `ReviewOptionRow` content colors untouched):
+
+| State | Tile treatment | Symbol |
+| --- | --- | --- |
+| `benar` | Brand blue: `--brand-primary` #183B7A border/text on `--brand-tint` #E7EFFB | ✓ |
+| `salah` | Blood red kept per user preference: `--danger-accent` #A61B29 border/text on `--danger-tint` #FDEAEF | × |
+| `parsial` | Scoped purple pair: #6B46A1 border/text on #F1EAF8 (no global token added) | ~ |
+| `kosong` | Unchanged neutral surface | − |
+
+User preference documented mid-task: wrong answers stay red ("red blood it's okay") but the font color must be readable; an orange wrong-state proposal was overridden. Explicit text colors for numbers/symbols were measured, not assumed.
+
+- Measured contrast (antislop-human contrast-check.py, accent on tint): blue 9.32:1, red 6.47:1, purple 5.92:1 — all PASS WCAG AA normal text (4.5:1). Outcome symbols enlarged 10px → 12px; flag marker and everything else unchanged.
+- Global constraint revision: the original "reuse `--success-*`/`--warn-*`" line no longer applies to the navigator; those tokens remain untouched for answer-content styling. Symbols ✓ × ~ −, aria labels, flags, independent active ring, 1px borders, and mobile/desktop behavior are retained.
+- Tests updated: unit assertions now check computed blue/red/purple classes, legend-swatch palette consistency, and active-state preservation for both wrong and correct tiles (the stale "not brand-tint" assertion was removed because correct is legitimately blue). The E2E spec additionally asserts computed border colors on tiles and legend swatches (rgb(24, 59, 122) / rgb(166, 27, 41) / rgb(107, 70, 161)).
+- Verification evidence: focused unit tests 8/8 pass; focused desktop+mobile Playwright scenario passes (includes the scoped axe gate); `npm run typecheck` clean; `npm run build` succeeds. E2E ran against the Docker test DB on 5433 with its synthetic fixture only.
+- GPT-6.1 Sol review found no production issues. Removed the screenshot-inequality check after review because different pixels do not establish perceptually usable distinction; retained computed palette, symbol, label, and contrast checks, and added explicit computed font-color assertions.
+- Limitations: distinct symbols and accessible labels supplement colors. No user testing across color vision deficiencies or claim of universal colorblind accessibility. No commits, push, or deployment performed.

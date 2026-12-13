@@ -79,18 +79,18 @@ describe("ReviewNavigatorList outcome rendering", () => {
     expect(tile).toContain('aria-label="Soal 1, TWK, salah"');
   });
 
-  it("keeps full marks in success green with ✓", () => {
+  it("keeps full marks in brand blue with ✓", () => {
     const html = renderNav([
       { item: makeItem({ questionId: "q-right" }), number: 1 },
     ]);
     const tile = tileHtml(html, 1);
-    expect(tile).toContain("border-[var(--success-accent)]");
-    expect(tile).toContain("bg-[var(--success-tint)]");
+    expect(tile).toContain("border-[var(--brand-primary)]");
+    expect(tile).toContain("bg-[var(--brand-tint)]");
     expect(tile).toContain("✓");
     expect(tile).toContain("benar / skor maksimal");
   });
 
-  it("shows partial TKP credit in amber with ~", () => {
+  it("shows partial TKP credit in purple with ~", () => {
     const html = renderNav([
       {
         item: makeItem({
@@ -105,8 +105,8 @@ describe("ReviewNavigatorList outcome rendering", () => {
       },
     ]);
     const tile = tileHtml(html, 1);
-    expect(tile).toContain("border-[var(--warn-accent)]");
-    expect(tile).toContain("bg-[var(--warn-tint)]");
+    expect(tile).toContain("border-[#6B46A1]");
+    expect(tile).toContain("bg-[#F1EAF8]");
     expect(tile).toContain("~");
     expect(tile).not.toContain("✓");
     expect(tile).toContain("skor parsial");
@@ -145,7 +145,7 @@ describe("ReviewNavigatorList outcome rendering", () => {
   });
 
   it("adds a brand ring to the active tile without replacing its outcome", () => {
-    const html = renderNav(
+    const wrongHtml = renderNav(
       [
         {
           item: makeItem({
@@ -159,13 +159,23 @@ describe("ReviewNavigatorList outcome rendering", () => {
       ],
       { activeId: "q-active" }
     );
-    const tile = tileHtml(html, 1);
-    expect(tile).toContain('aria-current="step"');
-    expect(tile).toContain("ring-2");
-    expect(tile).toContain("ring-[var(--brand-primary)]");
-    expect(tile).toContain("border-[var(--danger-accent)]");
-    expect(tile).toContain("×");
-    expect(tile).not.toContain("bg-[var(--brand-tint)]");
+    const wrongTile = tileHtml(wrongHtml, 1);
+    expect(wrongTile).toContain('aria-current="step"');
+    expect(wrongTile).toContain("ring-2");
+    expect(wrongTile).toContain("ring-[var(--brand-primary)]");
+    expect(wrongTile).toContain("border-[var(--danger-accent)]");
+    expect(wrongTile).toContain("×");
+
+    const rightHtml = renderNav(
+      [{ item: makeItem({ questionId: "q-active" }), number: 1 }],
+      { activeId: "q-active" }
+    );
+    const rightTile = tileHtml(rightHtml, 1);
+    expect(rightTile).toContain('aria-current="step"');
+    expect(rightTile).toContain("ring-2");
+    expect(rightTile).toContain("border-[var(--brand-primary)]");
+    expect(rightTile).toContain("bg-[var(--brand-tint)]");
+    expect(rightTile).toContain("✓");
   });
 
   it("explains outcomes, flags and the current indicator in the legend", () => {
@@ -182,6 +192,14 @@ describe("ReviewNavigatorList outcome rendering", () => {
     ]) {
       expect(html).toContain(label);
     }
+    // Legend swatches carry the same palette as the tiles.
+    const legendHtml = html.slice(html.indexOf('<ul aria-label="Keterangan"'));
+    expect(legendHtml).toContain("border-[var(--brand-primary)]");
+    expect(legendHtml).toContain("bg-[var(--brand-tint)]");
+    expect(legendHtml).toContain("border-[var(--danger-accent)]");
+    expect(legendHtml).toContain("bg-[var(--danger-tint)]");
+    expect(legendHtml).toContain("border-[#6B46A1]");
+    expect(legendHtml).toContain("bg-[#F1EAF8]");
   });
 
   it("renders the mobile touch variant", () => {

@@ -168,6 +168,7 @@ test("pembahasan navigator shows outcome states (desktop + mobile)", async ({
   await expect(wrongTile).not.toHaveClass(/success-accent/);
   await expect(wrongTile).toHaveCSS("border-top-width", "1px");
   await expect(wrongTile).toHaveCSS("border-top-color", "rgb(166, 27, 41)");
+  await expect(wrongTile).toHaveCSS("color", "rgb(166, 27, 41)");
   await expect(wrongTile).toContainText("×");
   await expect(wrongTile).toContainText("⚑");
   await expect(wrongTile).toHaveAttribute(
@@ -181,9 +182,12 @@ test("pembahasan navigator shows outcome states (desktop + mobile)", async ({
   await expect(wrongTiuTile).toContainText("×");
   await expect(wrongTiuTile).not.toContainText("⚑");
 
-  // Full marks: success green ✓.
+  // Full marks: brand blue ✓.
   const benarTile = tile(numberOf(qBenar.questionId));
-  await expect(benarTile).toHaveClass(/border-\[var\(--success-accent\)\]/);
+  await expect(benarTile).toHaveClass(/border-\[var\(--brand-primary\)\]/);
+  await expect(benarTile).toHaveClass(/bg-\[var\(--brand-tint\)\]/);
+  await expect(benarTile).toHaveCSS("border-top-color", "rgb(24, 59, 122)");
+  await expect(benarTile).toHaveCSS("color", "rgb(24, 59, 122)");
   await expect(benarTile).toContainText("✓");
   await expect(benarTile).toHaveAttribute(
     "aria-label",
@@ -192,9 +196,12 @@ test("pembahasan navigator shows outcome states (desktop + mobile)", async ({
     )
   );
 
-  // Partial TKP: amber ~.
+  // Partial TKP: purple ~.
   const parsialTile = tile(numberOf(qParsial!.questionId));
-  await expect(parsialTile).toHaveClass(/border-\[var\(--warn-accent\)\]/);
+  await expect(parsialTile).toHaveClass(/border-\[#6B46A1\]/);
+  await expect(parsialTile).toHaveClass(/bg-\[#F1EAF8\]/);
+  await expect(parsialTile).toHaveCSS("border-top-color", "rgb(107, 70, 161)");
+  await expect(parsialTile).toHaveCSS("color", "rgb(107, 70, 161)");
   await expect(parsialTile).toContainText("~");
   await expect(parsialTile).toHaveAttribute(
     "aria-label",
@@ -214,7 +221,8 @@ test("pembahasan navigator shows outcome states (desktop + mobile)", async ({
     new RegExp(`^Soal ${numberOf(qKosong.questionId)}, .+, kosong$`)
   );
 
-  // Legend explains outcomes, flags, and the current indicator.
+  // Legend explains outcomes, flags, and the current indicator, and its
+  // swatches carry the same computed colors as the tiles.
   const legend = page.locator('ul[aria-label="Keterangan"]');
   for (const label of [
     "Benar / skor maksimal",
@@ -226,6 +234,24 @@ test("pembahasan navigator shows outcome states (desktop + mobile)", async ({
   ]) {
     await expect(legend).toContainText(label);
   }
+  const swatchOf = (label: string) =>
+    legend
+      .locator("li")
+      .filter({ hasText: label })
+      .locator("span")
+      .first();
+  await expect(swatchOf("Benar / skor maksimal")).toHaveCSS(
+    "border-top-color",
+    "rgb(24, 59, 122)"
+  );
+  await expect(swatchOf("Salah")).toHaveCSS(
+    "border-top-color",
+    "rgb(166, 27, 41)"
+  );
+  await expect(swatchOf("Skor parsial")).toHaveCSS(
+    "border-top-color",
+    "rgb(107, 70, 161)"
+  );
 
   // Selecting a question keeps its outcome and adds the brand ring.
   await wrongTile.click();

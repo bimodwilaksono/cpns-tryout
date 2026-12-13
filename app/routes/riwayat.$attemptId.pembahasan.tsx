@@ -66,9 +66,10 @@ const STATE_LABEL: Record<ReviewState, string> = {
   kosong: "kosong",
 };
 
+// Distinct symbols carry outcomes alongside the user-selected palette.
 const STATE_TONE: Record<ReviewState, string> = {
-  benar: "border-[var(--success-accent)] bg-[var(--success-tint)] text-[var(--success-accent)]",
-  parsial: "border-[var(--warn-accent)] bg-[var(--warn-tint)] text-[var(--warn-accent)]",
+  benar: "border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-primary)]",
+  parsial: "border-[#6B46A1] bg-[#F1EAF8] text-[#6B46A1]",
   salah: "border-[var(--danger-accent)] bg-[var(--danger-tint)] text-[var(--danger-accent)]",
   kosong: "border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]",
 };
@@ -382,7 +383,7 @@ export function ReviewNavigatorList({
                 <span aria-hidden="true">{number}</span>
                 <span
                   aria-hidden="true"
-                  className="absolute bottom-0 left-0.5 text-[10px] leading-none"
+                  className="absolute bottom-0 left-0.5 text-[12px] leading-none"
                 >
                   {STATE_SYMBOL[state]}
                 </span>
