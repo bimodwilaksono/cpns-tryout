@@ -3,6 +3,7 @@ import { redirect, useNavigate } from "react-router";
 import { Eraser, Flag } from "lucide-react";
 import type { Route } from "./+types/tryout.$attemptId";
 import { getDb } from "~/db";
+import { markSupportInvite } from "~/lib/support-invite";
 import { requirePageUser } from "~/lib/session.server";
 import { getAttemptById } from "~/services/attempts.server";
 import { ServiceError } from "~/services/errors.server";
@@ -96,7 +97,10 @@ export default function TryoutAttemptPage({ loaderData }: Route.ComponentProps) 
 
   const handleCompleted = useCallback(
     (_completion: AttemptCompletionInfo) => {
-      navigate(`/riwayat/${initialAttempt.id}/hasil`, { replace: true });
+      navigate(`/riwayat/${initialAttempt.id}/hasil`, {
+        replace: true,
+        state: { supportInvite: markSupportInvite(initialAttempt.id) },
+      });
     },
     [navigate, initialAttempt.id]
   );

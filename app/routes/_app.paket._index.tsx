@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useLoaderData } from "react-router";
 import type { Route } from "./+types/_app.paket._index";
+import { TrakteerSupport } from "~/components/TrakteerSupport";
 import { getDb } from "~/db";
 import { listPublishedPackagesForGuest } from "~/lib/guest.server";
 import { requirePageViewer } from "~/lib/session.server";
@@ -235,6 +236,8 @@ export default function PackageListPage() {
           })}
         </div>
       )}
+
+      {!activeAttempt && <TrakteerSupport />}
     </div>
   );
 }

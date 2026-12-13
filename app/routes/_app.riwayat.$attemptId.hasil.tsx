@@ -1,5 +1,6 @@
-import { useState } from "react";
-import { Link, useLoaderData } from "react-router";
+import { useEffect, useRef, useState } from "react";
+import { Link, useLoaderData, useLocation } from "react-router";
+import * as Dialog from "@radix-ui/react-dialog";
 import {
   AlertCircle,
   AlertTriangle,
@@ -7,9 +8,15 @@ import {
   CheckCircle2,
   Clock,
   Info,
+  X,
 } from "lucide-react";
 import type { Route } from "./+types/_app.riwayat.$attemptId.hasil";
+import {
+  TrakteerSupport,
+  type TrakteerSupportHandle,
+} from "~/components/TrakteerSupport";
 import { getDb } from "~/db";
+import { consumeSupportInvite } from "~/lib/support-invite";
 import { requirePageUser } from "~/lib/session.server";
 import { getAttemptById } from "~/services/attempts.server";
 import { getResultSummary } from "~/services/results.server";
@@ -74,6 +81,19 @@ export default function ResultSummaryPage() {
   const { summary } = useLoaderData<typeof loader>();
   const [pdfDownloading, setPdfDownloading] = useState(false);
   const [pdfError, setPdfError] = useState<string | null>(null);
+  const [inviteOpen, setInviteOpen] = useState(false);
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const supportRef = useRef<TrakteerSupportHandle>(null);
+  // Prevents the invitation's close handler from moving focus to the results
+  // heading while the provider overlay is taking over the interaction.
+  const launchingSupportRef = useRef(false);
+  const location = useLocation();
+
+  useEffect(() => {
+    if (consumeSupportInvite(summary.attemptId, location.state?.supportInvite)) {
+      setInviteOpen(true);
+    }
+  }, [summary.attemptId, location.key]);
 
   const handleDownloadPdf = async () => {
     setPdfError(null);
@@ -132,7 +152,7 @@ export default function ResultSummaryPage() {
           className="h-[3px] w-7 bg-[var(--accent-terracotta)]"
           aria-hidden="true"
         />
-        <h1 className="font-editorial text-3xl font-bold text-[var(--brand-navy)]">
+        <h1 ref={headingRef} tabIndex={-1} className="font-editorial text-3xl font-bold text-[var(--brand-navy)]">
           Hasil Tryout
         </h1>
       </header>
@@ -379,6 +399,67 @@ export default function ResultSummaryPage() {
           lalu TIU, lalu TWK.
         </p>
       </section>
+
+      <TrakteerSupport ref={supportRef} />
+
+      <Dialog.Root open={inviteOpen} onOpenChange={setInviteOpen}>
+        <Dialog.Portal>
+          <Dialog.Overlay className="fixed inset-0 z-50 bg-black/50" />
+          <Dialog.Content
+            onCloseAutoFocus={(event) => {
+              event.preventDefault();
+              const launchingSupport = launchingSupportRef.current;
+              launchingSupportRef.current = false;
+              if (!launchingSupport) {
+                headingRef.current?.focus({ preventScroll: true });
+              }
+            }}
+            className="fixed left-1/2 top-1/2 z-50 max-h-[90vh] w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-5 shadow-xl focus:outline-none sm:p-6">
+            <div className="flex items-start justify-between gap-2">
+              <Dialog.Title className="font-editorial text-lg font-bold text-[var(--brand-navy)]">
+                Tryout selesai
+              </Dialog.Title>
+              <Dialog.Close asChild>
+                <button
+                  type="button"
+                  aria-label="Tutup"
+                  className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-[var(--border-strong)] text-[var(--ink-primary)]"
+                >
+                  <X className="h-5 w-5" aria-hidden="true" />
+                </button>
+              </Dialog.Close>
+            </div>
+            <Dialog.Description className="mt-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
+              Terima kasih sudah latihan bersama TryoutCPNS. Kalau latihan ini
+              membantu, kamu bisa mendukung pengembangannya lewat Trakteer.
+            </Dialog.Description>
+            <div className="mt-5 flex flex-col gap-2.5 sm:flex-row">
+              <button
+                type="button"
+                onClick={() => {
+                  launchingSupportRef.current = true;
+                  setInviteOpen(false);
+                  supportRef.current?.open();
+                }}
+                className="inline-flex min-h-11 flex-1 items-center justify-center rounded-lg bg-[#BE1E2D] px-4 text-sm font-semibold text-white transition hover:bg-[#9E1722]"
+              >
+                Dukung Kami
+              </button>
+              <Dialog.Close asChild>
+                <button
+                  type="button"
+                  className="inline-flex min-h-11 flex-1 items-center justify-center rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 text-sm font-semibold text-[var(--ink-primary)] transition hover:bg-[var(--bg-subtle)]"
+                >
+                  Lihat hasil dulu
+                </button>
+              </Dialog.Close>
+            </div>
+            <p className="mt-3 text-sm text-[var(--ink-secondary)]">
+              Dukungan bersifat sukarela.
+            </p>
+          </Dialog.Content>
+        </Dialog.Portal>
+      </Dialog.Root>
     </div>
   );
 }
