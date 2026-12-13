@@ -66,6 +66,27 @@ const STATE_LABEL: Record<ReviewState, string> = {
   kosong: "kosong",
 };
 
+const STATE_TONE: Record<ReviewState, string> = {
+  benar: "border-[var(--success-accent)] bg-[var(--success-tint)] text-[var(--success-accent)]",
+  parsial: "border-[var(--warn-accent)] bg-[var(--warn-tint)] text-[var(--warn-accent)]",
+  salah: "border-[var(--danger-accent)] bg-[var(--danger-tint)] text-[var(--danger-accent)]",
+  kosong: "border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]",
+};
+
+const STATE_SYMBOL: Record<ReviewState, string> = {
+  benar: "✓",
+  parsial: "~",
+  salah: "×",
+  kosong: "−",
+};
+
+const LEGEND_OUTCOMES: Array<{ state: ReviewState; label: string }> = [
+  { state: "benar", label: "Benar / skor maksimal" },
+  { state: "salah", label: "Salah" },
+  { state: "parsial", label: "Skor parsial" },
+  { state: "kosong", label: "Tidak dijawab" },
+];
+
 function matchesStatus(item: ReviewItem, status: StatusFilter): boolean {
   const s = getReviewState(item);
   switch (status) {
@@ -332,7 +353,7 @@ function ReviewCard({
   );
 }
 
-function ReviewNavigatorList({
+export function ReviewNavigatorList({
   entries,
   activeId,
   onSelect,
@@ -349,13 +370,6 @@ function ReviewNavigatorList({
         {entries.map(({ item, number }) => {
           const state = getReviewState(item);
           const active = item.questionId === activeId;
-          const tone = active
-            ? "border-2 border-[var(--brand-primary)] bg-[var(--brand-tint)] text-[var(--brand-navy)] font-semibold"
-            : state === "kosong"
-              ? "border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]"
-              : item.isFlagged
-                ? "border-[var(--flag-accent)] bg-[var(--flag-tint)] text-[var(--flag-accent)]"
-                : "border-[var(--success-accent)] bg-[var(--success-tint)] text-[var(--ink-primary)]";
           return (
             <li key={item.questionId}>
               <button
@@ -363,17 +377,15 @@ function ReviewNavigatorList({
                 onClick={() => onSelect(item.questionId)}
                 aria-current={active ? "step" : undefined}
                 aria-label={`Soal ${number}, ${item.section}, ${STATE_LABEL[state]}${item.isFlagged ? ", ditandai" : ""}`}
-                className={`relative flex w-full items-center justify-center rounded-md text-sm tabular-nums ${touch ? "h-11" : "h-10"} ${tone}`}
+                className={`relative flex w-full items-center justify-center rounded-md border text-sm tabular-nums ${touch ? "h-11" : "h-10"} ${STATE_TONE[state]}${active ? " font-semibold ring-2 ring-[var(--brand-primary)] ring-offset-1 ring-offset-[var(--bg-surface)]" : ""}`}
               >
                 <span aria-hidden="true">{number}</span>
-                {state !== "kosong" && !active && (
-                  <span
-                    aria-hidden="true"
-                    className="absolute bottom-0 left-0.5 text-[10px] leading-none"
-                  >
-                    ✓
-                  </span>
-                )}
+                <span
+                  aria-hidden="true"
+                  className="absolute bottom-0 left-0.5 text-[10px] leading-none"
+                >
+                  {STATE_SYMBOL[state]}
+                </span>
                 {item.isFlagged && (
                   <span
                     aria-hidden="true"
@@ -391,15 +403,17 @@ function ReviewNavigatorList({
         aria-label="Keterangan"
         className="grid grid-cols-2 gap-1 text-xs text-[var(--ink-secondary)]"
       >
-        <li className="flex items-center gap-1.5">
-          <span
-            aria-hidden="true"
-            className="inline-flex h-3.5 w-3.5 items-center justify-center rounded-[3px] border border-[var(--success-accent)] bg-[var(--success-tint)] text-[8px] text-[var(--success-accent)]"
-          >
-            ✓
-          </span>
-          Sudah dijawab
-        </li>
+        {LEGEND_OUTCOMES.map(({ state, label }) => (
+          <li key={state} className="flex items-center gap-1.5">
+            <span
+              aria-hidden="true"
+              className={`inline-flex h-3.5 w-3.5 items-center justify-center rounded-[3px] border text-[8px] ${STATE_TONE[state]}`}
+            >
+              {STATE_SYMBOL[state]}
+            </span>
+            {label}
+          </li>
+        ))}
         <li className="flex items-center gap-1.5">
           <span
             aria-hidden="true"
@@ -412,16 +426,9 @@ function ReviewNavigatorList({
         <li className="flex items-center gap-1.5">
           <span
             aria-hidden="true"
-            className="inline-flex h-3.5 w-3.5 rounded-[3px] border-2 border-[var(--brand-primary)] bg-[var(--brand-tint)]"
+            className="inline-flex h-3.5 w-3.5 rounded-[3px] border border-[var(--border-default)] bg-[var(--bg-surface)] ring-2 ring-[var(--brand-primary)]"
           />
           Sedang dibuka
-        </li>
-        <li className="flex items-center gap-1.5">
-          <span
-            aria-hidden="true"
-            className="inline-flex h-3.5 w-3.5 rounded-[3px] border border-[var(--border-default)] bg-[var(--bg-surface)]"
-          />
-          Belum dijawab
         </li>
       </ul>
     </div>
